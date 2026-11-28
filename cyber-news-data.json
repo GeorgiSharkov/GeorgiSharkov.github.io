@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-11-28T08:21:04.219865+00:00",
+  "generatedAt": "2026-11-28T17:45:38.590557+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "Critical Erlang/OTP Flaw Could Let Hackers Impersonate TLS Servers and Intercept Encrypted Traffic",
+      "url": "https://cybersecuritynews.com/critical-erlang-otp-flaw/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-11-28T10:09:43+00:00",
+      "description": "A critical Erlang/OTP flaw allows attackers to impersonate trusted servers and intercept or modify encrypted TLS traffic.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/Critical-Erlang_OTP-Flaw-Could-Let-Hackers-Impersonate-TLS-Servers-and-Intercept-Encrypted-Traffic.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Kenya eCitizen Data Breach \u2013 Hackers Reportedly Leak Identity Records of 32 Million Kenyans",
+      "url": "https://cybersecuritynews.com/kenya-ecitizen-data-breach/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-11-28T09:14:31+00:00",
+      "description": "Hackers have reportedly begun publishing identity records from Kenya\u2019s eCitizen platform on the dark web. Nation\u2019s review of the leaked eCitizen files found that the attackers had accessed data on 32,128,394 Kenyans.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/Kenya-eCitizen-Data-Breach.webp",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-11-28T08:08:11+00:00",
+      "description": "pCloud Pass confirms a cyber attack exposed some user email addresses and involved login attempts, but says stored passwords remain secure.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1700-nu-rw-lo-l85-e365/pcloud.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
     {
       "title": "Telegram Warns iPhone Users Are Being Hacked on a Massive Scale; Just Visiting a Website Could Be Enough",
       "url": "https://cybersecuritynews.com/iphone-users-are-being-hacked/",
@@ -32,28 +65,6 @@
       "publishedAt": "2026-11-27T14:52:38+00:00",
       "description": "Hackers changed a freezer chamber\u2019s temperature setting to 100\u00b0C at Salamerija Alpija, a meat processing plant in Tolmin, Slovenia.",
       "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/Hackers-Set-Freezer-Controls-to-100\u00b0C.webp",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "12-Year-Old NFS2ROOT Linux Flaw Let Hackers Take Full Control of Servers Without a Password",
-      "url": "https://cybersecuritynews.com/nfs2root-linux-vulnerability/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-11-27T14:48:39+00:00",
-      "description": "A critical Linux kernel flaw called NFS2ROOT could let an attacker take full control of an unpatched Network File System (NFS) server without logging in.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/12-Year-Old-NFS2ROOT-Linux-Flaw.webp",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Break Into U.S. Air Force Cloud Platform Used to Manage Military Operations and Data",
-      "url": "https://cybersecuritynews.com/hackers-break-u-s-air-force-cloud/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-11-27T14:01:11+00:00",
-      "description": "Hackers broke into Cloud One, the U.S. Air Force\u2019s main cloud computing platform, putting sensitive military, personnel, and logistics data at risk.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/Hackers-Breach-U.S.-Air-Force.webp",
       "topic": "News",
       "kind": "News"
     },
@@ -99,17 +110,6 @@
       "description": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data.",
       "image": "https://www.securityweek.com/wp-content/uploads/2026/07/data-tracking-report.jpeg",
       "topic": "Data breach",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-11-27T09:29:30+00:00",
-      "description": "Trojanized Q-Dir and DesktopOK installers from SoftwareOK's official website deploy a Python RAT capable of remote command execution.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSXVfewkMqSKHEHRrAVXFHFOsMisOpBVnJ_sWbNNQQXuSWTHU5Y8AZW18gdQq7eI5N4l1dXoeBXVuqGGNClEK0U55LHgLYUxmopN9JHaMrYtrt4QrtWmk3uIvX8FzE2jL7Rf-oOG2fiDzj4g99wYn1Ih9uAOmyD0DtWN7ZqkG5UTd3xRYSRnIurQuT437O/s1700-nu-rw-lo-l85-e365/trojan.jpg",
-      "topic": "Malware",
       "kind": "News"
     },
     {
