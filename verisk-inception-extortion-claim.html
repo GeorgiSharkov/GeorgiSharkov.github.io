@@ -32,7 +32,66 @@
 <div class="page-shell incident-shell">
   <div class="grid-noise" aria-hidden="true"></div><div class="aurora aurora-left" aria-hidden="true"></div><div class="aurora aurora-right" aria-hidden="true"></div>
   <header class="topbar"><a class="brand" href="index.html"><img class="brand-mark" src="brand-mark.svg" alt=""><span class="brand-copy"><strong>CYBERSHARK</strong><span>Threat Intelligence / Extortion</span></span></a><nav class="topnav" aria-label="Article navigation"><a href="index.html">Home</a><a href="threat-briefs.html">Articles</a><a href="cyber-news.html">Newsroom</a><a href="#iocs">Indicators</a><a href="#soc">SOC actions</a><a href="#sources">Sources</a></nav></header>
-  <main><article><header class="incident-hero panel"><div class="incident-hero-copy"><p class="eyebrow">EXTORTION WATCH / 27 NOVEMBER 2026</p><h1>Verisk and INCEPTION.<span>One public claim. Four domains to hunt.</span></h1><p class="incident-deck">On 26 November, INCEPTION named Verisk on its extortion site. Several trackers saw the same post. That establishes who made the allegation; it does not establish who accessed a system or whose records were taken.</p><a class="button button-primary" href="#iocs">Review the indicators</a></div><aside class="panel"><p class="eyebrow">EVIDENCE STATUS</p><h2>Claim observed. Breach unverified.</h2><p>As of 27 November, this review found one distinct public claim naming Verisk, no Verisk confirmation of data theft and no evidence establishing encryption or payment.</p></aside></header>
-<section class="incident-section"><p class="eyebrow">01 / CLAIM REGISTER</p><h2>What the group alleges</h2><p>Brandefense recorded a single INCEPTION listing. The group described 1.01 TB in 67,672 files, including 4,062 tables and 854.6 million rows. It claimed 17.5 million insurance contracts, 6.91 million de-identified US locations and more than 458 modelled-loss analyses. Those are different units: none is a verified count of affected people.</p><p>The listing also described treaty books, event catalogues, binary loss files and data across 176 tenant environments. It demanded contact within 24 hours and threatened publication on 27 November. The deadline alone establishes neither a release nor a ransom payment. RansomLook and ransomware.live sightings refer to this same demand, not additional attacks.</p><p>If the insurance and modelling files are authentic, they could reveal commercially sensitive portfolio exposures. The posting does not establish an outage, a successful login or an affected customer. Suppliers should verify their own exposure through an established Verisk contact.</p></section>
-<section class="incident-section" id="iocs"><p class="eyebrow">02 / REPORTED INDICATORS</p><h2>Four legal-themed lookalikes</h2><p>CyPro reports these domains appeared in a threat feed on 24 November. Threadlinqs categorises them as inferred campaign infrastructure, without direct evidence of use against Verisk. Treat them as retrospective search terms. No incident-specific malware hash or source IP was verified for this article.</p><ul><li><code>legal-verisk[.]com</code></li><li><code>verisk-legal[.]com</code></li><li><code>verisk-law[.]com</code></li><li><code>law-verisk[.]com</code></li></ul></section><section class="incident-section" id="soc"><p class="eyebrow">03 / SOC TRIAGE</p><h2>Trace the user session before escalating</h2><p>Search DNS, proxy and endpoint network records from 24 November for the exact hostnames and their subdomains. Restore the dots in your search tool. Record the UTC time, device, user and whether the connection was blocked. A security scanner resolving a domain has a different implication from a user opening it after a purported legal-team call.</p><p>For a user visit, check identity logs for unfamiliar sessions, new authentication methods and unusual SaaS downloads immediately afterwards. If you confirm credential disclosure or session misuse, revoke the affected sessions and preserve the identity and access logs. Avoid blocking legitimate Verisk services or shared hosting IPs because of a brand match.</p></section>
-<section class="incident-section" id="sources"><p class="eyebrow">04 / SOURCES</p><h2>Evidence behind the assessment</h2><ul><li><a href="https://atlas.brandefense.io/ransomware-intelligence/victims/verisk-com">Brandefense ATLAS: captured listing and actor-supplied figures</a></li><li><a href="https://pulse.apexward.com/events/2026-11-26t1623z-ransomware-claim-verisk-group-inception">Apexward: tracker sightings of the same post</a></li><li><a href="https://cypro.co.uk/insights/cyber-bulletins/verisk-ransomware-claim-what-inception-alleges/">CyPro: claim and Verisk-themed domain reporting</a></li><li><a href="https://intel.threadlinqs.com/threat/TL-2026-6730">Threadlinqs: indicator confidence and campaign context</a></li></ul></section></article></main><footer class="footer panel"><a href="threat-briefs.html">All CyberShark articles</a></footer></div><script src="script.js?v=20261122-1"></script></body></html>
+  <main><article>
+    <header class="incident-hero panel">
+      <div class="incident-hero-copy">
+        <p class="eyebrow">EXTORTION WATCH / UPDATED 29 NOVEMBER 2026</p>
+        <h1>Verisk and INCEPTION.<span>One public claim. Four domains to hunt.</span></h1>
+        <p class="incident-deck">The claimed publication deadline has passed. The public listing establishes that INCEPTION made an allegation, not that it accessed Verisk or released authentic data.</p>
+        <a class="button button-primary" href="#iocs">Review the indicators</a>
+      </div>
+      <aside class="panel"><p class="eyebrow">EVIDENCE STATUS</p><h2>Claim observed. Breach unverified.</h2><p>Rechecked <time datetime="2026-11-29">29 November 2026</time>. No public confirmation from Verisk or independently authenticated release was found in the sources reviewed.</p></aside>
+    </header>
+
+    <section class="incident-section">
+      <p class="eyebrow">01 / CLAIM REGISTER</p><h2>What changed after the deadline?</h2>
+      <ul>
+        <li><strong>23 November:</strong> Okta assessed that O-UNC-053 very likely shifted its extortion-brand affiliation to INCEPTION. Okta could not establish with high confidence whether the cluster operates the leak site or partners with another actor. This is campaign reporting, not a finding about Verisk. <a href="#source-okta">[1]</a></li>
+        <li><strong>26 November:</strong> monitors captured an INCEPTION listing naming Verisk. The actor alleged roughly 1.01 TB across 67,672 files, including insurance contracts, modelling data and data from 176 tenant environments. The alleged 17.5 million contracts are not a verified count of people. Multiple sightings of the same post are not independent proof of theft. <a href="#source-claim">[2]</a> <a href="#source-monitor">[3]</a></li>
+        <li><strong>27&ndash;29 November:</strong> the actor's stated 27 November deadline passed. A tracker review on 28 November still recorded the Verisk entry as a warning. On 29 November, I found no public confirmation from Verisk, authenticated release, or incident-related Form 8-K in Verisk's public EDGAR records. That does not rule out a private notification, an investigation or a later disclosure. <a href="#source-followup">[4]</a> <a href="#source-sec">[5]</a></li>
+      </ul>
+      <p>No reviewed evidence established encryption, ransom payment, an initial access method, a vulnerable product or an affected customer. If you depend on Verisk, ask your established account or incident contact which service and tenant, if any, are in scope. Do not follow instructions in unsolicited messages about the claim.</p>
+    </section>
+
+    <section class="incident-section" id="iocs">
+      <p class="eyebrow">02 / SEARCHABLE INDICATORS</p><h2>Four Verisk-themed domain leads</h2>
+      <p>ReversingLabs puts all four domains in its <strong>high-confidence campaign</strong> category, separately from its confirmed-domain list. This is confidence in a campaign lead, not evidence that a Verisk employee connected or that a Verisk system was breached. Search historical telemetry; do not browse the domains. <a href="#source-rl">[6]</a></p>
+      <ul><li><code>legal-verisk[.]com</code></li><li><code>verisk-legal[.]com</code></li><li><code>verisk-law[.]com</code></li><li><code>law-verisk[.]com</code></li></ul>
+      <p><strong>Separate identity pivots:</strong> Okta reports AS19318, AS210558 and AS399486 in broader account-takeover activity. Use these only as enrichment for unusual sign-ins that already have another signal. Shared hosting and provider networks are not suitable for attribution or blanket blocking. No incident-specific IP, malware hash or exploit identifier was verified for Verisk. <a href="#source-okta">[1]</a></p>
+    </section>
+
+    <section class="incident-section" id="soc">
+      <p class="eyebrow">03 / SOC HUNT</p><h2>Separate a domain hit from an account takeover</h2>
+      <p>Start from 21 October UTC, the retrospective window recommended by ReversingLabs, as far back as your retention allows. Search exact hosts and subdomains in DNS, proxy, and endpoint telemetry. The Defender XDR starter below matches domain boundaries rather than brand substrings. It covers onboarded endpoints with a usable <code>RemoteUrl</code> and does not replace resolver or proxy logs. Not run on customer telemetry. <a href="#source-rl">[6]</a> <a href="#source-schema">[7]</a></p>
+      <div class="weekly-query"><pre><code>DeviceNetworkEvents
+| where Timestamp &gt;= datetime(2026-10-21T00:00:00Z)
+| where isnotempty(RemoteUrl)
+| extend Host = trim_end(@"\.+", tolower(tostring(
+    parse_url(iff(RemoteUrl contains "://",
+        RemoteUrl, strcat("https://", RemoteUrl))).Host)))
+| where Host matches regex @"(^|\.)(legal-verisk|verisk-legal|verisk-law|law-verisk)\.com$"
+| project Timestamp, DeviceId, DeviceName, Host, ActionType, RemoteIP,
+          InitiatingProcessFileName, InitiatingProcessAccountName, ReportId
+| order by Timestamp desc</code></pre></div>
+      <ol>
+        <li><strong>Classify contact:</strong> identify the user, device, time and initiating process. Check whether traffic was blocked, scanner-generated, or tied to interactive browsing. An endpoint event alone does not show a password submission.</li>
+        <li><strong>Correlate identity and help-desk records:</strong> look for a reported legal or support call, factor resets or enrolments, unexpected sign-ins and new sessions. Check SaaS audit logs for unusual exports under the same identity. These are hunt hypotheses, not observed Verisk activity. <a href="#source-okta">[1]</a></li>
+        <li><strong>Respond to evidence:</strong> if credential disclosure or session misuse is supported, revoke sessions, reset affected credentials, remove unauthorised factors and preserve identity and SaaS audit data. Verify policy enforces phishing-resistant MFA and require trusted-channel identity verification for help-desk resets. <a href="#source-okta">[1]</a></li>
+      </ol>
+    </section>
+
+    <section class="incident-section" id="sources">
+      <p class="eyebrow">04 / SOURCES</p><h2>Evidence behind the assessment</h2>
+      <ol>
+        <li id="source-okta"><a href="https://www.okta.com/blog/threat-intelligence/former_shinyhunters_cluster_moves_to_new_inception_site/">Okta Threat Intelligence: O-UNC-053 and the INCEPTION brand</a></li>
+        <li id="source-claim"><a href="https://atlas.brandefense.io/ransomware-intelligence/victims/verisk-com">Brandefense ATLAS: captured actor claim</a></li>
+        <li id="source-monitor"><a href="https://pulse.apexward.com/events/2026-11-26t1623z-ransomware-claim-verisk-group-inception">Apexward: tracker observations of the same post</a></li>
+        <li id="source-followup"><a href="https://ransomwarewire.com/articles/inception-leak-site-new-group-13-claims-enterprise-brands-group-profile-2026/">Ransomware Wire: 28 November tracker data review</a></li>
+        <li id="source-sec"><a href="https://www.sec.gov/edgar/browse/?CIK=1442145">SEC EDGAR: Verisk Analytics public filings</a></li>
+        <li id="source-rl"><a href="https://www.reversinglabs.com/blog/threat-researchers-notebook-sso-vishing-campaign-associated-with-emerging-inception-extortion-group">ReversingLabs: SSO vishing research and domain confidence tiers</a></li>
+        <li id="source-schema"><a href="https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-devicenetworkevents-table">Microsoft Learn: DeviceNetworkEvents schema</a></li>
+      </ol>
+    </section>
+  </article></main>
+  <footer class="footer panel"><a href="threat-briefs.html">All CyberShark articles</a></footer>
+</div><script src="script.js?v=20261122-1"></script></body></html>

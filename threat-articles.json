@@ -3,8 +3,9 @@
     "title": "Verisk and INCEPTION: one extortion claim, four domains to hunt",
     "url": "verisk-inception-extortion-claim.html",
     "published": "2026-11-27",
+    "updated": "2026-11-29",
     "category": "Threat intelligence / Extortion",
-    "summary": "What the November listing alleges, what remains unverified, and how to triage four Verisk-themed domains without mistaking a DNS hit for a breach.",
+    "summary": "Post-deadline evidence check, four sourced Verisk-themed domain leads, and a Defender XDR hunt that separates network contact from account takeover.",
     "tags": [
       "INCEPTION",
       "Phishing indicators",
