@@ -1,0 +1,55 @@
+.desk-nav a[aria-current] {
+  border-color: #7bd4ff;
+  color: #e3f8ff;
+  background: rgba(64, 177, 222, .15);
+}
+
+.desk-nav a:focus-visible,
+.desk-secondary a:focus-visible,
+.shift-panel a:focus-visible,
+.desk-pivots button:focus-visible,
+.hunt-guide :is(a, button, input, select, summary, pre):focus-visible {
+  outline: 2px solid #9cecff;
+  outline-offset: 3px;
+}
+
+.desk-secondary,
+.desk-pivots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  margin-block: .9rem 0;
+}
+
+.desk-secondary a,
+.shift-panel a {
+  color: #a9ecff;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.shift-panel {
+  margin-block: 1.25rem;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+
+.shift-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+}
+
+.shift-grid > * {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid rgba(123, 212, 255, .26);
+  border-radius: .65rem;
+  background: #10192d;
+}
+
+.shift-grid .threat-brief-tab {
+  flex-wrap: wrap;
+  width: auto;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}

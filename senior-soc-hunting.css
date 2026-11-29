@@ -22,6 +22,67 @@
   font-weight: 700;
 }
 
+.hunt-query,
+.hunt-filter-box {
+  scroll-margin-block-start: 7rem;
+}
+
+.hunt-query:target {
+  border-color: #7bd4ff;
+}
+
+.hunt-permalink {
+  display: inline-block;
+  color: #a9ecff;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.hunt-filter-box {
+  margin-block-start: 1.5rem;
+  padding: 1rem;
+  border: 1px solid rgba(123, 212, 255, .3);
+  border-radius: .65rem;
+  background: #10192d;
+}
+
+.hunt-filter-row {
+  display: grid;
+  grid-template-columns: minmax(12rem, 2fr) repeat(2, minmax(9rem, 1fr)) auto;
+  align-items: end;
+  gap: .75rem;
+}
+
+.hunt-filter-row label {
+  display: grid;
+  gap: .3rem;
+  min-inline-size: 0;
+}
+
+.hunt-filter-row :is(input, select) {
+  width: 100%;
+  min-height: 2.7rem;
+  border: 1px solid #64778d;
+  border-radius: .4rem;
+  background: #081122;
+  color: #e5f0ff;
+  padding-inline: .6rem;
+  font: inherit;
+}
+
+.hunt-guide [hidden] {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .hunt-filter-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hunt-filter-row label:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
 .hunt-code pre {
   overflow: auto;
   margin-block: .65rem 0;

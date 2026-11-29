@@ -28,6 +28,8 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
   <link rel="stylesheet" href="styles.css?v=20261002-3">
   <script src="site-security.js?v=20261122-1"></script>
+  <script src="site-effects.js?v=1" defer></script>
+  <link rel="stylesheet" href="soc-desk.css?v=1">
 </head>
 <body class="preview-body">
   <div class="page-shell preview-shell" data-guidance-root>
@@ -47,14 +49,13 @@
           <span>Investigation Guidance</span>
         </span>
       </a>
-      <nav class="topnav" aria-label="Investigation guidance navigation">
-        <a href="index.html">Home</a>
-        <a href="#matrix">Matrix</a>
-        <a href="#detail">Steps</a>
+      <nav class="topnav desk-nav" aria-label="Primary">
+        <a href="index.html">SOC Desk</a>
+        <a href="investigation-guidance.html" aria-current="page">Investigate</a>
+        <a href="senior-soc-hunting.html">Hunt Queries</a>
         <a href="soc-reference.html">Reference</a>
-        <a href="senior-soc-hunting.html">Senior SOC Hunting</a>
-        <a href="threat-pulse.html">Pulse</a>
-        <a href="cyber-news.html">News</a>
+        <a href="threat-briefs.html">Threat Intel</a>
+        <a href="atcor-preview.html">ATCOR</a>
       </nav>
     </header>
 
@@ -91,56 +92,6 @@
         </div>
       </section>
 
-      <section class="panel guidance-case-feature" aria-labelledby="binance-case-title">
-        <div class="guidance-case-visual" aria-hidden="true"><span>CASE 003 / SIGNING AUTHORITY</span><div class="guidance-case-nodes"><i></i><i></i><i></i><i></i><i></i></div><strong>BINANCE<br>TRUST TO THEFT</strong></div>
-        <div class="guidance-case-copy"><p class="eyebrow">LATEST CASE STUDY / 7 NOVEMBER 2026</p><h2 id="binance-case-title">Binance: when signing authority outlived containment</h2><p>Walk the developer-to-wallet attack path, inspect the evidence, and explore why application containment and on-chain revocation need separate response plans.</p><div class="guidance-case-meta"><span>October 2026 incident</span><span>Interactive replay</span><span>SOC hunt pack</span></div><a class="button button-primary" href="binance-2026-case-study.html">Open Binance case file</a></div>
-      </section>
-
-      <section class="panel guidance-case-feature" aria-labelledby="php-case-title"><div class="guidance-case-visual" aria-hidden="true"><span>CASE 002 / CRITICAL RCE</span><div class="guidance-case-nodes"><i></i><i></i><i></i><i></i><i></i></div><strong>PHP2SHELL<br>RUNTIME EXPOSURE</strong></div><div class="guidance-case-copy"><p class="eyebrow">NEW SOC CASE STUDY / 21 OCTOBER 2026</p><h2 id="php-case-title">PHP2Shell: from request memory to remote execution</h2><p>Review the two critical PHP vulnerabilities, fixed releases, request lifecycle failures, defensive hunt queries, and a practical response workflow.</p><div class="guidance-case-meta"><span>CVSS v4.0 9.2</span><span>Patches available</span><span>Primary-source checked</span></div><a class="button button-primary" href="php2shell-case-study.html">Open PHP2Shell case file</a></div></section>
-
-      <section class="panel guidance-case-feature" aria-labelledby="ai-case-title">
-        <div class="guidance-case-visual" aria-hidden="true">
-          <span>CASE 001</span>
-          <div class="guidance-case-nodes">
-            <i></i><i></i><i></i><i></i><i></i>
-          </div>
-          <strong>AI AGENT<br>BOUNDARY CROSSING</strong>
-        </div>
-        <div class="guidance-case-copy">
-          <p class="eyebrow">FEATURED SOC CASE STUDY / JULY 2026</p>
-          <h2 id="ai-case-title">OpenAI evaluation escape and Hugging Face intrusion</h2>
-          <p>
-            Walk through the evidence-led attack path, five-day timeline,
-            representative telemetry, ATT&CK mapping, hunt queries, containment
-            priorities, and lessons for monitoring autonomous workloads.
-          </p>
-          <div class="guidance-case-meta">
-            <span>~17,600 recovered actions</span>
-            <span>5 trust boundaries</span>
-            <span>Primary-source checked</span>
-          </div>
-          <a class="button button-primary" href="ai-agent-escape-case-study.html">Open SOC case file</a>
-        </div>
-      </section>
-
-      <section class="threat-summary guidance-summary">
-        <article class="support-card threat-stat-card">
-          <span class="card-tag">PLAYBOOKS</span>
-          <h3 data-guidance-stat="count">Loading</h3>
-          <p>Alert-to-technique investigation paths currently mapped on this page.</p>
-        </article>
-        <article class="support-card threat-stat-card">
-          <span class="card-tag">TACTICS</span>
-          <h3 data-guidance-stat="tactics">Loading</h3>
-          <p>ATT&CK tactic areas covered by the current guidance matrix.</p>
-        </article>
-        <article class="support-card threat-stat-card">
-          <span class="card-tag">FOCUS</span>
-          <h3 data-guidance-stat="focus">Loading</h3>
-          <p>Current search result size after filter and search terms are applied.</p>
-        </article>
-      </section>
-
       <section class="guidance-layout" id="matrix">
         <div class="guidance-browser-column">
           <article class="panel guidance-filter-card">
@@ -162,6 +113,12 @@
               autocomplete="off"
               data-guidance-search
             >
+            <div class="desk-pivots" aria-label="Common alert patterns">
+              <button class="button button-ghost" type="button" data-guidance-preset="powershell">PowerShell</button>
+              <button class="button button-ghost" type="button" data-guidance-preset="dll">DLL activity</button>
+              <button class="button button-ghost" type="button" data-guidance-preset="phishing">Phishing</button>
+              <button class="button button-ghost" type="button" data-guidance-preset="registry">Registry persistence</button>
+            </div>
             <div class="guidance-filter-row" data-guidance-filters></div>
             <p class="guidance-filter-copy">
               Filters are generated from the current ATT&CK mappings so new tactic
@@ -279,6 +236,56 @@
         </article>
       </section>
 
+      <section class="threat-summary guidance-summary">
+        <article class="support-card threat-stat-card">
+          <span class="card-tag">PLAYBOOKS</span>
+          <h3 data-guidance-stat="count">Loading</h3>
+          <p>Alert-to-technique investigation paths currently mapped on this page.</p>
+        </article>
+        <article class="support-card threat-stat-card">
+          <span class="card-tag">TACTICS</span>
+          <h3 data-guidance-stat="tactics">Loading</h3>
+          <p>ATT&CK tactic areas covered by the current guidance matrix.</p>
+        </article>
+        <article class="support-card threat-stat-card">
+          <span class="card-tag">FOCUS</span>
+          <h3 data-guidance-stat="focus">Loading</h3>
+          <p>Current search result size after filter and search terms are applied.</p>
+        </article>
+      </section>
+
+      <section class="panel guidance-case-feature" aria-labelledby="binance-case-title">
+        <div class="guidance-case-visual" aria-hidden="true"><span>CASE 003 / SIGNING AUTHORITY</span><div class="guidance-case-nodes"><i></i><i></i><i></i><i></i><i></i></div><strong>BINANCE<br>TRUST TO THEFT</strong></div>
+        <div class="guidance-case-copy"><p class="eyebrow">LATEST CASE STUDY / 7 NOVEMBER 2026</p><h2 id="binance-case-title">Binance: when signing authority outlived containment</h2><p>Walk the developer-to-wallet attack path, inspect the evidence, and explore why application containment and on-chain revocation need separate response plans.</p><div class="guidance-case-meta"><span>October 2026 incident</span><span>Interactive replay</span><span>SOC hunt pack</span></div><a class="button button-primary" href="binance-2026-case-study.html">Open Binance case file</a></div>
+      </section>
+
+      <section class="panel guidance-case-feature" aria-labelledby="php-case-title"><div class="guidance-case-visual" aria-hidden="true"><span>CASE 002 / CRITICAL RCE</span><div class="guidance-case-nodes"><i></i><i></i><i></i><i></i><i></i></div><strong>PHP2SHELL<br>RUNTIME EXPOSURE</strong></div><div class="guidance-case-copy"><p class="eyebrow">NEW SOC CASE STUDY / 21 OCTOBER 2026</p><h2 id="php-case-title">PHP2Shell: from request memory to remote execution</h2><p>Review the two critical PHP vulnerabilities, fixed releases, request lifecycle failures, defensive hunt queries, and a practical response workflow.</p><div class="guidance-case-meta"><span>CVSS v4.0 9.2</span><span>Patches available</span><span>Primary-source checked</span></div><a class="button button-primary" href="php2shell-case-study.html">Open PHP2Shell case file</a></div></section>
+
+      <section class="panel guidance-case-feature" aria-labelledby="ai-case-title">
+        <div class="guidance-case-visual" aria-hidden="true">
+          <span>CASE 001</span>
+          <div class="guidance-case-nodes">
+            <i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <strong>AI AGENT<br>BOUNDARY CROSSING</strong>
+        </div>
+        <div class="guidance-case-copy">
+          <p class="eyebrow">FEATURED SOC CASE STUDY / JULY 2026</p>
+          <h2 id="ai-case-title">OpenAI evaluation escape and Hugging Face intrusion</h2>
+          <p>
+            Walk through the evidence-led attack path, five-day timeline,
+            representative telemetry, ATT&CK mapping, hunt queries, containment
+            priorities, and lessons for monitoring autonomous workloads.
+          </p>
+          <div class="guidance-case-meta">
+            <span>~17,600 recovered actions</span>
+            <span>5 trust boundaries</span>
+            <span>Primary-source checked</span>
+          </div>
+          <a class="button button-primary" href="ai-agent-escape-case-study.html">Open SOC case file</a>
+        </div>
+      </section>
+
       <section class="signal panel">
         <div>
           <p class="eyebrow">HOW TO USE IT</p>
@@ -329,6 +336,6 @@
     </footer>
   </div>
 
-  <script src="script.js?v=20261122-1"></script>
+  <script src="script.js?v=soc-desk-1"></script>
 </body>
 </html>

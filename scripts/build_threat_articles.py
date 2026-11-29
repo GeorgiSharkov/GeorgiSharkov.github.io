@@ -72,7 +72,7 @@ def render():
             raise ValueError(f"Expected exactly one homepage marker: {marker}")
 
     head = home.split("</head>", 1)[0] + "</head>"
-    head = re.sub(r"<title>.*?</title>", "<title>Threat Briefs | CyberShark SOC Articles</title>", head)
+    head = re.sub(r"<title>.*?</title>", "<title>Threat Intel | CyberShark SOC Desk</title>", head)
     head = head.replace(
         "CyberShark is Georgi Sharkov's cyberpunk home for SOC tooling, research, projects, and publications.",
         "CyberShark threat briefs: technical incident walkthroughs, vulnerability analysis, SOC hunt queries, and remediation guidance."
@@ -92,16 +92,22 @@ def render():
 <body><div class="page-shell">
   <div class="grid-noise" aria-hidden="true"></div>
   <header class="topbar"><a class="brand" href="index.html">
-  <img class="brand-mark" src="brand-mark.svg" alt=""><span class="brand-copy"><strong>CYBERSHARK</strong><span>Threat Briefs</span></span></a>
-  <nav class="topnav" aria-label="Primary"><a href="index.html">Home</a><a href="threat-briefs.html" aria-current="page">Threat Briefs</a>
-  <a href="threat-pulse.html">Pulse</a><a href="investigation-guidance.html">Guidance</a><a href="cyber-news.html">News</a></nav></header>
-  <main><section class="panel threat-brief-library-hero"><p class="eyebrow">THREAT INTELLIGENCE / TECHNICAL WALKTHROUGHS</p>
-  <h1>Threat briefs<span>From the headline to the investigation.</span></h1>
-  <p>Original CyberShark analysis for SOC analysts: understand the mechanism, identify the evidence, hunt the behaviour, and plan the response.</p>
-  <p class="threat-brief-cadence">New research scheduled for Monday mornings. Each article shows its publication date and sources.</p></section>
-  <section class="threat-brief-library" aria-label="Published SOC articles">''' + "\n".join(cards) + '''</section></main>
+  <img class="brand-mark" src="brand-mark.svg" alt=""><span class="brand-copy"><strong>CYBERSHARK</strong><span>Threat Intel</span></span></a>
+  <nav class="topnav desk-nav" aria-label="Primary">
+    <a href="index.html">SOC Desk</a><a href="investigation-guidance.html">Investigate</a>
+    <a href="senior-soc-hunting.html">Hunt Queries</a><a href="soc-reference.html">Reference</a>
+    <a href="threat-briefs.html" aria-current="page">Threat Intel</a><a href="atcor-preview.html">ATCOR</a>
+  </nav></header>
+  <main><section class="panel threat-brief-library-hero"><p class="eyebrow">THREAT INTELLIGENCE / SOC DESK</p>
+  <h1>Threat Intel<span>Know what needs a closer look.</span></h1>
+  <div class="shift-grid">
+    <div><h2>Exploited vulnerabilities</h2><p>Compare exploitation evidence with your asset exposure. Check the <a href="threat-pulse.html#feed-health">last successful refresh</a> before using the feed.</p><a class="button button-ghost" href="threat-pulse.html#feed">Open Threat Pulse</a></div>
+    <div><h2>News feed</h2><p>Scan reported developments and follow the linked sources before treating a headline as a verified finding.</p><a class="button button-ghost" href="cyber-news.html">Open Newsroom</a></div>
+    <div><h2>Analyst briefs</h2><p>Read sourced incident analysis, evidence checks, and practical hunts. Briefs show their publication and update dates.</p><a class="button button-ghost" href="#analyst-briefs">Browse analyst briefs</a></div>
+  </div></section>
+  <section class="threat-brief-library" id="analyst-briefs" aria-label="Published SOC articles">''' + "\n".join(cards) + '''</section></main>
   <footer class="footer"><p>CyberShark / Georgi Sharkov</p><a href="index.html">Back to home &#8594;</a></footer>
-</div><script src="script.js?v=20261122-1"></script></body></html>
+</div><script src="script.js?v=soc-desk-1"></script></body></html>
 '''
     home_path.write_text(home, encoding="utf-8")
     (ROOT / "threat-briefs.html").write_text(archive, encoding="utf-8")

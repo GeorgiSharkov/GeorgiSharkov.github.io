@@ -97,5 +97,79 @@ test("all published pages load shared security boundaries before application scr
       .filter((src) => !/^(?:[a-z]+:|\/\/)/i.test(src));
     assert.match(localScripts[0] || "", /^site-security\.js(?:\?|$)/, file);
     assert.ok(localScripts.length > 1, file);
+    assert.equal(localScripts.filter((src) => /^site-effects\.js(?:\?|$)/.test(src)).length, 1, file);
   }
+});
+
+test("background effects self-initialize and respect reduced motion", () => {
+  const effects = fs.readFileSync(path.join(root, "site-effects.js"), "utf8");
+  const element = () => ({
+    children: [], style: {}, classList: { add() {} },
+    append(...children) { this.children.push(...children); },
+    prepend(child) { this.children.unshift(child); },
+    setAttribute(name, value) { this[name] = value; },
+    getContext: () => ({ setTransform() {} }),
+  });
+  for (const reduced of [false, true]) {
+    const shell = element();
+    const body = element();
+    const frames = [];
+    const document = {
+      body, createElement: element, createElementNS: element, querySelectorAll: () => [],
+      querySelector(selector) {
+        if (selector === ".page-shell") return shell;
+        return shell.children.flatMap((child) => [child, ...child.children])
+          .find((child) => child.className === selector.slice(1) || child.class === selector.slice(1));
+      },
+    };
+    const window = {
+      innerWidth: 1200, innerHeight: 800, scrollY: 0,
+      matchMedia: (query) => ({ matches: reduced && query.includes("reduced-motion") }),
+      requestAnimationFrame: (callback) => frames.push(callback.name),
+      addEventListener() {}, clearTimeout() {},
+    };
+    vm.runInNewContext(effects, { document, window, performance: { now: () => 1000 } });
+    assert.equal(document.querySelector(".edge-network-nodes").children.length, 34);
+    assert.equal(document.querySelector(".edge-network-lines").children.length, 102);
+    assert.deepEqual(frames, reduced ? [] : ["updateNetwork", "animateCyberCrawler"]);
+    assert.deepEqual(body.children.map((child) => child.className), reduced ? [] : ["cyber-crawler-canvas"]);
+  }
+});
+
+test("hunt search filters without clipboard access and query links reopen exact matches", () => {
+  const code = fs.readFileSync(path.join(root, "senior-soc-hunting.js"), "utf8");
+  const input = () => ({ value: "", addEventListener(type, handler) { this[type] = handler; }, focus() {} });
+  const entry = (id, textContent, goal) => ({
+    id, textContent, dataset: { goal }, matches: (selector) => selector === ".hunt-query",
+    scrollIntoView() { this.scrolled = true; },
+  });
+  const dll = entry("defender-dll-load-evidence", "DLL load evidence", "execution");
+  const signIn = entry("sentinel-sign-in", "Entra interactive sign-in", "identity");
+  const group = (id, searchName, candidate) => ({
+    id, querySelector: () => ({ textContent: searchName }), querySelectorAll: () => [candidate],
+  });
+  const defender = group("defender", "Microsoft Defender", dll);
+  const sentinel = group("sentinel", "Microsoft Sentinel", signIn);
+  const controls = {
+    "#hunt-search": input(), "#hunt-platform": input(), "#hunt-goal": input(), "#hunt-reset": input(),
+    "#hunt-result-count": {}, "#hunt-filters": {}, ".hunt-status": {},
+  };
+  const guide = { querySelector: (id) => controls[id], querySelectorAll: () => [defender, sentinel] };
+  const window = { location: { hash: "" }, addEventListener(type, handler) { this[type] = handler; } };
+  const document = { querySelector: () => guide, getElementById: (id) => [dll, signIn].find((item) => item.id === id) };
+  vm.runInNewContext(code, { document, window, navigator: {} });
+  assert.equal(controls["#hunt-result-count"].textContent, "2 queries shown.");
+  controls["#hunt-search"].value = "defender DLL";
+  controls["#hunt-search"].input();
+  assert.equal(dll.hidden, false);
+  assert.equal(dll.open, true);
+  assert.equal(sentinel.hidden, true);
+  controls["#hunt-goal"].value = "identity";
+  controls["#hunt-goal"].change();
+  assert.match(controls["#hunt-result-count"].textContent, /No queries match/);
+  window.location.hash = "#sentinel-sign-in";
+  window.hashchange();
+  assert.equal(signIn.hidden, false);
+  assert.equal(signIn.open, true);
+  assert.equal(signIn.scrolled, true);
 });

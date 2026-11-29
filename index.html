@@ -28,6 +28,8 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
   <link rel="stylesheet" href="styles.css?v=20261025-1">
   <script src="site-security.js?v=20261122-1"></script>
+  <script src="site-effects.js?v=1" defer></script>
+  <link rel="stylesheet" href="soc-desk.css?v=1">
 </head>
   <body>
   <div class="page-shell">
@@ -47,64 +49,40 @@
           <span>Georgi Sharkov</span>
         </span>
       </a>
-      <nav class="topnav" aria-label="Primary">
-        <a href="#projects">Projects</a>
-        <a href="threat-pulse.html">Pulse</a>
-        <a href="investigation-guidance.html">Guidance</a>
+      <nav class="topnav desk-nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">SOC Desk</a>
+        <a href="investigation-guidance.html">Investigate</a>
+        <a href="senior-soc-hunting.html">Hunt Queries</a>
         <a href="soc-reference.html">Reference</a>
-        <a href="cyber-news.html">News</a>
-        <a href="threat-briefs.html">Threat Briefs</a>
-        <a href="#soc-utilities">Utilities</a>
-        <a href="#signal">Signal</a>
-        <a href="#contact">Dock</a>
+        <a href="threat-briefs.html">Threat Intel</a>
+        <a href="atcor-preview.html">ATCOR</a>
       </nav>
     </header>
 
     <main>
-      <!-- THREAT_BRIEF_TAB:START -->
-<a class="threat-brief-tab" href="verisk-inception-extortion-claim.html">
-      <span class="threat-brief-dot" aria-hidden="true"></span>
-      <span class="threat-brief-tab-label">Latest threat brief</span>
-      <strong>Verisk and INCEPTION: one extortion claim, four domains to hunt</strong><span aria-hidden="true">&#8599;</span>
-    </a>
-<!-- THREAT_BRIEF_TAB:END -->
       <section class="hero" id="hero">
         <div class="hero-copy panel">
-          <p class="eyebrow">CYBERSHARK / SOC IDENTITY / CYBER OCEAN</p>
+          <p class="eyebrow">CYBERSHARK / DAILY SOC DESK</p>
           <h1>
             CyberShark
-            <span>code. secure. dominate.</span>
+            <span>From alert to evidence</span>
           </h1>
           <p class="lede">
-            Georgi Sharkov builds SOC tooling, cyber research, and sharp web
-            experiences under a single brand: CyberShark. The identity is built on
-            sharp predator lines, electric blue highlights, red-alert pressure, and
-            a security-first mindset.
+            Find the next investigation step, copy a hunting query, or check which threats need your attention today.
           </p>
 
           <div class="cta-row">
-            <a class="button button-primary" href="https://github.com/GeorgiSharkov" target="_blank" rel="noreferrer">
-              Open GitHub
-            </a>
-            <a class="button button-ghost" href="#projects">
-              Scan Projects
-            </a>
+            <a class="button button-primary" href="investigation-guidance.html#matrix">Investigate an alert</a>
+            <a class="button button-ghost" href="senior-soc-hunting.html#hunt-filters">Find a query</a>
+            <a class="button button-ghost" href="threat-briefs.html">Check threat updates</a>
           </div>
 
-          <dl class="stats">
-            <div>
-              <dt>Brand</dt>
-              <dd>CyberShark</dd>
-            </div>
-            <div>
-              <dt>Role</dt>
-              <dd>SOC Hunter</dd>
-            </div>
-            <div>
-              <dt>Signal</dt>
-              <dd>Red Alert</dd>
-            </div>
-          </dl>
+          <p class="desk-secondary">
+            <a href="soc-reference.html">SOC reference board</a>
+            <a href="atcor-preview.html">Try ATCOR</a>
+            <a href="#projects">Projects</a>
+            <a href="https://github.com/GeorgiSharkov">GitHub</a>
+          </p>
         </div>
 
         <div class="hero-visual panel" aria-hidden="true">
@@ -118,6 +96,29 @@
             </div>
           </div>
           <div class="visual-caption">PREDATOR PROTOCOL // CYBERSHARK SIGNAL</div>
+        </div>
+      </section>
+
+      <section class="panel shift-panel" aria-labelledby="shift-title">
+        <p class="eyebrow">SHIFT START</p>
+        <h2 id="shift-title">Today on shift</h2>
+        <div class="shift-grid">
+          <div>
+            <h3>Review active exposures</h3>
+            <p>Compare newly listed exploited vulnerabilities with your asset inventory before opening a case.</p>
+            <a href="threat-pulse.html#feed">Check exploited vulnerabilities</a>
+          </div>
+          <div>
+            <h3>Read the latest analyst brief</h3>
+            <p>Use the sourced checks to distinguish reported activity from evidence you can verify.</p>
+            <!-- THREAT_BRIEF_TAB:START -->
+<a class="threat-brief-tab" href="verisk-inception-extortion-claim.html">
+      <span class="threat-brief-dot" aria-hidden="true"></span>
+      <span class="threat-brief-tab-label">Latest threat brief</span>
+      <strong>Verisk and INCEPTION: one extortion claim, four domains to hunt</strong><span aria-hidden="true">&#8599;</span>
+    </a>
+<!-- THREAT_BRIEF_TAB:END -->
+          </div>
         </div>
       </section>
 
@@ -583,6 +584,6 @@
     </footer>
   </div>
 
-  <script src="script.js?v=20261122-1"></script>
+  <script src="script.js?v=soc-desk-1"></script>
 </body>
 </html>
