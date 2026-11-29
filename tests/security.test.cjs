@@ -93,8 +93,9 @@ test("all published pages load shared security boundaries before application scr
     const html = fs.readFileSync(path.join(root, file), "utf8");
     assert.match(html, /name="referrer" content="no-referrer"/, file);
     assert.match(html, /http-equiv="Content-Security-Policy"/, file);
-    const helper = html.indexOf('src="site-security.js');
-    const application = html.indexOf('src="script.js');
-    assert.ok(helper >= 0 && helper < application, file);
+    const localScripts = Array.from(html.matchAll(/<script\b[^>]*\bsrc="([^"]+)"[^>]*>/gi), (match) => match[1])
+      .filter((src) => !/^(?:[a-z]+:|\/\/)/i.test(src));
+    assert.match(localScripts[0] || "", /^site-security\.js(?:\?|$)/, file);
+    assert.ok(localScripts.length > 1, file);
   }
 });

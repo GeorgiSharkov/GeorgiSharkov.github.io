@@ -1,0 +1,58 @@
+.hunt-guide {
+  display: grid;
+  gap: 1rem;
+  margin-block: 1rem 3rem;
+}
+
+.hunt-platform {
+  min-inline-size: 0;
+  padding: clamp(1rem, 3vw, 2rem);
+  scroll-margin-block-start: 7rem;
+}
+
+.hunt-query {
+  margin-block: .65rem;
+  padding: .75rem 1rem;
+  border: 1px solid rgba(123, 212, 255, .3);
+  border-radius: .65rem;
+}
+
+.hunt-query summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.hunt-code pre {
+  overflow: auto;
+  margin-block: .65rem 0;
+  padding: .85rem;
+  background: #0a1225;
+  color: #e5f0ff;
+  border-radius: .4rem;
+  font-size: .875rem;
+}
+
+.hunt-copy {
+  margin-block-start: .4rem;
+}
+
+.hunt-copy[hidden] {
+  display: none;
+}
+
+.hunt-status:empty {
+  margin: 0;
+}
+
+.hunt-status:not(:empty) {
+  position: fixed;
+  z-index: 20;
+  inset-inline-end: 1rem;
+  inset-block-end: 1rem;
+  max-inline-size: min(24rem, calc(100vw - 2rem));
+  padding: .5rem 1rem;
+  border: 1px solid #7bd4ff;
+  border-radius: .5rem;
+  background: #0a1225;
+  color: #e5f0ff;
+}

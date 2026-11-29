@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="34 read-only incident response and threat hunting queries for QRadar, Datadog, SentinelOne, Defender for Endpoint, and Microsoft Sentinel.">
+  <title>Senior SOC Hunting Queries | CyberShark</title>
+  <link rel="canonical" href="https://georgisharkov.github.io/senior-soc-hunting.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+  <link rel="stylesheet" href="styles.css?v=20261025-1">
+  <link rel="stylesheet" href="senior-soc-hunting.css">
+  <script src="site-security.js?v=20261122-1"></script>
+  <script src="senior-soc-hunting.js" defer></script>
+</head>
+<body class="preview-body reference-body">
+  <!-- Query content mirrors ATCOR docs/senior-soc-hunting.md. -->
+  <div class="page-shell preview-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="brand-mark.svg" alt="">
+        <span class="brand-copy"><strong>CYBERSHARK</strong><span>Senior SOC hunting</span></span>
+      </a>
+      <nav class="topnav" aria-label="Site navigation">
+        <a href="index.html">Home</a>
+        <a href="soc-reference.html">SOC Reference</a>
+        <a href="investigation-guidance.html">Guidance</a>
+        <a href="atcor-preview.html">ATCOR</a>
+      </nav>
+    </header>
+    <main class="hunt-guide" id="hunt-guide">
+      <section class="panel hunt-platform" aria-labelledby="guide-title">
+        <p class="eyebrow">SOC DESK / INCIDENT RESPONSE</p>
+        <h1 class="reference-title" id="guide-title">Senior SOC hunting queries</h1>
+        <p class="lede">34 read-only searches across five platforms. Start with the alert time in UTC, confirm what ran, scope the indicators, then check for activity after containment.</p>
+        <p>Replace the synthetic values before running a query. Start near the event and widen the interval as needed. No results can mean missing telemetry, retention, or field mappings; check a known-good event before ruling activity out.</p>
+        <p>Checked against vendor references, not run in customer tenants. The same templates are available in the <a href="https://github.com/GeorgiSharkov/ATCOR/blob/main/docs/senior-soc-hunting.md">ATCOR hunting guide</a> and the ATCOR assistant.</p>
+        <nav class="cta-row" aria-label="Jump to a platform">
+          <a class="button button-ghost" href="#qradar">IBM QRadar</a>
+          <a class="button button-ghost" href="#datadog">Datadog</a>
+          <a class="button button-ghost" href="#sentinelone">SentinelOne</a>
+          <a class="button button-ghost" href="#defender">Microsoft Defender for Endpoint</a>
+          <a class="button button-ghost" href="#sentinel">Microsoft Sentinel</a>
+        </nav>
+        <p class="hunt-status" role="status"></p>
+      </section>
+      <section class="panel hunt-platform" id="qradar" aria-labelledby="qradar-title">
+        <h2 id="qradar-title">IBM QRadar</h2>
+        <p><strong>Where to run:</strong> Log Activity / Network Activity: Advanced Search (AQL). Events need a working DSM; flows need a flow collector. QID names vary by DSM. Payloads may contain sensitive data. <a href="https://www.ibm.com/docs/en/qradar-on-cloud?topic=options-aql-search-string-examples">Vendor reference</a>.</p>
+        <details class="hunt-query" open>
+          <summary>IP event timeline</summary>
+          <p>Check both directions and compare log source and event name.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="IP event timeline query"><code>SELECT starttime, LOGSOURCENAME(logsourceid) AS log_source, QIDNAME(qid) AS event_name,
+       sourceip, destinationip, destinationport, username, eventcount
+FROM events WHERE sourceip = '192.0.2.25' OR destinationip = '192.0.2.25'
+ORDER BY starttime DESC LIMIT 200 LAST 24 HOURS</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Account event timeline</summary>
+          <p>Use the username as normalized by the DSM. Compare successes and failures.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Account event timeline query"><code>SELECT starttime, QIDNAME(qid) AS event_name, sourceip, destinationip, username, eventcount
+FROM events WHERE username = 'analyst-test'
+ORDER BY starttime DESC LIMIT 200 LAST 24 HOURS</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Process in collected payloads</summary>
+          <p>A text hit is a lead, not proof of process execution. Confirm with endpoint process events.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Process in collected payloads query"><code>SELECT starttime, QIDNAME(qid) AS event_name, sourceip, destinationip, username
+FROM events WHERE TEXT SEARCH 'powershell.exe'
+ORDER BY starttime DESC LIMIT 200 LAST 4 HOURS</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Host in collected payloads</summary>
+          <p>Check that the matched field is the affected host, not a forwarding system.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Host in collected payloads query"><code>SELECT starttime, LOGSOURCENAME(logsourceid) AS log_source, QIDNAME(qid) AS event_name, sourceip, username
+FROM events WHERE TEXT SEARCH 'ir-workstation.example'
+ORDER BY starttime DESC LIMIT 200 LAST 4 HOURS</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Peers and ports by flow</summary>
+          <p>Use this for blast radius and egress review. NAT and shared infrastructure can obscure attribution.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Peers and ports by flow query"><code>SELECT sourceip, destinationip, destinationport, COUNT(*) AS flow_rows
+FROM flows WHERE sourceip = '192.0.2.25' OR destinationip = '192.0.2.25'
+GROUP BY sourceip, destinationip, destinationport
+ORDER BY flow_rows DESC LIMIT 100 LAST 24 HOURS</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Hash in collected payloads</summary>
+          <p>Confirm the specific file and hash algorithm in the source event.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Hash in collected payloads query"><code>SELECT starttime, QIDNAME(qid) AS event_name, sourceip, destinationip, username
+FROM events WHERE TEXT SEARCH '0123456789abcdef0123456789abcdef01234567'
+ORDER BY starttime DESC LIMIT 200 LAST 4 HOURS</code></pre>
+          </div>
+        </details>
+      </section>
+      <section class="panel hunt-platform" id="datadog" aria-labelledby="datadog-title">
+        <h2 id="datadog-title">Datadog</h2>
+        <p><strong>Where to run:</strong> Logs Explorer. Set the UTC interval in the UI. These are log filters, not Security Signals searches. @ attributes require matching log pipeline mappings. <a href="https://docs.datadoghq.com/logs/explorer/search_syntax/">Vendor reference</a>.</p>
+        <details class="hunt-query" open>
+          <summary>Host timeline</summary>
+          <p>Sort by time and compare contributing services and sources.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Host timeline query"><code>host:&quot;ir-workstation.example&quot;</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Authentication failures and successes</summary>
+          <p>Group by @network.client.ip and @evt.outcome; confirm the account mapping first.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Authentication failures and successes query"><code>@usr.name:&quot;analyst-test&quot; AND @evt.category:authentication AND @evt.outcome:(failure OR success)</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Authentication failure scope</summary>
+          <p>Group by @network.client.ip and @usr.id to find distributed or many-account failures.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Authentication failure scope query"><code>@evt.category:authentication AND @evt.outcome:failure</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>IP across logs</summary>
+          <p>Review direction and proxy/NAT attribution; missing mappings can hide matches.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="IP across logs query"><code>(@network.client.ip:&quot;192.0.2.25&quot; OR @network.destination.ip:&quot;192.0.2.25&quot;)</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Process in endpoint logs</summary>
+          <p>Requires endpoint logs mapped to process.name. Inspect the actual event before inferring execution.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Process in endpoint logs query"><code>@process.name:&quot;powershell.exe&quot;</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>File path in endpoint logs</summary>
+          <p>Requires a file.path attribute populated by your pipeline.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="File path in endpoint logs query"><code>@file.path:&quot;C:\\Users\\Public\\review.dll&quot;</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Hash prevalence</summary>
+          <p>The file.hash field mapping depends on the integration; group results by host.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Hash prevalence query"><code>@file.hash.sha1:&quot;0123456789abcdef0123456789abcdef01234567&quot;</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Web errors from a source IP</summary>
+          <p>Compare the request paths and response codes; a 4xx/5xx response is not evidence of compromise.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Web errors from a source IP query"><code>@network.client.ip:&quot;192.0.2.25&quot; AND @http.status_code:[400 TO 599]</code></pre>
+          </div>
+        </details>
+      </section>
+      <section class="panel hunt-platform" id="sentinelone" aria-labelledby="sentinelone-title">
+        <h2 id="sentinelone-title">SentinelOne</h2>
+        <p><strong>Where to run:</strong> Singularity Data Lake / Deep Visibility: PowerQuery. Set the UTC interval and site scope in the UI. These use PowerQuery field names, not the legacy S1QL aliases. <a href="https://www.sentinelone.com/blog/singularity-operations-center-unified-security-operations-for-rapid-triage/">Vendor reference</a>.</p>
+        <details class="hunt-query" open>
+          <summary>Host process tree</summary>
+          <p>The source process is the actor for the creation event; the target is the child. Use Storyline to extend the timeline.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Host process tree query"><code>endpoint.name = 'ir-workstation.example' AND event.type = 'Process Creation'
+| columns event.time, endpoint.name, src.process.name, src.process.cmdline, tgt.process.name, tgt.process.cmdline, src.process.storyline.id</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Process prevalence across endpoints</summary>
+          <p>Compare the same process and parent context across hosts before escalating a rare combination.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Process prevalence across endpoints query"><code>event.type = 'Process Creation' AND tgt.process.name = 'powershell.exe'
+| group count() by endpoint.name, src.process.name</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Process starts by account</summary>
+          <p>Match the exact agent-reported user value (often domain-qualified). Source user is not necessarily the child user.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Process starts by account query"><code>event.type = 'Process Creation' AND src.process.user = 'analyst-test'
+| columns event.time, endpoint.name, src.process.user, src.process.name, tgt.process.name, tgt.process.cmdline</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>IP and owning process</summary>
+          <p>Correlate the process and Storyline. Check direction before attributing outbound activity.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="IP and owning process query"><code>event.type = 'IP Connect' AND (src.ip.address = '192.0.2.25' OR dst.ip.address = '192.0.2.25')
+| columns event.time, endpoint.name, src.process.name, src.ip.address, dst.ip.address, dst.port.number, event.network.direction, src.process.storyline.id</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Outbound destinations by endpoint</summary>
+          <p>Scope to the alert window, then compare destinations and ports with a known-good peer.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Outbound destinations by endpoint query"><code>endpoint.name = 'ir-workstation.example' AND event.type = 'IP Connect' AND event.network.direction = 'OUTGOING'
+| group count() by dst.ip.address, dst.port.number</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>File artifact activity</summary>
+          <p>Inspect event.type and Storyline to distinguish a write from execution or load.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="File artifact activity query"><code>tgt.file.path = 'C:\\Users\\Public\\review.dll'
+| columns event.time, endpoint.name, event.type, src.process.name, tgt.file.path, src.process.storyline.id</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Storyline timeline</summary>
+          <p>Copy the ID from a seed event. Review the full activity sequence within the incident interval.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Storyline timeline query"><code>src.process.storyline.id = 'REPLACE_WITH_STORYLINE_ID'
+| columns event.time, endpoint.name, event.type, src.process.name, tgt.process.name, tgt.file.path, dst.ip.address</code></pre>
+          </div>
+        </details>
+      </section>
+      <section class="panel hunt-platform" id="defender" aria-labelledby="defender-title">
+        <h2 id="defender-title">Microsoft Defender for Endpoint</h2>
+        <p><strong>Where to run:</strong> Microsoft Defender portal: Advanced Hunting (KQL). Requires onboarded endpoints and Defender for Endpoint telemetry. SHA-256 may be unpopulated; use SHA-1 when independently available. <a href="https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-schema-tables">Vendor reference</a>.</p>
+        <details class="hunt-query" open>
+          <summary>Host execution and parent process</summary>
+          <p>Validate actual process creation. Correlate ProcessUniqueId with InitiatingProcessUniqueId on the same DeviceId.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Host execution and parent process query"><code>DeviceProcessEvents
+| where Timestamp &gt;= ago(24h) and DeviceName =~ &quot;ir-workstation.example&quot;
+| project Timestamp, DeviceId, DeviceName, AccountName, InitiatingProcessFileName, InitiatingProcessCommandLine, FileName, ProcessCommandLine, ProcessUniqueId, SHA1
+| top 200 by Timestamp desc</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Endpoint execution prevalence</summary>
+          <p>Check affected devices, parents and first/last activity. Counts are telemetry, not unique incidents.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Endpoint execution prevalence query"><code>DeviceProcessEvents
+| where Timestamp &gt;= ago(7d) and FileName =~ &quot;powershell.exe&quot;
+| summarize FirstSeen=min(Timestamp), LastSeen=max(Timestamp), Executions=count() by DeviceName, InitiatingProcessFileName, SHA1
+| top 100 by Executions desc</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Hash: execution versus file activity</summary>
+          <p>Process rows support execution; file rows alone do not. If hash coverage is sparse, pivot on path or name.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Hash: execution versus file activity query"><code>union withsource=Evidence DeviceProcessEvents, DeviceFileEvents
+| where Timestamp &gt;= ago(7d) and SHA1 =~ &quot;0123456789abcdef0123456789abcdef01234567&quot;
+| project Timestamp, Evidence, DeviceName, ActionType, FileName, FolderPath, InitiatingProcessFileName
+| top 200 by Timestamp desc</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Post-containment network validation</summary>
+          <p>Start at the containment timestamp. Check ActionType and last telemetry; no results do not prove isolation.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Post-containment network validation query"><code>DeviceNetworkEvents
+| where Timestamp &gt;= ago(24h) and RemoteIP == &quot;192.0.2.25&quot;
+| project Timestamp, DeviceName, ActionType, RemoteIP, RemotePort, RemoteUrl, InitiatingProcessFileName, InitiatingProcessCommandLine
+| top 200 by Timestamp desc</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Run and RunOnce persistence</summary>
+          <p>Review both user and machine hives, including WOW6432Node where present. Correlate the value data with later execution.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Run and RunOnce persistence query"><code>DeviceRegistryEvents
+| where Timestamp &gt;= ago(24h) and DeviceName =~ &quot;ir-workstation.example&quot;
+| where RegistryKey endswith @&quot;\Software\Microsoft\Windows\CurrentVersion\Run&quot;
+    or RegistryKey endswith @&quot;\Software\Microsoft\Windows\CurrentVersion\RunOnce&quot;
+    or RegistryKey endswith @&quot;\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Run&quot;
+    or RegistryKey endswith @&quot;\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\RunOnce&quot;
+| project Timestamp, DeviceName, ActionType, RegistryKey, RegistryValueName, RegistryValueData, InitiatingProcessFileName
+| top 200 by Timestamp desc</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>DLL load evidence</summary>
+          <p>A DLL load shows which process loaded the image. Validate path, signature and baseline before concluding hijacking.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="DLL load evidence query"><code>DeviceImageLoadEvents
+| where Timestamp &gt;= ago(7d) and SHA1 =~ &quot;0123456789abcdef0123456789abcdef01234567&quot;
+| project Timestamp, DeviceName, FileName, FolderPath, SHA1, InitiatingProcessFileName, InitiatingProcessCommandLine
+| top 200 by Timestamp desc</code></pre>
+          </div>
+        </details>
+      </section>
+      <section class="panel hunt-platform" id="sentinel" aria-labelledby="sentinel-title">
+        <h2 id="sentinel-title">Microsoft Sentinel</h2>
+        <p><strong>Where to run:</strong> Sentinel workspace Logs / Log Analytics (KQL). Connect the named Windows, Entra ID or CEF source first. These searches use workspace tables and TimeGenerated, not Defender Device* tables. <a href="https://learn.microsoft.com/en-us/azure/azure-monitor/reference/queries-by-table">Vendor reference</a>.</p>
+        <details class="hunt-query" open>
+          <summary>Entra interactive sign-in timeline</summary>
+          <p>ResultType 0 is success. Review MFA, Conditional Access and source IP. Non-interactive sign-ins are separate.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Entra interactive sign-in timeline query"><code>SigninLogs
+| where TimeGenerated &gt;= ago(24h) and UserPrincipalName =~ &quot;analyst-test@example.invalid&quot;
+| project TimeGenerated, UserPrincipalName, IPAddress, AppDisplayName, ResultType, ResultDescription, ConditionalAccessStatus, CorrelationId
+| top 200 by TimeGenerated desc</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Password spray triage</summary>
+          <p>Starting threshold only. Inspect error codes and approved shared proxies before drawing conclusions.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Password spray triage query"><code>SigninLogs
+| where TimeGenerated &gt;= ago(24h) and ResultType == &quot;50126&quot;
+| where isnotempty(IPAddress) and isnotempty(UserPrincipalName)
+| summarize Failures=count(), Users=dcount(UserPrincipalName), SampleUsers=make_set(UserPrincipalName, 20) by IPAddress, bin(TimeGenerated, 30m)
+| where Failures &gt;= 20 and Users &gt;= 10
+| top 100 by Failures desc</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Entra identity and privilege changes</summary>
+          <p>Review actor and target together, then check ticket approval. Operation names can vary by workload.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Entra identity and privilege changes query"><code>AuditLogs
+| where TimeGenerated &gt;= ago(24h)
+| where OperationName has_any (&quot;role&quot;, &quot;consent&quot;, &quot;credential&quot;)
+| project TimeGenerated, OperationName, Result, InitiatedBy, TargetResources, CorrelationId
+| top 200 by TimeGenerated desc</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Windows lateral movement context</summary>
+          <p>Network (3) and remote interactive (10) logons are leads. Correlate target, source, account and EDR process evidence.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Windows lateral movement context query"><code>SecurityEvent
+| where TimeGenerated &gt;= ago(24h) and Computer =~ &quot;ir-workstation.example&quot;
+| where EventID in (4624, 4625) and LogonType in (3, 10)
+| project TimeGenerated, Computer, EventID, Account, IpAddress, LogonType
+| top 200 by TimeGenerated desc</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Windows process creation</summary>
+          <p>Event 4688 requires process creation auditing; command lines require an additional audit policy.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Windows process creation query"><code>SecurityEvent
+| where TimeGenerated &gt;= ago(24h) and Computer =~ &quot;ir-workstation.example&quot; and EventID == 4688
+| project TimeGenerated, Computer, Account, NewProcessName, CommandLine
+| top 200 by TimeGenerated desc</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>Windows group changes and audit log clearing</summary>
+          <p>Check 4728/4732/4756 membership additions and 1102 log clearing against authorized changes.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="Windows group changes and audit log clearing query"><code>SecurityEvent
+| where TimeGenerated &gt;= ago(24h) and Computer =~ &quot;ir-workstation.example&quot; and EventID in (1102, 4728, 4732, 4756)
+| project TimeGenerated, Computer, EventID, Activity, Account
+| top 200 by TimeGenerated desc</code></pre>
+          </div>
+        </details>
+        <details class="hunt-query">
+          <summary>CEF firewall and proxy IP pivot</summary>
+          <p>Check DeviceAction before treating a log entry as allowed traffic. Review both directions and NAT fields in the original event.</p>
+          <div class="hunt-code">
+            <button class="button button-ghost hunt-copy" type="button" hidden>Copy query</button>
+            <pre tabindex="0" aria-label="CEF firewall and proxy IP pivot query"><code>CommonSecurityLog
+| where TimeGenerated &gt;= ago(24h) and (SourceIP == &quot;192.0.2.25&quot; or DestinationIP == &quot;192.0.2.25&quot;)
+| project TimeGenerated, DeviceVendor, DeviceProduct, DeviceAction, SourceIP, DestinationIP, DestinationPort, RequestURL
+| top 200 by TimeGenerated desc</code></pre>
+          </div>
+        </details>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
