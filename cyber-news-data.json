@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-11-28T23:56:29.791643+00:00",
+  "generatedAt": "2026-11-29T07:53:37.510213+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA",
+      "url": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-11-29T02:23:36+00:00",
+      "description": "pCloud says a cyberattack on its pCloud Pass password manager exposed a small number of user email addresses and led to login attempts that triggered automatic security alerts.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/pCloud-Data-Breach.webp",
+      "topic": "Data breach",
+      "kind": "News"
+    },
     {
       "title": "Critical Erlang/OTP Flaw Could Let Hackers Impersonate TLS Servers and Intercept Encrypted Traffic",
       "url": "https://cybersecuritynews.com/critical-erlang-otp-flaw/",
@@ -55,17 +66,6 @@
       "description": "Suspected Vietnam-linked WeaveLotus hackers compromised five Thai and Philippine targets and conducted reconnaissance against Indonesian agencies.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj19T-kU1dmVfKt2PtUQ2I25MGovj8kmv6lMkk6inlif4yLeezJS4kVRTvsARL5UkpTT66jYru6k2b5bmWfjjlkmG4JznSKmkmd4ldXcyxTw3xsU5nP6_jxfWMw9thW37m5usfr-eWAZBHq6bPuS613CIx9XgWxPcSVFcZVgz_9tWd5Nu8YWAxexuqcVPrN/s1700-nu-rw-lo-l85-e365/data.jpg",
       "topic": "Threat intelligence",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Set Freezer Controls to 100\u00b0C, Then Lock Technicians Out of the System",
-      "url": "https://cybersecuritynews.com/freezer-control-cyberattack/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-11-27T14:52:38+00:00",
-      "description": "Hackers changed a freezer chamber\u2019s temperature setting to 100\u00b0C at Salamerija Alpija, a meat processing plant in Tolmin, Slovenia.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/Hackers-Set-Freezer-Controls-to-100\u00b0C.webp",
-      "topic": "News",
       "kind": "News"
     },
     {
