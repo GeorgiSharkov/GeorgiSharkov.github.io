@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-11-29T07:53:37.510213+00:00",
+  "generatedAt": "2026-11-29T18:12:20.396301+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
+      "url": "https://cybersecuritynews.com/new-balance-japan-data-breach/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-11-29T16:47:04+00:00",
+      "description": "New Balance Japan says up to 3.74 million customer records from its official online store were exposed after an attacker gained unauthorized access to KARTE, a service run by Japanese software company PLAID.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/New-Balance-Japan-Data-Breach.webp",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "SAT Provider College Board Hacked, Exposing User Data and Triggering Password Resets",
+      "url": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-11-29T11:07:42+00:00",
+      "description": "College Board, the nonprofit that administers the SAT, disclosed a cyberattack that exposed users\u2019 names and email addresses and allowed hackers to initiate password resets for some accounts.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/SAT-Provider-College-Board-Hacked.webp",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33544",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-11-29T09:24:12+00:00",
+      "description": "The \"SANS 2026 Holiday Hack Challenge\u00e2\u201e\u00a2: The Pyramid on the Ice\" is now open and can be found here.",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
+    },
+    {
+      "title": "&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33542",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-11-29T09:23:32+00:00",
+      "description": "YARA-X&#;x26;#;39;s 1.24.0 release brings 8 improvements and 15 bugfixes.",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
+    },
+    {
+      "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33540",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-11-29T09:21:14+00:00",
+      "description": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
+    },
+    {
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-11-29T08:30:58+00:00",
+      "description": "The incident is under investigation with the White House\u2019s National Security Council and Homeland Security Council.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2024/03/Pentagon.jpeg",
+      "topic": "News",
+      "kind": "News"
+    },
     {
       "title": "Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA",
       "url": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/",
@@ -25,17 +91,6 @@
       "kind": "News"
     },
     {
-      "title": "Kenya eCitizen Data Breach \u2013 Hackers Reportedly Leak Identity Records of 32 Million Kenyans",
-      "url": "https://cybersecuritynews.com/kenya-ecitizen-data-breach/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-11-28T09:14:31+00:00",
-      "description": "Hackers have reportedly begun publishing identity records from Kenya\u2019s eCitizen platform on the dark web. Nation\u2019s review of the leaked eCitizen files found that the attackers had accessed data on 32,128,394 Kenyans.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/Kenya-eCitizen-Data-Breach.webp",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
       "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
       "source": "The Hacker News",
@@ -43,17 +98,6 @@
       "publishedAt": "2026-11-28T08:08:11+00:00",
       "description": "pCloud Pass confirms a cyber attack exposed some user email addresses and involved login attempts, but says stored passwords remain secure.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1700-nu-rw-lo-l85-e365/pcloud.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Telegram Warns iPhone Users Are Being Hacked on a Massive Scale; Just Visiting a Website Could Be Enough",
-      "url": "https://cybersecuritynews.com/iphone-users-are-being-hacked/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-11-28T04:48:49+00:00",
-      "description": "Telegram is sending security alerts to iPhone users running older versions of iOS, CEO Pavel Durov said on November 27.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/iPhone-Users-Are-Being-Hacked.webp",
       "topic": "News",
       "kind": "News"
     },
@@ -124,55 +168,11 @@
       "kind": "News"
     },
     {
-      "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-      "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-11-27T07:36:14+00:00",
-      "description": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/09/SAP_vulnerability-patches.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
       "title": "ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)",
       "url": "https://isc.sans.edu/diary/rss/33554",
       "source": "SANS ISC",
       "sourceUrl": "https://isc.sans.edu/",
       "publishedAt": "2026-11-25T02:00:03+00:00",
-      "description": "Open the original report for full details and source context.",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "url": "https://isc.sans.edu/diary/rss/33550",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-11-24T02:32:00+00:00",
-      "description": "This subnet is assigned to a web hosting and virtual private server (VPS) provider BANATSYNC SRL with AS198364, located in Timisoara, Romania. This graph shows the DShield sensor activity over the past 90 days for this subnet and it is still ongoing as of\u2026",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)",
-      "url": "https://isc.sans.edu/diary/rss/33552",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-11-24T02:00:04+00:00",
-      "description": "Open the original report for full details and source context.",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "ISC Stormcast For Monday, November 23rd, 2026 https://isc.sans.edu/podcastdetail/10190, (Mon, Nov 23rd)",
-      "url": "https://isc.sans.edu/diary/rss/33548",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-11-23T02:00:04+00:00",
       "description": "Open the original report for full details and source context.",
       "image": "",
       "topic": "DFIR",
