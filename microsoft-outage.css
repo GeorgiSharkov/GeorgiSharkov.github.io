@@ -16,3 +16,14 @@
 
 /* Restored status for the 15 November review. */
 .outage-summary{border-color:#38f1ad77}.outage-badge{color:#38f1ad}.outage-body .outage-howto p{color:#b0bfd7}.outage-body .outage-howto ul{padding-left:24px}
+
+.outage-summary h2,
+.outage-status-card h3 {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  .outage-summary h2 { font-size: clamp(1.45rem, 6vw, 2rem); }
+  .outage-status-card { padding: 1.25rem; }
+  .outage-status-card h3 { font-size: 1.35rem; }
+}

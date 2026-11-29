@@ -28,6 +28,22 @@
   text-underline-offset: .2em;
 }
 
+#hero .hero-copy {
+  container-type: inline-size;
+}
+
+#hero .hero-copy h1 {
+  max-width: none;
+  font-size: clamp(2rem, 12cqi, 5.35rem);
+  line-height: 1.02;
+}
+
+#hero .hero-copy h1 span {
+  margin-block-start: .35em;
+  font-size: .55em;
+  letter-spacing: -.025em;
+}
+
 .shift-panel {
   margin-block: 1.25rem;
   padding: clamp(1rem, 3vw, 2rem);
@@ -40,11 +56,50 @@
 }
 
 .shift-grid > * {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .75rem;
   min-width: 0;
   padding: 1rem;
   border: 1px solid rgba(123, 212, 255, .26);
   border-radius: .65rem;
   background: #10192d;
+}
+
+.shift-grid :is(h2, h3) {
+  margin: 0;
+  font-size: clamp(1.12rem, 1rem + .6vw, 1.48rem);
+  line-height: 1.25;
+  letter-spacing: -.015em;
+  overflow-wrap: anywhere;
+}
+
+.shift-grid p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.shift-grid > * > a {
+  margin-block: auto 0;
+  max-inline-size: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+.threat-brief-library-hero .shift-grid {
+  margin-block-start: 1.25rem;
+}
+
+@media (max-width: 620px) {
+  .shift-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #hero.hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .shift-grid .threat-brief-tab {

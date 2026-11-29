@@ -100,6 +100,10 @@ a {
   text-decoration: none;
 }
 
+:not(pre) > code {
+  overflow-wrap: anywhere;
+}
+
 .page-shell {
   position: relative;
   width: min(1200px, calc(100% - 32px));
@@ -302,7 +306,7 @@ h3,
 
 .hero {
   display: grid;
-  grid-template-columns: 1.2fr 0.9fr;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
   gap: 24px;
   align-items: stretch;
   margin-bottom: 56px;
@@ -1883,6 +1887,7 @@ h2 {
   color: #d9e8ff;
   font: 700 0.95rem/1.6 "Orbitron", sans-serif;
   letter-spacing: 0.03em;
+  overflow-wrap: anywhere;
 }
 
 .terminal-line.is-cyan {
@@ -3414,13 +3419,10 @@ h2 {
 }
 
 .news-secondary-card h3 {
-  display: -webkit-box;
   margin: 12px 0 0;
-  overflow: hidden;
   font-size: clamp(1.05rem, 1.5vw, 1.4rem);
   line-height: 1.2;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
+  overflow-wrap: anywhere;
 }
 
 .news-lead-card a:hover img,
@@ -3556,6 +3558,7 @@ h2 {
   margin: 15px 0 11px;
   font-size: clamp(1.3rem, 1.8vw, 1.75rem);
   line-height: 1.12;
+  overflow-wrap: anywhere;
 }
 
 .news-story-copy p {
@@ -3564,6 +3567,7 @@ h2 {
   overflow: hidden;
   color: #9daccc;
   line-height: 1.5;
+  overflow-wrap: anywhere;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 4;
 }
