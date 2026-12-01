@@ -1,28 +1,149 @@
 {
-  "generatedAt": "2026-11-30T14:18:44.510428+00:00",
-  "count": 16,
+  "generatedAt": "2026-12-01T06:02:02.588167+00:00",
+  "count": 20,
   "stories": [
     {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
       "source": "The Hacker News",
       "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-11-30T12:23:02+00:00",
-      "description": "A critical RabbitMQ flaw lets unauthenticated callers mint privileged tokens on affected OAuth2 deployments, potentially gaining administrator access.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1700-nu-rw-lo-l85-e365/rabbitmq.jpg",
+      "publishedAt": "2026-12-01T05:10:24+00:00",
+      "description": "CISA adds actively exploited Rejetto HFS and TYPO3 flaws to its KEV catalog, with an HFS server compromised to support attacks targeting Check Point.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhduix_BoU74-W3_CAP_JZj6x8gpCgJE_PasM8nMrlWGeyS3Ocuo5QuJZdIO6LWWbAUP-kZI9rWUzBBwQefs8if9RGkKf1mrTCcKTUg403Nisnr5ro7KkqTHLkG1bqiPqGcrpx5St7lwhJ1Qg37Cd16AAOedrK33dMuwM4oIwHO6C_9ZJfXWdQqXQfmuUPf/s1700-nu-rw-lo-l85-e365/cisa.png",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Google Authenticator Update Crashes on iPhones, Then Locks Users Out of Accounts",
+      "url": "https://cybersecuritynews.com/google-authenticator-5-2-2-crashes-at-launch/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-01T04:23:27+00:00",
+      "description": "A Google Authenticator update released on November 30, 2026, is crashing on some iPhones running iOS 27, leaving users unable to sign in to accounts that require a one-time code.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Google-Authenticator-Update-Crashes-on-iPhones.webp",
       "topic": "Identity",
       "kind": "News"
     },
     {
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-11-30T12:04:14+00:00",
-      "description": "ThreatBook has discontinued CyberStrikeAI after attackers abused the AI penetration testing tool, though independent forks remain accessible.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihlNUzjWAY_QykmrTP0aDu2ATGVPIg-xBZzyBdYqfRqARShZdL0-GpGlmj8KKNHQ-l6Yhzy1UEciyX1cGQYpYUx0soXN37ICfPhH7-TDrlLQHoI0bCKZ9YaLBvWbhlYvjtNpO7EHLHWx9upzVovS5zGXgLdbXumvGsAris9utNvZQUh0zBXRCVbQ8o-e-J/s1700-nu-rw-lo-l85-e365/CyberStrikeAI.jpg",
+      "title": "Anthropic\u2019s Claude Discovers Theoretical Attack on NIST Post-Quantum Cryptography Standards",
+      "url": "https://cybersecuritynews.com/claude-post-quantum-cryptography-attack/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-01T04:03:42+00:00",
+      "description": "Anthropic has published research from an unreleased Claude model that identifies a theoretical quantum attack on some of the mathematics behind two NIST post-quantum cryptography standards.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Claude-post-quantum-cryptography-attack.webp",
       "topic": "News",
       "kind": "News"
+    },
+    {
+      "title": "Spyware in Apple\u2019s App Store for Six Months Could Steal WhatsApp Chats and Record Conversations",
+      "url": "https://cybersecuritynews.com/spyware-hid-in-apples-app-store/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-01T03:22:31+00:00",
+      "description": "An iPhone app that claimed to check mobile signal and call quality spent about six months on Apple\u2019s App Store before researchers exposed it as spyware.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Spyware-Hid-in-Apples-App-Store.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-01T02:29:47+00:00",
+      "description": "Anthropic's Claude discovers a theoretical quantum attack on structured lattices, but current ML-KEM and ML-DSA standards remain secure against it.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM_0wvLhQvwoXi6OAlaPQ2ZAQ8yab8KxfcdC_4ZDasZ0GZoQxhbxXF1UGDZihcvavgB7n6PwDMUSs89a3ILRaGmMFPI-RuG_gEqNIOKsWtQTNjdR7tF9Lc5lXyMxuG_HBzDb5cffN1DADnDpUQlget24nPeQhNrwDRzQl9z1QFnJX0QB1wIwUUT8pbyAs/s1700-nu-rw-lo-l85-e365/Anthropic.png",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33560",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-01T02:00:02+00:00",
+      "description": "Open the original report for full details and source context.",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
+    },
+    {
+      "title": "Anthropic Brings Claude Security Scans to GitHub Pull Requests",
+      "url": "https://cybersecuritynews.com/claude-security-scans-to-github/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-01T01:57:54+00:00",
+      "description": "Anthropic has expanded its Claude Security plugin for Claude Code to scan GitHub pull requests for vulnerabilities before they merge.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Claude-Security-Scans-to-GitHub.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-11-30T18:55:41+00:00",
+      "description": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/09/cloud-load-balancer-Netscaler-application-delivery.jpeg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "\u20184HTTP2SHELL\u2019 Cacti Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-11-30T18:38:45+00:00",
+      "description": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/10/php-exploit-code.webp",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+      "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-11-30T18:27:07+00:00",
+      "description": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2025/10/bank-finance-lender-credit-union-hack.jpeg",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-11-30T17:53:41+00:00",
+      "description": "CertiK demonstrates Weight2Shell, an AI backdoor technique that uses floating-point differences to trigger hardware-specific agent tool calls.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq2MJj90z6x4GleZm2EwZ9wESR69ASr1pqT3w3NTt7Lccx5iXdzU8yeikS9udkYPlhqQKNMk3AQgsukQKbKZgzTuQf1ILoob6fneDeHM8x6dagfTFNGqpMxIFmuAEf-_wV9aQSmzYkR3WX7XSwK2c9b6-ObgIs5rtf0pl84734pVhaphwYz3C_AZSeDH32/s1700-nu-rw-lo-l85-e365/ai-models.jpg",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-11-30T16:38:52+00:00",
+      "description": "GreedyRat hijacks Android TV boxes to sell residential bandwidth, with researchers estimating more than 100,000 daily active nodes.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuA97ApO38qgDS4eWumWTXoYFsY00GsioSdgwVmSmO9FIFfkbp1ttRVeUq18cogESoje8nK7WwlsRUS2aSNXxq8joaDOpeFObaN3YlZBm86aafqN5gPrylT_11tx08mjpVSaOLNzfv2qCItsqXQ9Ri_V2S6hFU2jxkvSezS1dLIsjxQUMcHm6fQnUR2_A/s1700-nu-rw-lo-l85-e365/android-botnet.jpg",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33556",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-11-30T16:34:34+00:00",
+      "description": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting one that does a bit\u2026",
+      "image": "",
+      "topic": "Malware",
+      "kind": "DFIR"
     },
     {
       "title": "Quantum and Cybersecurity \u2013 Everything You Wanted to Know, but Were Afraid to Ask",
@@ -32,50 +153,6 @@
       "publishedAt": "2026-11-30T12:00:00+00:00",
       "description": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today\u2019s encryption.",
       "image": "https://www.securityweek.com/wp-content/uploads/2026/02/Quantum-Chip-NIST.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-11-30T10:43:14+00:00",
-      "description": "RubyGems.org fixes a critical gem upload flaw chained with a Ruby memory corruption bug to demonstrate code execution in local testing.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kOAlrNdJPeiYZ8iWNwxba58TktUoF3Ei1ERYUi2vmGcBHdmyaB2FsRHJ0hTkr6DB4ZbMrqK02q-SVbKjpLfunNog-q9O-AXRBuhbOIa4u3p4BXA_9pQt4qZYA9hgc3nxHip1HUIKXaWq7yF7p-6sQ6jYxjYs67wS_CqiGYt4cTP8lr-ZvzFfV5WaMTk/s1700-nu-rw-lo-l85-e365/rubygems.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Boston Scientific Data Breach Exposes 177,000 People",
-      "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-11-30T10:02:45+00:00",
-      "description": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-11-30T08:51:11+00:00",
-      "description": "Godfather Tech Android malware targets 182 banks and 38 crypto and payment platforms with phishing overlays, remote control, and AI profiling.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1700-nu-rw-lo-l85-e365/android-trojan.jpg",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
-      "title": "UK\u2019s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-      "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-11-30T08:22:53+00:00",
-      "description": "The United Kingdom",
-      "image": "https://www.securityweek.com/wp-content/uploads/2025/06/UK_Cyberwarfare.jpg",
       "topic": "News",
       "kind": "News"
     },
@@ -91,17 +168,6 @@
       "kind": "DFIR"
     },
     {
-      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33556",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-11-29T21:02:10+00:00",
-      "description": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting one that does a bit\u2026",
-      "image": "",
-      "topic": "Malware",
-      "kind": "DFIR"
-    },
-    {
       "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
       "url": "https://isc.sans.edu/diary/rss/33544",
       "source": "SANS ISC",
@@ -111,28 +177,6 @@
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
-    },
-    {
-      "title": "&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33542",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-11-29T09:23:32+00:00",
-      "description": "YARA-X&#;x26;#;39;s 1.24.0 release brings 8 improvements and 15 bugfixes.",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-11-29T08:30:58+00:00",
-      "description": "The incident is under investigation with the White House\u2019s National Security Council and Homeland Security Council.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2024/03/Pentagon.jpeg",
-      "topic": "News",
-      "kind": "News"
     },
     {
       "title": "CTO of \u2018RansomwareHelp\u2019 Indicted for Wire Fraud",
@@ -192,9 +236,8 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "error",
-      "stories": 0,
-      "message": "not well-formed (invalid token): line 1, column 119"
+      "status": "ok",
+      "stories": 4
     },
     {
       "name": "Krebs on Security",
