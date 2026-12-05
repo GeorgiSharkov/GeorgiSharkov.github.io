@@ -1,7 +1,62 @@
 {
-  "generatedAt": "2026-12-05T08:20:18.095357+00:00",
+  "generatedAt": "2026-12-05T18:21:50.199243+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-05T17:28:53+00:00",
+      "description": "The FBI warns hackers are using AI agents to automate cyberattacks against government, law enforcement, and critical infrastructure worldwide.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1700-nu-rw-lo-l85-e365/fbi-ai.png",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
+      "url": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-05T11:52:13+00:00",
+      "description": "Attackers began targeting a critical vulnerability in JetBrains TeamCity On-Premises just one day after its public disclosure. The issue, tracked as CVE-2026-136858, allows an attacker without a TeamCity account to impersonate an authorized build agent.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/TeamCity-Vulnerability-Exploited.webp",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-05T11:17:01+00:00",
+      "description": "Google Chrome will distrust certificate chains containing P-256 CA keys from March 15, 2027, requiring affected sites to replace their certificates.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1700-nu-rw-lo-l85-e365/chrome-tls.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-05T11:16:48+00:00",
+      "description": "A report featuring 10 cybersecurity companies examines AI agent governance, digital trust, threat detection, and evolving enterprise defenses.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1700/state.png",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-05T11:04:59+00:00",
+      "description": "Two Veeam and eight OpenEMR flaws face active exploitation, with OpenEMR honeypots recording over 1,000 attacks involving credential theft and implant",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1700-nu-rw-lo-l85-e365/open-veeam.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
     {
       "title": "NIST Urges Urgent Shift to Quantum-Safe Encryption Following Anthropic AI Research",
       "url": "https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/",
@@ -21,28 +76,6 @@
       "publishedAt": "2026-12-05T06:30:10+00:00",
       "description": "CISA has warned that attackers are exploiting a critical Microsoft Azure API Management vulnerability that allows unauthorized administrative operations.",
       "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-Azure-API-Authorization-Vulnerability.webp",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-05T05:55:22+00:00",
-      "description": "Apple removed UltraMob spyware after six months on the App Store, where it targeted Italian iPhone users under the guise of a support app.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1700-nu-rw-lo-l85-e365/apple-spyware.png",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-05T05:51:09+00:00",
-      "description": "CISA adds three exploited PingIDM and Azure API Management flaws to its KEV catalog, setting a December 7 patch deadline for federal agencies",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1700-nu-rw-lo-l85-e365/cisaa.png",
       "topic": "Vulnerability",
       "kind": "News"
     },
@@ -69,17 +102,6 @@
       "kind": "DFIR"
     },
     {
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-04T16:16:11+00:00",
-      "description": "EAGERBEE attacks in Russia and Belarus use a newly documented HiveMind plugin supporting 52 commands, including data exfiltration and lateral movement",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1700-nu-rw-lo-l85-e365/malware-here.png",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
       "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
       "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
       "source": "SecurityWeek",
@@ -91,17 +113,6 @@
       "kind": "News"
     },
     {
-      "title": "80,409 Espionage Commands by Chinese-Speaking Hackers Exposed on GitHub",
-      "url": "https://cybersecuritynews.com/chinese-espionage-commands-exposed/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-04T14:24:17+00:00",
-      "description": "A Chinese-speaking cyber espionage operation used public GitHub repositories to send commands to compromised computers for two years.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/80409-Espionage-Commands-Exposed-in-GitHub.webp",
-      "topic": "Threat intelligence",
-      "kind": "News"
-    },
-    {
       "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
       "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
       "source": "SecurityWeek",
@@ -110,17 +121,6 @@
       "description": "Experts commented on the NSA\u2019s call to speed up the post-quantum transition, Anthropic\u2019s research, and crypto agility.",
       "image": "https://www.securityweek.com/wp-content/uploads/2026/06/Feedback-Friday.jpeg",
       "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-04T12:02:04+00:00",
-      "description": "GitHub commit history exposes 80,409 espionage commands targeting victims in 23 countries over two years of ShadowCloud operations.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1700-nu-rw-lo-l85-e365/chinese-github.png",
-      "topic": "Threat intelligence",
       "kind": "News"
     },
     {
