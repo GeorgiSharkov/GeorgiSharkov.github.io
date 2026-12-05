@@ -1,7 +1,62 @@
 {
-  "generatedAt": "2026-12-04T22:41:43.309559+00:00",
+  "generatedAt": "2026-12-05T08:20:18.095357+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "NIST Urges Urgent Shift to Quantum-Safe Encryption Following Anthropic AI Research",
+      "url": "https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-05T06:47:40+00:00",
+      "description": "The U.S. National Institute of Standards and Technology (NIST) plans to speed up the retirement of cryptography that future quantum computers could break.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/nist-zero-trust-implementations.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
+      "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-05T06:30:10+00:00",
+      "description": "CISA has warned that attackers are exploiting a critical Microsoft Azure API Management vulnerability that allows unauthorized administrative operations.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-Azure-API-Authorization-Vulnerability.webp",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-05T05:55:22+00:00",
+      "description": "Apple removed UltraMob spyware after six months on the App Store, where it targeted Italian iPhone users under the guise of a support app.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1700-nu-rw-lo-l85-e365/apple-spyware.png",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-05T05:51:09+00:00",
+      "description": "CISA adds three exploited PingIDM and Azure API Management flaws to its KEV catalog, setting a December 7 patch deadline for federal agencies",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1700-nu-rw-lo-l85-e365/cisaa.png",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "G.SKILL\u2019s Official Website Hacked to Deliver Windows Malware Via Software Downloads",
+      "url": "https://cybersecuritynews.com/g-skills-official-website-hacked/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-05T02:12:14+00:00",
+      "description": "Download links on G.SKILL\u2019s official website sent Windows users to a lookalike domain serving malicious installers disguised as the company\u2019s software.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/G.SKILLs-Official-Website-Hacked.webp",
+      "topic": "Malware",
+      "kind": "News"
+    },
     {
       "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
       "url": "https://isc.sans.edu/diary/rss/33576",
@@ -47,39 +102,6 @@
       "kind": "News"
     },
     {
-      "title": "Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers",
-      "url": "https://cybersecuritynews.com/4everable2shell-flaw/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-04T14:10:29+00:00",
-      "description": "Hackers exploit 4EverAble2Shell to gain root access on vulnerable N-able N-central servers and deploy malware.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Exploit-N-able-N-central-4EverAble2Shell-Flaw-to-Gain-Root-Access-on-IT-Servers.webp",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "DeepSeek May Restrict Open-Source AI Models Over Risks of Large-Scale Cyberattacks",
-      "url": "https://cybersecuritynews.com/deepseek-restrict-open-source-ai-models/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-04T14:04:12+00:00",
-      "description": "DeepSeek may withhold downloads of some of its most advanced AI models if internal testing cannot show a sufficient margin of safety against risks such as large-scale cyberattacks.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/DeepSeek-Restrict-Open-Source-AI-Models.webp",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "PhantomScan Malware Abuses Signed Canon Utility to Execute Malicious Code on Windows PCs",
-      "url": "https://cybersecuritynews.com/phantomscan-malware/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-04T13:56:29+00:00",
-      "description": "PhantomScan abuses a signed Canon utility and hijacked business emails to execute malicious code on Windows PCs.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/PhantomScan-Malware-Abuses-Signed-Canon-Utility-to-Execute-Malicious-Code-on-Windows-PCs.webp",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
       "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
       "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
       "source": "SecurityWeek",
@@ -113,17 +135,6 @@
       "kind": "News"
     },
     {
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-04T11:36:14+00:00",
-      "description": "Alibaba Cloud says it will stop sending AI agents prompts seeking local data and operating instructions as part of its anti-abuse measures.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1700-nu-rw-lo-l85-e365/alibaba-prompt.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
       "title": "Acquia Data Breach Puts Customer Credentials at Risk",
       "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
       "source": "SecurityWeek",
@@ -132,17 +143,6 @@
       "description": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.",
       "image": "https://www.securityweek.com/wp-content/uploads/2025/11/website-system-security-hacked.jpeg",
       "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-04T11:01:47+00:00",
-      "description": "Researchers identified 8,427 exposed ARTEX consoles by IP address, with 7,596 first appearing after the AI hacking framework's GitHub removal.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1700-nu-rw-lo-l85-e365/MAIN.jpg",
-      "topic": "News",
       "kind": "News"
     },
     {
