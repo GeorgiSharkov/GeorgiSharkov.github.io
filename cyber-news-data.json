@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-05T18:21:50.199243+00:00",
+  "generatedAt": "2026-12-06T00:30:12.209614+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "British Spy Chief Warns of AI\u2019s \u2018Catastrophic Risks\u2019 and Cyber Disruption Ahead",
+      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-05T18:48:22+00:00",
+      "description": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography",
+      "url": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-05T18:25:15+00:00",
+      "description": "OpenAI and Anthropic confirmed that researchers at the two companies independently discovered weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/OpenAI-and-Anthropic-Cryptography-Weaknesses.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-05T18:12:30+00:00",
+      "description": "OpenAI and Anthropic say their researchers found cryptographic weaknesses behind the NSA warning, but NIST's post-quantum standards are unaffected.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1700-nu-rw-lo-l85-e365/open-ai.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
     {
       "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
       "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
@@ -47,17 +80,6 @@
       "kind": "News"
     },
     {
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-05T11:04:59+00:00",
-      "description": "Two Veeam and eight OpenEMR flaws face active exploitation, with OpenEMR honeypots recording over 1,000 attacks involving credential theft and implant",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1700-nu-rw-lo-l85-e365/open-veeam.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
       "title": "NIST Urges Urgent Shift to Quantum-Safe Encryption Following Anthropic AI Research",
       "url": "https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/",
       "source": "Cybersecurity News",
@@ -77,17 +99,6 @@
       "description": "CISA has warned that attackers are exploiting a critical Microsoft Azure API Management vulnerability that allows unauthorized administrative operations.",
       "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-Azure-API-Authorization-Vulnerability.webp",
       "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "G.SKILL\u2019s Official Website Hacked to Deliver Windows Malware Via Software Downloads",
-      "url": "https://cybersecuritynews.com/g-skills-official-website-hacked/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-05T02:12:14+00:00",
-      "description": "Download links on G.SKILL\u2019s official website sent Windows users to a lookalike domain serving malicious installers disguised as the company\u2019s software.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/G.SKILLs-Official-Website-Hacked.webp",
-      "topic": "Malware",
       "kind": "News"
     },
     {
@@ -132,17 +143,6 @@
       "description": "The attackers accessed names, email addresses, phone numbers, and delivery locations.",
       "image": "https://www.securityweek.com/wp-content/uploads/2025/11/Doordash.jpeg",
       "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-04T11:34:01+00:00",
-      "description": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2025/11/website-system-security-hacked.jpeg",
-      "topic": "Identity",
       "kind": "News"
     },
     {
