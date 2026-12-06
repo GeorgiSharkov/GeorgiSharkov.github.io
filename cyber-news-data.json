@@ -1,29 +1,7 @@
 {
-  "generatedAt": "2026-12-06T08:03:30.374064+00:00",
+  "generatedAt": "2026-12-06T18:09:21.360036+00:00",
   "count": 16,
   "stories": [
-    {
-      "title": "FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks on US Government and Businesses",
-      "url": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-06T06:08:51+00:00",
-      "description": "The Federal Bureau of Investigation (FBI) has warned that hackers are using an AI tool called ARTEX to automate cyberattacks against US government agencies and private companies.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/FBI-Warns-ARTEX-Automated-Cyberattacks.webp",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
-      "url": "https://cybersecuritynews.com/woolworths-data-breach-2/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-06T02:34:06+00:00",
-      "description": "Woolworths Group has confirmed that cybercriminals stole customer information after breaking into a database holding about 14 million Australian customer and Everyday Rewards member records.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Woolworths-Data-Breach-1.webp",
-      "topic": "News",
-      "kind": "News"
-    },
     {
       "title": "British Spy Chief Warns of AI\u2019s \u2018Catastrophic Risks\u2019 and Cyber Disruption Ahead",
       "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
@@ -32,17 +10,6 @@
       "publishedAt": "2026-12-05T18:48:22+00:00",
       "description": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.",
       "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography",
-      "url": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-05T18:25:15+00:00",
-      "description": "OpenAI and Anthropic confirmed that researchers at the two companies independently discovered weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/OpenAI-and-Anthropic-Cryptography-Weaknesses.webp",
       "topic": "News",
       "kind": "News"
     },
@@ -69,17 +36,6 @@
       "kind": "News"
     },
     {
-      "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
-      "url": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-05T11:52:13+00:00",
-      "description": "Attackers began targeting a critical vulnerability in JetBrains TeamCity On-Premises just one day after its public disclosure. The issue, tracked as CVE-2026-136858, allows an attacker without a TeamCity account to impersonate an authorized build agent.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/TeamCity-Vulnerability-Exploited.webp",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
       "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
       "source": "The Hacker News",
@@ -100,6 +56,17 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1700/state.png",
       "topic": "News",
       "kind": "News"
+    },
+    {
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "url": "https://isc.sans.edu/diary/rss/33576",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-04T17:26:31+00:00",
+      "description": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web\u2026",
+      "image": "",
+      "topic": "Vulnerability",
+      "kind": "DFIR"
     },
     {
       "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
@@ -133,6 +100,39 @@
       "image": "https://www.securityweek.com/wp-content/uploads/2025/11/Doordash.jpeg",
       "topic": "News",
       "kind": "News"
+    },
+    {
+      "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
+      "url": "https://isc.sans.edu/diary/rss/33574",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-04T02:30:12+00:00",
+      "description": "Open the original report for full details and source context.",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
+    },
+    {
+      "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+      "url": "https://isc.sans.edu/diary/rss/33568",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-03T22:54:45+00:00",
+      "description": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and\u2026",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
+    },
+    {
+      "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
+      "url": "https://isc.sans.edu/diary/rss/33546",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-03T03:17:01+00:00",
+      "description": "&#;x26;#;x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor&#;x26;#;39;s Degree in Applied Cybersecurity (BACS) program &#;x26;#;x5b;1].",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
     },
     {
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -192,8 +192,9 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "ok",
-      "stories": 4
+      "status": "error",
+      "stories": 0,
+      "message": "not well-formed (invalid token): line 1, column 119"
     },
     {
       "name": "Krebs on Security",
@@ -202,9 +203,8 @@
     },
     {
       "name": "SANS ISC",
-      "status": "error",
-      "stories": 0,
-      "message": "Feed XML declarations are not permitted"
+      "status": "ok",
+      "stories": 4
     }
   ]
 }
