@@ -1,7 +1,106 @@
 {
-  "generatedAt": "2026-12-07T00:33:55.084225+00:00",
+  "generatedAt": "2026-12-07T08:52:25.274463+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "Hackers Exploit OpenMage Magento Zero-Day Flaw to Install Web Shells on E-Commerce Servers",
+      "url": "https://cybersecuritynews.com/openmage-magento-zero-day-flaw/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-07T08:51:24+00:00",
+      "description": "A flaw in OpenMage LTS 20.19.1 was exploited to install a web shell, enabling remote server access and command execution.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Exploit-OpenMage-Magento-Zero-Day-Flaw-to-Install-Web-Shells-on-E-Commerce-Servers.webp",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-07T08:28:10+00:00",
+      "description": "Patchwork targeted 123 organizations across Pakistan, China, and Sri Lanka, using compromised mailboxes to deliver the BADNEWS backdoor.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghuJ3_xcf3JYVrqvVeZqgForrAV6X3qySPWBEL3Co1WYf1WlVqkqjddhLZGiao2QJxMgHVtKyoRpckZfXDGB2Yo3j8u0PXmJ5eKQ71CnGbmW7L0UA5E_wq6o06ByIbAHkU0ikGZIJSCWsSnTQ8O8xUNxR7DJw6_uTJ0DXtp1Mm4MfoGC-b9e5sW_EJbhBm/s1700-nu-rw-lo-l85-e365/badnews.png",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-07T07:48:45+00:00",
+      "description": "The flaw allows an unauthenticated attacker to read a recipient\u2019s emails or send mail on their behalf.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Exchange.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Top 10 Best 5G Security Solutions in 2026 [Ranked & Scored]",
+      "url": "https://cybersecuritynews.com/best-5g-security-solutions/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-07T07:35:19+00:00",
+      "description": "5G is software-defined, cloud-native, and a bigger attack surface \u2014 we ranked the 10 best 5G security solutions of 2026. Palo Alto Networks leads.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/Best-5G-Security-Solutions-1.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Top 10 Best Tabletop Exercise & Cyber Drill Providers in 2026 [Ranked & Scored]",
+      "url": "https://cybersecuritynews.com/best-tabletop-exercise-providers/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-07T07:31:05+00:00",
+      "description": "The time to meet your IR plan isn\u2019t during a breach \u2014 we ranked the 10 best tabletop exercise and cyber drill providers of 2026. Immersive Labs leads.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/Best-Tabletop-Exercise-Cyber-Drill-Providers-.webp",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "Top 10 Best Cyber Range & Hands-On Training Platforms in 2026 [Ranked & Scored]",
+      "url": "https://cybersecuritynews.com/best-cyber-range-platforms/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-07T07:26:49+00:00",
+      "description": "You can\u2019t learn to fight fires by reading about fire \u2014 we ranked the 10 best cyber range and hands-on training platforms of 2026. Hack The Box leads.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/11/Best-Cyber-Range-Hands-On-Training-Platforms.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-07T06:16:21+00:00",
+      "description": "Microsoft confirms active exploitation of Exchange Server zero-day CVE-2026-145693 and reinstates a temporary mitigation pending a permanent patch.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1700-nu-rw-lo-l85-e365/ms-0day.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-07T05:42:14+00:00",
+      "description": "Apache disclosed a critical authentication bypass affecting all Submarine versions, with no patch planned because the project has been retired.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1700-nu-rw-lo-l85-e365/apache-submarine.png",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+      "url": "https://isc.sans.edu/diary/rss/33580",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-07T02:15:11+00:00",
+      "description": "Open the original report for full details and source context.",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
+    },
     {
       "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
       "url": "https://isc.sans.edu/diary/rss/33578",
@@ -12,39 +111,6 @@
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
-    },
-    {
-      "title": "Hackers Use AI to Breach DoorDash and Steal Users\u2019 Home Addresses and Phone Numbers",
-      "url": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-06T12:56:50+00:00",
-      "description": "DoorDash said hackers used automated AI tools to access users\u2019 phone numbers and delivery addresses.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Use-AI-to-Breach-DoorDash-and-Steal-Users-Home-Addresses-and-Phone-Numbers.webp",
-      "topic": "Data breach",
-      "kind": "News"
-    },
-    {
-      "title": "FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks on US Government and Businesses",
-      "url": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-06T06:08:51+00:00",
-      "description": "The Federal Bureau of Investigation (FBI) has warned that hackers are using an AI tool called ARTEX to automate cyberattacks against US government agencies and private companies.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/FBI-Warns-ARTEX-Automated-Cyberattacks.webp",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
-      "url": "https://cybersecuritynews.com/woolworths-data-breach-2/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-06T02:34:06+00:00",
-      "description": "Woolworths Group has confirmed that cybercriminals stole customer information after breaking into a database holding about 14 million Australian customer and Everyday Rewards member records.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Woolworths-Data-Breach-1.webp",
-      "topic": "News",
-      "kind": "News"
     },
     {
       "title": "British Spy Chief Warns of AI\u2019s \u2018Catastrophic Risks\u2019 and Cyber Disruption Ahead",
@@ -58,17 +124,6 @@
       "kind": "News"
     },
     {
-      "title": "OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography",
-      "url": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-05T18:25:15+00:00",
-      "description": "OpenAI and Anthropic confirmed that researchers at the two companies independently discovered weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/OpenAI-and-Anthropic-Cryptography-Weaknesses.webp",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
       "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
       "source": "The Hacker News",
@@ -76,39 +131,6 @@
       "publishedAt": "2026-12-05T18:12:30+00:00",
       "description": "OpenAI and Anthropic say their researchers found cryptographic weaknesses behind the NSA warning, but NIST's post-quantum standards are unaffected.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1700-nu-rw-lo-l85-e365/open-ai.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-05T17:28:53+00:00",
-      "description": "The FBI warns hackers are using AI agents to automate cyberattacks against government, law enforcement, and critical infrastructure worldwide.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1700-nu-rw-lo-l85-e365/fbi-ai.png",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-05T11:17:01+00:00",
-      "description": "Google Chrome will distrust certificate chains containing P-256 CA keys from March 15, 2027, requiring affected sites to replace their certificates.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1700-nu-rw-lo-l85-e365/chrome-tls.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "The State of Cybersecurity in the Age of AI",
-      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-05T11:16:48+00:00",
-      "description": "A report featuring 10 cybersecurity companies examines AI agent governance, digital trust, threat detection, and evolving enterprise defenses.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1700/state.png",
       "topic": "News",
       "kind": "News"
     },
@@ -146,34 +168,12 @@
       "kind": "News"
     },
     {
-      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-04T11:50:11+00:00",
-      "description": "The attackers accessed names, email addresses, phone numbers, and delivery locations.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2025/11/Doordash.jpeg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
       "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
       "url": "https://isc.sans.edu/diary/rss/33574",
       "source": "SANS ISC",
       "sourceUrl": "https://isc.sans.edu/",
       "publishedAt": "2026-12-04T02:30:12+00:00",
       "description": "Open the original report for full details and source context.",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-      "url": "https://isc.sans.edu/diary/rss/33568",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-12-03T22:54:45+00:00",
-      "description": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and\u2026",
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
