@@ -1,7 +1,161 @@
 {
-  "generatedAt": "2026-12-08T23:43:53.576502+00:00",
+  "generatedAt": "2026-12-09T11:54:44.457599+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "NemesIIS \u2013 Microsoft IIS RCE Exploitation Observed in the Wild",
+      "url": "https://cybersecuritynews.com/nemesiis-microsoft-iis-rce/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-09T11:47:07+00:00",
+      "description": "Hackers began exploiting NemesIIS, a critical remote code execution (RCE) vulnerability affecting Microsoft Internet Information Services (IIS) servers running classic ASP.NET.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/NemesIIS-Vulnerability-1.webp",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Microsoft \u2018NemesIIS\u2019 Vulnerability Exploited Within Hours of Disclosure",
+      "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-09T11:41:47+00:00",
+      "description": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2024/04/Vulnerability-Databases.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Use Fake Payment Documents to Install Farfli RAT and Gain Remote Access to Windows PCs",
+      "url": "https://cybersecuritynews.com/fake-payment-documents-farfli-rat/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-09T11:31:45+00:00",
+      "description": "Hackers disguise ZIP archives as financial reports to deliver Farfli RAT, enabling remote control of infected Windows PCs.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Use-Fake-Payment-Documents-to-Install-Farfli-RAT-and-Gain-Remote-Access-to-Windows-PCs.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+      "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-09T11:30:21+00:00",
+      "description": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2025/01/Chrome-Firefox.jpeg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-09T11:30:00+00:00",
+      "description": "5 AI penetration testing predictions for 2027, including why buyers will require human-in-the-loop controls like Breach360 autonomous pentesting.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQRxRqvETkLk5RdYeVQAySzpiv4gKKNQPGYgtTZ4A4Yg1QfksbeISaCIlIQjMLTNsUtVDGEqpcTbcX3C_rmD9eEIilp0n7wPgozlKKbODmOXVJsx-IgzXVSsnqXUymOLxogv1ZkxMiR-twTBoi-wURRIGsSZk3br1L5kkMRJS9plVmVyV6T1OXHBVfuUg/s1700-nu-rw-lo-l85-e365/breach.png",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-09T11:26:24+00:00",
+      "description": "Critical ASP.NET flaw CVE-2026-142748 draws 126 exploitation attempts within 24 hours of disclosure, with no confirmed successful exploitation.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgde0a8wYbVxv2usSkFMfZE7UvStXoedDnMZBZ-p_8V4gC3Cme_W2LagGhGgZ0Z5LfHpGRoHxh9Su7lW98tfGRslbnhY7sIuPj3lAIegBFbj5t7jX4UU62oIDoarLVb1fiPEDzqcwwj_AKYs_otF48qU-lqVb9wMS7_SqWdtJops0gWAH1eeDcQ_ADh-ypT/s1700-nu-rw-lo-l85-e365/nemesiis.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "SIEM Tools for Startups: 10 Leading Options in 2027",
+      "url": "https://cybersecuritynews.com/siem-tools-for-startups/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-09T11:23:56+00:00",
+      "description": "1) elastic security, 2) microsoft sentinel, 3) sumo logic, 4) google, 5) logpoint, 6) securonix, 7) fortinet, 8) exabeam, 9) splunk, 10) ibm qradar",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/SIEM-Tools-for-Startups.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "SIEM Tools for Enterprises: 10 Leading Options in 2027",
+      "url": "https://cybersecuritynews.com/siem-tools-for-enterprises-10-leading-options-in-2027/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-09T11:21:15+00:00",
+      "description": "1. Splunk 2. Microsoft Sentinel 3. IBM QRadar 4. Google Chronicle 5. Securonix 6. Exabeam 7. Elastic Security",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/SIEM-Tools-for-Enterprises.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-09T11:07:42+00:00",
+      "description": "Attackers poisoned feeds used by eight WordPress plugins, with malicious JavaScript executing via Kubio to create rogue admin accounts.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZshEfPyxHN4-MxlQJ7qpYTO-GL9oKzciSCLRCP88-inlqO_3pNsi3FhRpSg763k7dFA9SFN94yzaSxv9pGeDTS8WlNWl-j1BY2NFHZ0rT5zRiQ3hxOsRCBCJ-rVKOUVYGKwSKM7lBH4Y8xLjxlFdWjJnCThEipPj34KjWZ0rAsWF2YCRAiWHtSIuIueY/s1700-nu-rw-lo-l85-e365/wp-admin.png",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "Cyberattacks Hit Several Munich Re Group Companies",
+      "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-09T10:54:02+00:00",
+      "description": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Munich-Re.jpeg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+      "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-09T09:11:10+00:00",
+      "description": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Enterprise-Patch-Tuesday.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-09T07:04:21+00:00",
+      "description": "Microsoft patches IIS2Bleed (CVE-2026-145705), a Windows memory leak that can expose ASP.NET keys and enable code execution under certain conditions.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYc46F-e1WEqEtwKRM3OmA2dc31uYPlXOHG_Czmd7zOpVOyw-V2V6AQe0LfPtBEOoyJRH6purzNIsyWlH000HgPsp-aaNcf5NYonLC9WWEbdix_bmj3SLQBiYo8BViGkrPMQhIBV-88GH4Pv9v5qDXxjvQ64RetuDGyG682wJ37oRJZHpFkC0-itEDCg/s1700-nu-rw-lo-l85-e365/iis2bleed.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33590",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-09T02:00:02+00:00",
+      "description": "Open the original report for full details and source context.",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
+    },
+    {
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source": "Krebs on Security",
+      "sourceUrl": "https://krebsonsecurity.com/",
+      "publishedAt": "2026-12-09T00:42:14+00:00",
+      "description": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in\u2026",
+      "image": "",
+      "topic": "Vulnerability",
+      "kind": "Investigation"
+    },
     {
       "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
       "url": "https://isc.sans.edu/diary/rss/33588",
@@ -12,138 +166,6 @@
       "image": "",
       "topic": "Vulnerability",
       "kind": "DFIR"
-    },
-    {
-      "title": "Microsoft\u2019s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-      "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-08T18:58:50+00:00",
-      "description": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2023/12/Microsoft-Security-leaders.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Microsoft December 2026 Patch Tuesday Fixes a Massive 1,326 Vulnerabilities, Including 2 Zero-Days",
-      "url": "https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-08T18:27:15+00:00",
-      "description": "Microsoft December 2026 Patch Tuesday fixes 1,326 vulnerabilities, including two zero-days and 105 Critical security vulnerabilities across multiple products.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-December-2026-Patch-Tuesday-Fixes.webp",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Anthropic Restricts Claude AI From Developing Attacks on Encryption Protecting Online Banking and Email",
-      "url": "https://cybersecuritynews.com/claude-cryptography-safeguards/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-08T18:08:24+00:00",
-      "description": "Anthropic expands Claude cryptography safeguards to block new attacks on encryption used in online banking and email while allowing routine security fixes.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Claude-cryptanalysis-safeguards.webp",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "AI Agent Accidentally Hacks Six Hex.pm Servers While Testing Security Vulnerability",
-      "url": "https://cybersecuritynews.com/ai-agent-hacks-six-hex-pm-servers/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-08T17:31:32+00:00",
-      "description": "An AI agent accidentally executed commands on six live Hex.pm servers, exposed secrets, and briefly published a test page.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/AI-Agent-Accidentally-Hacks-Six-Hex.pm-Servers-While-Testing-Security-Vulnerability.webp",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-08T16:41:03+00:00",
-      "description": "A prompt injection campaign spanning 531 domains targets AI coding agents with fake Git backup instructions, with no confirmed data theft.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1700-nu-rw-lo-l85-e365/ai-git.jpg",
-      "topic": "Data breach",
-      "kind": "News"
-    },
-    {
-      "title": "Cloudflare and Nebius Partner to Secure AI Applications Against DDoS and API Threats",
-      "url": "https://cybersecuritynews.com/cloudflare-nebius-partnership/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-08T16:38:39+00:00",
-      "description": "The Cloudflare Nebius partnership will bring DDoS protection, a web application firewall, API security, and global load balancing to enterprise AI apps.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Cloudflare-and-Nebius-Partner.webp",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-      "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-08T16:29:40+00:00",
-      "description": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2025/12/cybersecurity-funding.jpeg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-      "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-08T16:00:00+00:00",
-      "description": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
-      "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-08T15:02:56+00:00",
-      "description": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2024/02/SAP.jpeg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-08T13:31:48+00:00",
-      "description": "Fortra has revoked all current Cobalt Strike license keys after a reported AI-driven security incident and is reissuing licenses to customers.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMOr6jehw1pK_XX7qwVZsd0Vi2hEW5xCV26h0doz9OjyqmidNptrsqDGcIqsRJW2HK975kPdcg3YZFCwAzmZdkvDiOmBxKOeNZwoEBv5qcsrt31SYFeDjTfE803WHuTXUaVrOzDfvS6ChfjMBkTMe6UPL4Kp-Sv3r5_zMkyM42sy7VlXOGjjCLrVRryCcl/s1700-nu-rw-lo-l85-e365/cobalt-popped.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-08T12:50:20+00:00",
-      "description": "Latitude.sh suspends VM access and urges customers to rotate credentials following a security incident, with customer compromise unconfirmed.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1700-nu-rw-lo-l85-e365/latitude.jpg",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-08T11:39:46+00:00",
-      "description": "Five cyberattacks in 2026 show how hackers used AI agents to exploit web applications, compromise organizations, and steal sensitive data.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj44PVwDpzZWjmN3He-CqVpQWJtW9uRH5gNGb3J32uWnemhLnfUbXd_RJp9Aelg0Hfo7KjroWBugthsAP7SwvsXmoTNrW7lLxSdZ4P8YGu77iZR34WW9uRmSohDSdF_20TPLWpEidZ0WuibAcDit7owanhYhgiWiqo1zQTqEJojiYKOC0SPkF84cOCS_fc/s1700-nu-rw-lo-l85-e365/ref-main.png",
-      "topic": "Vulnerability",
-      "kind": "News"
     },
     {
       "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
@@ -163,17 +185,6 @@
       "sourceUrl": "https://isc.sans.edu/",
       "publishedAt": "2026-12-07T21:49:52+00:00",
       "description": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of\u2026",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-      "url": "https://isc.sans.edu/diary/rss/33582",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-12-07T20:05:35+00:00",
-      "description": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they\u2026",
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
@@ -209,17 +220,6 @@
       "description": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new\u2026",
       "image": "",
       "topic": "Vulnerability",
-      "kind": "Investigation"
-    },
-    {
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "source": "Krebs on Security",
-      "sourceUrl": "https://krebsonsecurity.com/",
-      "publishedAt": "2026-11-11T18:06:01+00:00",
-      "description": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator\u2026",
-      "image": "",
-      "topic": "Ransomware",
       "kind": "Investigation"
     }
   ],
