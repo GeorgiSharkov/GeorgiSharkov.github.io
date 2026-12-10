@@ -1,5 +1,17 @@
 [
   {
+    "title": "NemesIIS: investigating execution on an exposed IIS server",
+    "url": "nemesiis-cve-2026-142748.html",
+    "published": "2026-12-10",
+    "category": "Vulnerability / IIS incident response",
+    "summary": "Follow CVE-2026-142748 from an inbound request to worker-process evidence, credential exposure and recovery, with a Defender XDR hunt and escalation criteria.",
+    "tags": [
+      "NemesIIS",
+      "Defender XDR",
+      "ASP.NET"
+    ]
+  },
+  {
     "title": "Verisk and INCEPTION: one extortion claim, four domains to hunt",
     "url": "verisk-inception-extortion-claim.html",
     "published": "2026-11-27",
