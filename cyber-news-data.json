@@ -1,7 +1,62 @@
 {
-  "generatedAt": "2026-12-12T06:05:31.995937+00:00",
+  "generatedAt": "2026-12-12T22:39:56.931160+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-12T11:48:35+00:00",
+      "description": "Ledger says a signing flaw can expose keys for Taproot accounts that sent bitcoin with older apps; affected users should update and move funds.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1700-nu-rw-lo-l85-e365/leger.png",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-12T10:53:27+00:00",
+      "description": "HashiCorp says unauthorized access to HCP Terraform affected a small subset of customers and the hosted service remains offline.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1700-nu-rw-lo-l85-e365/hash-corp.jpg",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-12T10:10:06+00:00",
+      "description": "Microsoft observed attackers using ARTEX AI agents to search for machine keys and database credentials on IIS servers compromised via NemesIIS.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1700-nu-rw-lo-l85-e365/artex-iis.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-12T10:06:50+00:00",
+      "description": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2024/03/GitHub.jpeg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-12T09:44:28+00:00",
+      "description": "Microsoft says suspected Turla operators use ShadowWraith to run C# code in memory on infected Windows machines.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1700-nu-rw-lo-l85-e365/windows-csharp.jpg",
+      "topic": "Malware",
+      "kind": "News"
+    },
     {
       "title": "Ryanair Confirms Data Breach Exposing Personal Information of 500,000 Passengers",
       "url": "https://cybersecuritynews.com/ryanair-confirms-data-breach/",
@@ -34,17 +89,6 @@
       "image": "",
       "topic": "Vulnerability",
       "kind": "DFIR"
-    },
-    {
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-11T16:41:37+00:00",
-      "description": "Attackers are exploiting critical Vite flaw CVE-2026-140097 to deploy Havoc using a Rust loader that hides shellcode in battery chemistry data.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1700-nu-rw-lo-l85-e365/vite.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
     },
     {
       "title": "PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications",
@@ -102,28 +146,6 @@
       "kind": "News"
     },
     {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-11T13:37:18+00:00",
-      "description": "Attackers are probing Microsoft\u2019s patched IIS2Bleed flaw, which could expose sensitive server memory and enable RCE under certain IIS configurations.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0Cj8SE-sjfhYYrAFk7M_C2UdvXFNRAUzcHcDTB0fSjUdUiMFQqTO0Itz1ZniRESQV2xq50m-dBawmTR263eNmLyNO6XNL7nsRsofYxBHLgrTXlSMNAjUdNNZ88VgM90J1WdtamWql9JcUA6N_O9QEH_bMDOyfDL6ctlAzsswWGr2jRs9gkkhF8X9OPsDs/s1700-nu-rw-lo-l85-e365/iis2bleed-hack.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-11T13:32:50+00:00",
-      "description": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2024/03/GitHub.jpeg",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
       "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
       "source": "Krebs on Security",
@@ -133,17 +155,6 @@
       "image": "",
       "topic": "Malware",
       "kind": "Investigation"
-    },
-    {
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-11T12:40:00+00:00",
-      "description": "Pentera demonstrates how AI-driven penetration testing exposed a checkout flaw that allowed a $599.99 television order for $0.01.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgpo42tsZt0MMTFKzUF27Uy1hMHsEg2AcZO3FqiwnoOIrLsfiZp37W4eOOkCnZaru9ZHDAThfhIKUYEWrmXLffZUr6bTuzRDdAQp7clMElq65aYRcz3dz3pbvL-GnzPEZ2qrJKI-MQctbpYXRdgRmrQqQPBhd1v74mUu6iwScTm2AyEP8mmUayYStJHgo/s1700-nu-rw-lo-l85-e365/pentera.jpg",
-      "topic": "News",
-      "kind": "News"
     },
     {
       "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
@@ -166,17 +177,6 @@
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-11T12:00:03+00:00",
-      "description": "GitHub confirms its May supply chain attack exposed enterprise customer data and resulted in the theft of about 4,300 internal repositories.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNHRRt27Z-yMlM0-hW4ADMrEfEL8kWTxRpqCcKrbo41rdmikNPBzCbc7lXodMo-HgfENbloFg8lMZDb7PwFu8_Kn-fXZerCOmLAT_DGenKfpnHrjyzetm9oUeSbwjt6WEoW6C-NIhVRkiW9zN9dAQZMHtqH0yt-kkeJ0Z7_WAjsLYpqjqsXnhMaoIVRqU/s1700-nu-rw-lo-l85-e365/github-breach.jpg",
-      "topic": "Data breach",
-      "kind": "News"
     },
     {
       "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
