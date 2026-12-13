@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-12T22:39:56.931160+00:00",
+  "generatedAt": "2026-12-13T13:47:37.314986+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-13T06:14:43+00:00",
+      "description": "StormBamboo sent flood-themed phishing emails to more than 200 targets, mostly Tibetan and Nepalese organizations, to deliver Sliver.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1700-nu-rw-lo-l85-e365/chinese-nepal.jpg",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "Microsoft 365 Outage Leaves Users Stuck in Desktop Sign-In Loops",
+      "url": "https://cybersecuritynews.com/microsoft-365-outage-sign-in-loops/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-13T05:41:30+00:00",
+      "description": "Microsoft has resolved a Microsoft 365 outage that caused sign-in errors for some users of its desktop apps on December 12, 2026.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-365-Outage-Sign-In-Loops.webp",
+      "topic": "News",
+      "kind": "News"
+    },
     {
       "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
       "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
@@ -47,17 +69,6 @@
       "kind": "News"
     },
     {
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-12T09:44:28+00:00",
-      "description": "Microsoft says suspected Turla operators use ShadowWraith to run C# code in memory on infected Windows machines.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1700-nu-rw-lo-l85-e365/windows-csharp.jpg",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
       "title": "Ryanair Confirms Data Breach Exposing Personal Information of 500,000 Passengers",
       "url": "https://cybersecuritynews.com/ryanair-confirms-data-breach/",
       "source": "Cybersecurity News",
@@ -98,17 +109,6 @@
       "publishedAt": "2026-12-11T16:08:55+00:00",
       "description": "PhantomPulse RAT evades detection by running PowerShell without powershell.exe and hiding its C2 server through blockchain transactions.",
       "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/PhantomPulse-RAT-Adds-In-Process-PowerShell-and-Encrypted-Blockchain-C2-Communications.webp",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information",
-      "url": "https://cybersecuritynews.com/github-data-breach-customer/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-11T15:58:42+00:00",
-      "description": "GitHub confirms attackers stole about 4,300 internal repositories and limited customer information after a malicious Nx Console update.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/GitHub-Data-Breach.webp",
       "topic": "News",
       "kind": "News"
     },
