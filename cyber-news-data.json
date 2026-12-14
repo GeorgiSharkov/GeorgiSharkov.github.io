@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-13T13:47:37.314986+00:00",
-  "count": 20,
+  "generatedAt": "2026-12-14T05:51:25.751161+00:00",
+  "count": 16,
   "stories": [
+    {
+      "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+      "url": "https://isc.sans.edu/diary/rss/33620",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-14T02:00:02+00:00",
+      "description": "Open the original report for full details and source context.",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
+    },
+    {
+      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+      "url": "https://isc.sans.edu/diary/rss/33618",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-13T15:02:32+00:00",
+      "description": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these\u2026",
+      "image": "",
+      "topic": "Vulnerability",
+      "kind": "DFIR"
+    },
     {
       "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
       "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
@@ -11,17 +33,6 @@
       "description": "StormBamboo sent flood-themed phishing emails to more than 200 targets, mostly Tibetan and Nepalese organizations, to deliver Sliver.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1700-nu-rw-lo-l85-e365/chinese-nepal.jpg",
       "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "Microsoft 365 Outage Leaves Users Stuck in Desktop Sign-In Loops",
-      "url": "https://cybersecuritynews.com/microsoft-365-outage-sign-in-loops/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-13T05:41:30+00:00",
-      "description": "Microsoft has resolved a Microsoft 365 outage that caused sign-in errors for some users of its desktop apps on December 12, 2026.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-365-Outage-Sign-In-Loops.webp",
-      "topic": "News",
       "kind": "News"
     },
     {
@@ -69,28 +80,6 @@
       "kind": "News"
     },
     {
-      "title": "Ryanair Confirms Data Breach Exposing Personal Information of 500,000 Passengers",
-      "url": "https://cybersecuritynews.com/ryanair-confirms-data-breach/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-12T04:32:40+00:00",
-      "description": "Ryanair confirmed on Friday, December 11, that a data breach at payment provider APEXX exposed personal information belonging to approximately 500,000 passengers.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Ryanair-Confirms-Data-Breach.webp",
-      "topic": "Data breach",
-      "kind": "News"
-    },
-    {
-      "title": "Deloitte Confirms Data Breach Exposing US Employee Payroll Records",
-      "url": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-12T03:42:18+00:00",
-      "description": "Deloitte confirmed a cyberattack exposed personal information tied to US employee payroll records. The firm said no clients or client systems were affected.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Deloitte-Payroll-Data-Breach.webp",
-      "topic": "Data breach",
-      "kind": "News"
-    },
-    {
       "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
       "url": "https://isc.sans.edu/diary/rss/33616",
       "source": "SANS ISC",
@@ -100,17 +89,6 @@
       "image": "",
       "topic": "Vulnerability",
       "kind": "DFIR"
-    },
-    {
-      "title": "PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications",
-      "url": "https://cybersecuritynews.com/phantompulse-rat/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-11T16:08:55+00:00",
-      "description": "PhantomPulse RAT evades detection by running PowerShell without powershell.exe and hiding its C2 server through blockchain transactions.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/PhantomPulse-RAT-Adds-In-Process-PowerShell-and-Encrypted-Blockchain-C2-Communications.webp",
-      "topic": "News",
-      "kind": "News"
     },
     {
       "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
@@ -168,28 +146,6 @@
       "kind": "DFIR"
     },
     {
-      "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
-      "url": "https://isc.sans.edu/diary/rss/33608",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-12-11T12:00:14+00:00",
-      "description": "As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December 31, 2026. It is my turn to be on duty today, and it is a\u2026",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-      "url": "https://isc.sans.edu/diary/rss/33606",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-12-11T02:00:03+00:00",
-      "description": "Open the original report for full details and source context.",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
       "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
       "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
@@ -236,8 +192,9 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "ok",
-      "stories": 4
+      "status": "error",
+      "stories": 0,
+      "message": "not well-formed (invalid token): line 1, column 119"
     },
     {
       "name": "Krebs on Security",
