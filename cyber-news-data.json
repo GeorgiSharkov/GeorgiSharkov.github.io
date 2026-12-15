@@ -1,7 +1,150 @@
 {
-  "generatedAt": "2026-12-15T02:33:08.592352+00:00",
-  "count": 16,
+  "generatedAt": "2026-12-15T23:43:48.033046+00:00",
+  "count": 20,
   "stories": [
+    {
+      "title": "Exposed 122GB ARTEX Backup Reveals Hidden AI Hacking Campaign Targeting Digital Asset",
+      "url": "https://cybersecuritynews.com/exposed-122gb-artex-backup/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-15T18:31:53+00:00",
+      "description": "Exposed 122GB ARTEX backup reveals AI-assisted hacking operations targeting gift card codes and paid AI model credentials.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Exposed-122GB-ARTEX-Backup-Reveals-Hidden-AI-Hacking-Campaign-Targeting-Digital-Asset.webp",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "19 Rogue Firefox Add-ons Masquerade as Bank Support Tools to Steal Logins",
+      "url": "https://cybersecuritynews.com/firefox-add-ons/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-15T18:21:08+00:00",
+      "description": "19 malicious Firefox extensions impersonated banking support tools to steal Banco do Brasil customers' passwords, cookies and OTPs.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/19-Rogue-Firefox-Add-ons-Masquerade-as-Bank-Support-Tools-to-Steal-Logins.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Create 171 Fake GitHub Repositories to Spread ClickFix Password-Stealing Malware",
+      "url": "https://cybersecuritynews.com/171-fake-github-repositories/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-15T17:44:42+00:00",
+      "description": "Hackers used 171 fake GitHub repositories and ClickFix traps to spread Windows password-stealing malware disguised as software.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Create-171-Fake-GitHub-Repositories-to-Spread-ClickFix-Password-Stealing-Malware.webp",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+      "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-15T17:26:33+00:00",
+      "description": "Doppel\u2019s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Doppel.jpg",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "Trezor Confirms Shipping Partner Data Breach Exposed Personal Information of 114,133 Customers",
+      "url": "https://cybersecuritynews.com/trezor-shipping-data-breach/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-15T17:02:46+00:00",
+      "description": "Hardware wallet maker Trezor says a data breach at shipping partner Skladon exposed personal information tied to 114,133 customers across two datasets disclosed in December.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Trezor-Data-Breach.webp",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "Aurascape Raises $55 Million in Series B Funding",
+      "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-15T16:32:56+00:00",
+      "description": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-3.jpeg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-15T16:22:43+00:00",
+      "description": "A supply chain attack on Bex abused public GitHub Actions logs to expose production credentials and Kubernetes secrets.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbHvEFIj2ZdbM1hjNCqqefREg3Gp6CbdobbbFPmFBq1ba3uS2wagC5DZGwgO5AdYJqX2T93A-O72mXr0tR8GlhJgbXcUjHUIFghio_2FNnWCyAFiaNQbWvb-Z9XNY0YaLEYv_ctGExQjncFvJ0sMOLQ6rq5hkFD13zHFxoZ3-n91FB98y35tpeaC3Asu8V/s1700-nu-rw-lo-l85-e365/bex.jpg",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-15T16:10:25+00:00",
+      "description": "Researchers recovered 678 Bitcoin Taproot private keys from signatures with biased nonces; the keys held about 102.83 BTC in August.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2twyvoA5J5un4Ux9nHdaa2Bgok-JKxSBV-X19OY1_6Z4rxQVCtUH_lJarI6_j2DOW4o89zORemDpGy_8eT93lVuZjSqWy8bLSJqeSJz-s3ikhgjWbMJMS7qbPj_jmTkWi3pjkA8EVakhpDjrUIy5DebSXm_c3zHtjOQOLDl7HLARwO7_IXfvwKCmNlI0/s1700-nu-rw-lo-l85-e365/bitcoin-taproot.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-15T14:27:17+00:00",
+      "description": "Apple's iOS 27.3 reintroduces an iCloud Private Relay bug that exposes users' real IP addresses through WebTransport.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN4tkekO8jaS3jwHrsY-hNnexOc4ue0Ow8k5Na_smjVcf4yDMwdirS_EDFfX-MxwKIQDB_MmFWM7_dK-RuA4djeLOe7KWHkI2I-f8fDz70cLxwdPM0soO4t1f_RXJYdAJtzaifq186n9wJFlfGimey1BRttpNWlVAu1tcXRgzpG5Xmx8jAJdtMgaMMZiCT/s1700-nu-rw-lo-l85-e365/apple-ips.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+      "url": "https://isc.sans.edu/diary/rss/33626",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-15T13:33:19+00:00",
+      "description": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
+      "image": "",
+      "topic": "Vulnerability",
+      "kind": "DFIR"
+    },
+    {
+      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia\u2019s Woolworths Grocery Stores",
+      "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-15T13:24:51+00:00",
+      "description": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+      "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-15T13:19:29+00:00",
+      "description": "The Union sanctioned three individuals and a cyber unit within Iran\u2019s IRGC for cyberattacks carried out on EU territory.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2025/03/sanctions.jpeg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-15T12:40:00+00:00",
+      "description": "ANY.RUN\u2019s 2026 report finds loaders overtook infostealers and EvilTokens and Forg365 made up 38.8% of tracked Q4 phishing detections.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDFqNC9Kdl3QdJ3v8gLFVxv9OKWRMFMqyrHuogsQ2r5QfsyalSu3QncWBPVoJDC9KZ4pFJ10KtSl99sfHkMHRIKVt0BjGbWMijAB69yox0RKzGiBEf6QQOcOQoIBEFk1fXdjOiT1EckBXuP9P7YU8qLk4yG1ovAR1uv7lLS1ycI4svNTjUKy1zo0Slhus/s1700-nu-rw-lo-l85-e365/anyrun-cover.jpg",
+      "topic": "Malware",
+      "kind": "News"
+    },
     {
       "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
       "url": "https://isc.sans.edu/diary/rss/33624",
@@ -12,94 +155,6 @@
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
-    },
-    {
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-14T17:01:55+00:00",
-      "description": "Microsoft fixed an email authentication bypass after attackers abused Microsoft 365 to impersonate over 100 brands.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1700-nu-rw-lo-l85-e365/gmail-spoof.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
-      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-14T16:52:05+00:00",
-      "description": "Authorities took down Akira ransomware infrastructure, seizing over 300 servers and domains and \u20ac3 million in cryptocurrency and fiat currency.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1700-nu-rw-lo-l85-e365/akira-ransomware.jpg",
-      "topic": "Ransomware",
-      "kind": "News"
-    },
-    {
-      "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-14T15:37:39+00:00",
-      "description": "This week\u2019s Monday Recap covers zero-day exploits, supply chain attacks, AI security risks, tampered crypto wallets, and critical bugs to patch.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkvNFKEm3jNommpAtd-LGHp60A-ZRAYYlgOHphF7h_L3PHaItWwN0x8XvybQWGewOVW0fi6qZtGkOgtOuzqsLspk8jspZfjBxfskNPJUET4dG95Y4SqAJ7IdFpRoJ4RpWvROWqNk90XfdYAt7fIAroU6sRwALdOQy3PXcCmiNsyPO_MdSQ0oSId0KkFOhr/s1700-nu-rw-lo-l85-e365/recap-monday.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-      "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-14T14:27:10+00:00",
-      "description": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2024/06/hacker-arrested.jpeg",
-      "topic": "Ransomware",
-      "kind": "News"
-    },
-    {
-      "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
-      "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-14T14:20:20+00:00",
-      "description": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/03/healthcare-medical.jpeg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
-      "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-14T13:30:05+00:00",
-      "description": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2025/11/NPM-code-software-development.jpeg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-14T13:16:33+00:00",
-      "description": "Investigators say Kryptos Logic supplied Predator\u2019s zero-day exploits, which were used to hack a Greek journalist and an Egyptian opposition figure.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1700-nu-rw-lo-l85-e365/iphone-hacking.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
-      "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-14T12:53:15+00:00",
-      "description": "The decision could make it harder for some people who are out of work \u2014 especially those making new claims \u2014 to get benefits.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
-      "topic": "News",
-      "kind": "News"
     },
     {
       "title": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
@@ -121,17 +176,6 @@
       "description": "Open the original report for full details and source context.",
       "image": "",
       "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-      "url": "https://isc.sans.edu/diary/rss/33618",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-12-13T15:02:32+00:00",
-      "description": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these\u2026",
-      "image": "",
-      "topic": "Vulnerability",
       "kind": "DFIR"
     },
     {
@@ -192,9 +236,8 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "error",
-      "stories": 0,
-      "message": "not well-formed (invalid token): line 1, column 119"
+      "status": "ok",
+      "stories": 4
     },
     {
       "name": "Krebs on Security",
