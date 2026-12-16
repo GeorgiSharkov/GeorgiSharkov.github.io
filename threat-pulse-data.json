@@ -3,7 +3,7 @@
   "catalogVersion": "2026.12.15",
   "dateReleased": "2026-12-15T17:48:53.3599Z",
   "count": 1828,
-  "generatedAt": "2026-12-16T06:36:41+00:00",
+  "generatedAt": "2026-12-16T18:00:37+00:00",
   "vulnerabilities": [
     {
       "cveID": "CVE-2026-142119",
