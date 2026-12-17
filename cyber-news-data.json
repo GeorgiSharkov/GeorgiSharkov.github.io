@@ -1,61 +1,72 @@
 {
-  "generatedAt": "2026-12-17T01:53:44.608871+00:00",
-  "count": 20,
+  "generatedAt": "2026-12-17T10:27:20.139464+00:00",
+  "count": 16,
   "stories": [
     {
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
       "source": "The Hacker News",
       "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-16T19:26:51+00:00",
-      "description": "Linux Dirty Wrap flaw (CVE-2026-145930) lets local users gain root across major distributions and escape Docker containers under certain conditions.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1700-nu-rw-lo-l85-e365/dirty-linux.jpg",
+      "publishedAt": "2026-12-17T08:47:35+00:00",
+      "description": "PHP announces December 17 security updates for all supported versions, with critical flaws affecting non-default configurations or uncommon setups.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1700-nu-rw-lo-l85-e365/php-score.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-17T08:36:28+00:00",
+      "description": "Hackers exploit critical Barracuda ESG flaw CVE-2026-151754 to gain root access, install persistent malicious files, and delete log entries.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1700-nu-rw-lo-l85-e365/Barracuda.jpg",
       "topic": "Vulnerability",
       "kind": "News"
     },
     {
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
       "source": "The Hacker News",
       "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-16T18:49:03+00:00",
-      "description": "Cisco confirms active exploitation of CVE-2026-131524, a critical ASA and FTD VPN flaw allowing unauthenticated root-level code execution.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1700-nu-rw-lo-l85-e365/cisco-score.jpg",
-      "topic": "Vulnerability",
+      "publishedAt": "2026-12-17T08:30:11+00:00",
+      "description": "TA393 targets UAE and Saudi organizations with credential phishing campaigns aimed at Microsoft and Apple accounts for suspected espionage.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1700-nu-rw-lo-l85-e365/phishing-hook.jpg",
+      "topic": "Identity",
       "kind": "News"
     },
     {
-      "title": "5.9 Million Sandbox Analyses Reveal 5 Threat Trends SOCs Cannot Ignore in 2027",
-      "url": "https://cybersecuritynews.com/5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-cannot-ignore-in-2027/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-16T17:40:24+00:00",
-      "description": "A phishing kit that ranked eighth in 2026 became one of the two most frequently detected by Q4. Malware loaders overtook infostealers, while ransom-related detections in the technology sector jumped nearly 79% in a single month.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/5_9M_Sandbox_Analyses_Threat_Trends_2027_Banner_1600x900.webp",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
       "source": "The Hacker News",
       "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-16T17:00:55+00:00",
-      "description": "Germany uses Keenadu malware to display warnings on infected Android devices, which require clean firmware to remove the backdoor.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1700-nu-rw-lo-l85-e365/germany-malware.jpg",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-16T16:56:17+00:00",
-      "description": "Julia's second CI breach this year exposed AWS keys and PyPI tokens, with no evidence of tampered artifacts or malicious package releases.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1700-nu-rw-lo-l85-e365/julia.jpg",
+      "publishedAt": "2026-12-17T08:01:26+00:00",
+      "description": "Hackers breached a U.S. Justice Department emergency alert system, copying files believed to contain employee phone numbers and text communications.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1700-nu-rw-lo-l85-e365/usdept.jpg",
       "topic": "Data breach",
       "kind": "News"
+    },
+    {
+      "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+      "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-17T05:31:30+00:00",
+      "description": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-1.jpeg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33634",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-17T02:55:12+00:00",
+      "description": "Open the original report for full details and source context.",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
     },
     {
       "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
@@ -69,17 +80,6 @@
       "kind": "DFIR"
     },
     {
-      "title": "Coruna and DarkSword iOS Exploit Kits Served From Major Brand Landing Pages via Hijacked Optimizely Script, ADEX Finds",
-      "url": "https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-16T15:16:53+00:00",
-      "description": "ADEX caught the Coruna and DarkSword iOS exploit kits loading on two major brands' ad landing pages through a compromised Optimizely A/B testing snippet, part of a supply chain attack that hit 178 organizations.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz-C9X4RIvM1mE3FoytO4DxejrqbSpmFrRisJJWUbLfHy_iBIBZBN7uc52hnl64WFyxuYqeQLaQ5SNW1xXfw0sVHv93NotW1cgFmsORNWO9fyAz_GMg5o2KdLYvffQ53IGB3l5C8xo8W7wwj526EzFOiTXmDy7VxA9yTJ_c0mj-S4M9jqdqjPXeR8Vaf0/s1600/Insignary%20Launches%20Clarity%20On-Demand_%20SBOMs,%20No%20Annual%20Commitment%20Required%20Toronto,%20Canada,%20July%2015th,%202026,%20CyberNewswire%20Enterprise-grade%20binary%20software%20verification%20for%20one%20pro%20-%202026-12-16T202127.21.webp",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
       "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
       "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
       "source": "SecurityWeek",
@@ -88,28 +88,6 @@
       "description": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.",
       "image": "https://www.securityweek.com/wp-content/uploads/2024/06/fortinet.jpg",
       "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Target Russian Arms Makers and Soldiers With Android Spyware and GPS-Tracking Website",
-      "url": "https://cybersecuritynews.com/hackers-target-russian-arms-makers/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-16T13:45:55+00:00",
-      "description": "Telemancon targets Russian defense suppliers with Windows backdoors, Android spyware and fake military aid websites for espionage.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Target-Russian-Arms-Makers-and-Soldiers-With-Android-Spyware-and-GPS-Tracking-Website.webp",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
-      "title": "Researchers Bypass Security Guardrails in 20 Major-Brand AI Chatbots Using Simple Prompts",
-      "url": "https://cybersecuritynews.com/security-guardrails/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-16T13:21:51+00:00",
-      "description": "Researchers bypassed guardrails in 20 major brands' AI chatbots, exposing hidden instructions and triggering restricted responses.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Researchers-Bypass-Security-Guardrails-in-20-Major-Brand-AI-Chatbots-Using-Simple-Prompts.webp",
-      "topic": "News",
       "kind": "News"
     },
     {
@@ -132,17 +110,6 @@
       "description": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security.",
       "image": "https://www.securityweek.com/wp-content/uploads/2025/12/cyber-security-investment.jpeg",
       "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-      "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-16T12:30:20+00:00",
-      "description": "Attackers exploited NemesIIS on one of Trend Micro\u2019s IIS servers to steal partner portal usernames, passwords and contact details.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2025/08/Trend-Micro.jpeg",
-      "topic": "Vulnerability",
       "kind": "News"
     },
     {
@@ -176,17 +143,6 @@
       "description": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
       "image": "",
       "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-      "url": "https://isc.sans.edu/diary/rss/33626",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-12-15T13:33:19+00:00",
-      "description": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
-      "image": "",
-      "topic": "Vulnerability",
       "kind": "DFIR"
     },
     {
@@ -236,8 +192,9 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "ok",
-      "stories": 4
+      "status": "error",
+      "stories": 0,
+      "message": "not well-formed (invalid token): line 1, column 119"
     },
     {
       "name": "Krebs on Security",
