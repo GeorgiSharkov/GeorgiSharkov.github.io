@@ -1,5 +1,13 @@
 [
   {
+    "title": "Woolworths: the attack behind the empty shelves",
+    "url": "woolworths-cyberattack-2026.html",
+    "published": "2026-12-17",
+    "category": "Retail security / Incident analysis",
+    "summary": "Follow the December Woolworths intrusion and defensive shutdown, from database access to regional supply disruption, with a SOC hunt and recovery checklist.",
+    "tags": ["Retail operations", "Data access", "Incident recovery"]
+  },
+  {
     "title": "NemesIIS: investigating execution on an exposed IIS server",
     "url": "nemesiis-cve-2026-142748.html",
     "published": "2026-12-10",

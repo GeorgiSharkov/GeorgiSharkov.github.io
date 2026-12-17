@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Woolworths Cyberattack | CyberShark SOC Case Study</title>
+  <meta name="description" content="An evidence-led SOC case study on the December 2026 Woolworths cyberattack, retail disruption and staged recovery.">
+  <meta name="theme-color" content="#0a0f24">
+  <link rel="canonical" href="https://georgisharkov.github.io/woolworths-cyberattack-2026.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&amp;family=Rajdhani:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YXYG9BY9Z5"></script>
+  <script>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-YXYG9BY9Z5');</script>
+  <script src="https://app.secureprivacy.ai/script/6a06581b8a3ce923435dfe8b.js"></script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+  <link rel="stylesheet" href="styles.css?v=layout-1">
+  <script src="site-security.js?v=20261122-1"></script>
+  <script src="site-effects.js?v=1" defer></script>
+</head>
+<body class="weekly-body"><div class="page-shell">
+  <div class="grid-noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html"><img class="brand-mark" src="brand-mark.svg" alt=""><span class="brand-copy"><strong>CYBERSHARK</strong><span>SOC Case Study / Retail</span></span></a>
+    <nav class="topnav" aria-label="Primary"><a href="index.html">Home</a><a href="threat-briefs.html">Threat Briefs</a><a href="#hunt">Hunt</a><a href="#recovery">Recovery</a><a href="#sources">Sources</a></nav>
+  </header>
+  <main><article>
+    <header class="panel weekly-hero">
+      <p class="eyebrow">RETAIL CYBERATTACK / AUSTRALIA AND NEW ZEALAND / INCIDENT ANALYSIS</p>
+      <h1>Woolworths: the attack behind the empty shelves</h1>
+      <p class="weekly-deck">A confirmed intrusion was followed by a defensive shutdown. The SOC challenge is to prove where the attacker went without mistaking everything that went offline for a compromised system.</p>
+      <p>Published <time datetime="2026-12-17">17 December 2026</time> / Latest company update: 16 December</p>
+    </header>
+    <nav class="weekly-toc" aria-label="Article sections"><a href="#timeline">Timeline</a><a href="#evidence">Evidence map</a><a href="#hunt">SOC hunt</a><a href="#recovery">Recovery</a><a href="#sources">Sources</a></nav>
+
+    <section class="panel weekly-section" id="timeline">
+      <p class="eyebrow">01 / INCIDENT SIGNAL</p><h2>Two disclosures, one regional disruption</h2>
+      <ul>
+        <li><strong>4 December:</strong> Woolworths disclosed unauthorised access to its customer database. The announcement date is not proof of when the attackers first entered. <a href="#s1">[1]</a></li>
+        <li><strong>8 December:</strong> the company disclosed a further incident involving potential unauthorised activity across additional systems. The public notices do not establish whether this was renewed access or late discovery of earlier activity. <a href="#s2">[2]</a></li>
+        <li><strong>14 December:</strong> Woolworths estimated an approximately A$180 million reduction in group sales through 13 December since the second incident began, including approximately A$140 million in Australian Food. This was a sales estimate, not a ransom amount or final incident cost. <a href="#s3">[3]</a></li>
+        <li><strong>16 December:</strong> Woolworths said its online services would not return until the new year and would come back in stages. Stores remained open while distribution teams combined manual procedures with available systems. The company said credit-card information was not accessed; this does not mean no customer data was accessed. <a href="#s4">[4]</a></li>
+      </ul>
+      <p><strong>Not established publicly:</strong> initial access, a specific exploit or CVE, malware or ransomware deployment, actor attribution, or incident-specific IOCs. Do not convert an outage or a third-party allegation into an intrusion finding.</p>
+    </section>
+
+    <section class="panel weekly-section" id="evidence">
+      <p class="eyebrow">02 / ORIGINAL EVIDENCE MAP</p><h2>Track attacker activity and response activity separately</h2>
+      <ol class="weekly-chain" aria-label="Woolworths incident evidence map">
+        <li><span>01 ?</span><strong>Initial access</strong><p>Unknown publicly. Seek identity, endpoint or gateway evidence.</p></li>
+        <li><span>02</span><strong>Database access</strong><p>Disclosed by Woolworths. Determine the principal, objects and operations in local audit data.</p></li>
+        <li><span>03</span><strong>Isolation</strong><p>Operator action. Record the decision, time and systems intentionally disconnected.</p></li>
+        <li><span>04</span><strong>Service disruption</strong><p>Online sales and distribution were affected. Dependency outage is not proof of compromise.</p></li>
+      </ol>
+      <p><strong>Analyst model, not a reconstruction:</strong> a read or export requires an access path and an identity or workload with sufficient data permissions. A disabled service dependency can stop order processing or stock updates without an attacker touching those applications. Confirm which conditions apply against evidence, not against a presumed architecture. <a href="#s1">[1]</a> <a href="#s3">[3]</a> <a href="#s4">[4]</a></p>
+    </section>
+
+    <section class="panel weekly-section" id="hunt">
+      <p class="eyebrow">03 / SOC HUNT</p><h2>Follow the principal, then prove the data movement</h2>
+      <ol>
+        <li><strong>Build a UTC ledger.</strong> Collect identity and workload sign-ins, database audit, export-job history, object-store access and proxy or egress logs. Preserve original time offsets and mark logging gaps around isolation. Record which workloads and credentials remained active across both incident windows.</li>
+        <li><strong>Correlate by principal, object and time.</strong> Compare database reads and completed exports with the normal owner, destination and schedule. If a bulk export was made, check whether the resulting object was accessed or transferred. Query volume, export size and observed exfiltration are different measures.</li>
+        <li><strong>Separate expected activity.</strong> Backups, seasonal volume, batch reporting and incident-response snapshots can all look unusual. Verify against change records, expected job identity and destination. Look for earlier activity before the first disclosure, within available retention.</li>
+      </ol>
+      <div class="weekly-query"><h3>Read-only hunt starter (pseudocode)</h3><pre><code>Find successful sensitive-data reads or exports above each principal's baseline.
+Group by principal, source, dataset and destination within the incident window.
+Correlate with identity sessions and subsequent object reads or egress.
+Compare with approved backup, reporting and incident-response jobs.</code></pre></div>
+      <p>This is schema-neutral guidance, not executable SIEM syntax or Woolworths telemetry. Apply <a href="https://attack.mitre.org/techniques/T1078/">T1078 Valid Accounts</a> only if you establish misuse of a legitimate identity. Apply <a href="https://attack.mitre.org/techniques/T1213/">T1213 Data from Information Repositories</a> only if your evidence supports adversary collection from a repository. Neither mapping identifies the Woolworths entry point.</p>
+    </section>
+
+    <section class="panel weekly-section" id="recovery">
+      <p class="eyebrow">04 / RESPONSE DECISIONS</p><h2>Restore the workflow, not just the servers</h2>
+      <p><strong>Contain:</strong> identify the suspect accounts, sessions, data paths and affected trust boundaries. Preserve logs and snapshots before disruptive changes when safe, revoke evidenced malicious access, and coordinate isolation with operations. Maintain a separate list of services taken down deliberately.</p>
+      <p><strong>Restore:</strong> establish trusted identity, logging and administrative access before reconnecting dependent services. Pilot a full order through inventory reservation, fulfilment and reconciliation. Check that retried messages or manually recorded orders do not cause duplicate fulfilment or incorrect stock levels.</p>
+      <p><strong>Verify:</strong> require sign-off from security and operations. Confirm expected privileges, healthy logging, reconciled transactions and no recurrence of suspicious access. Track customer-data scope separately from service restoration; a working checkout does not close the breach investigation.</p>
+    </section>
+
+    <section class="panel weekly-section" id="sources">
+      <p class="eyebrow">05 / SOURCE REGISTER</p><h2>Primary disclosures</h2>
+      <ol>
+        <li id="s1"><a href="https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf">Woolworths Group, 4 December: initial disclosure (PDF)</a></li>
+        <li id="s2"><a href="https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf">Woolworths Group, 8 December: further incident (ASX PDF)</a></li>
+        <li id="s3"><a href="https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf">Woolworths Group, 14 December: operational and sales impact (ASX PDF)</a></li>
+        <li id="s4"><a href="https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html">Woolworths Group, 16 December: customer and recovery update</a></li>
+      </ol>
+    </section>
+  </article></main>
+  <footer class="footer"><p>CyberShark / Georgi Sharkov</p><a href="threat-briefs.html">All threat briefs &#8594;</a></footer>
+</div>
+</body>
+</html>
