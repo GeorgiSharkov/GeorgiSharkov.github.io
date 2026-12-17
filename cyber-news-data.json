@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T21:20:56.573902+00:00",
-  "count": 16,
+  "generatedAt": "2026-12-17T01:53:44.608871+00:00",
+  "count": 20,
   "stories": [
     {
       "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
@@ -22,6 +22,17 @@
       "description": "Cisco confirms active exploitation of CVE-2026-131524, a critical ASA and FTD VPN flaw allowing unauthenticated root-level code execution.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1700-nu-rw-lo-l85-e365/cisco-score.jpg",
       "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "5.9 Million Sandbox Analyses Reveal 5 Threat Trends SOCs Cannot Ignore in 2027",
+      "url": "https://cybersecuritynews.com/5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-cannot-ignore-in-2027/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-16T17:40:24+00:00",
+      "description": "A phishing kit that ranked eighth in 2026 became one of the two most frequently detected by Q4. Malware loaders overtook infostealers, while ransom-related detections in the technology sector jumped nearly 79% in a single month.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/5_9M_Sandbox_Analyses_Threat_Trends_2027_Banner_1600x900.webp",
+      "topic": "Malware",
       "kind": "News"
     },
     {
@@ -58,6 +69,17 @@
       "kind": "DFIR"
     },
     {
+      "title": "Coruna and DarkSword iOS Exploit Kits Served From Major Brand Landing Pages via Hijacked Optimizely Script, ADEX Finds",
+      "url": "https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-16T15:16:53+00:00",
+      "description": "ADEX caught the Coruna and DarkSword iOS exploit kits loading on two major brands' ad landing pages through a compromised Optimizely A/B testing snippet, part of a supply chain attack that hit 178 organizations.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz-C9X4RIvM1mE3FoytO4DxejrqbSpmFrRisJJWUbLfHy_iBIBZBN7uc52hnl64WFyxuYqeQLaQ5SNW1xXfw0sVHv93NotW1cgFmsORNWO9fyAz_GMg5o2KdLYvffQ53IGB3l5C8xo8W7wwj526EzFOiTXmDy7VxA9yTJ_c0mj-S4M9jqdqjPXeR8Vaf0/s1600/Insignary%20Launches%20Clarity%20On-Demand_%20SBOMs,%20No%20Annual%20Commitment%20Required%20Toronto,%20Canada,%20July%2015th,%202026,%20CyberNewswire%20Enterprise-grade%20binary%20software%20verification%20for%20one%20pro%20-%202026-12-16T202127.21.webp",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
       "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
       "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
       "source": "SecurityWeek",
@@ -66,6 +88,28 @@
       "description": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.",
       "image": "https://www.securityweek.com/wp-content/uploads/2024/06/fortinet.jpg",
       "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Target Russian Arms Makers and Soldiers With Android Spyware and GPS-Tracking Website",
+      "url": "https://cybersecuritynews.com/hackers-target-russian-arms-makers/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-16T13:45:55+00:00",
+      "description": "Telemancon targets Russian defense suppliers with Windows backdoors, Android spyware and fake military aid websites for espionage.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Target-Russian-Arms-Makers-and-Soldiers-With-Android-Spyware-and-GPS-Tracking-Website.webp",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "Researchers Bypass Security Guardrails in 20 Major-Brand AI Chatbots Using Simple Prompts",
+      "url": "https://cybersecuritynews.com/security-guardrails/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-16T13:21:51+00:00",
+      "description": "Researchers bypassed guardrails in 20 major brands' AI chatbots, exposing hidden instructions and triggering restricted responses.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Researchers-Bypass-Security-Guardrails-in-20-Major-Brand-AI-Chatbots-Using-Simple-Prompts.webp",
+      "topic": "News",
       "kind": "News"
     },
     {
@@ -192,9 +236,8 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "error",
-      "stories": 0,
-      "message": "not well-formed (invalid token): line 1, column 119"
+      "status": "ok",
+      "stories": 4
     },
     {
       "name": "Krebs on Security",
