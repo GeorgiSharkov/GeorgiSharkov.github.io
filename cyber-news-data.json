@@ -1,38 +1,137 @@
 {
-  "generatedAt": "2026-12-18T05:50:21.188584+00:00",
-  "count": 16,
+  "generatedAt": "2026-12-18T13:15:52.146760+00:00",
+  "count": 20,
   "stories": [
     {
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-18T05:21:43+00:00",
-      "description": "ServiceNow patches CVE-2026-138442, a critical sandbox escape flaw enabling unauthenticated code execution, after detecting limited exploitation.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1700-nu-rw-lo-l85-e365/servicenow-ai.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-18T05:21:26+00:00",
-      "description": "SonicWall patches a critical SMA 1000 authentication bypass flaw allowing unauthorized configuration changes amid suspected exploitation attempts.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1700-nu-rw-lo-l85-e365/sonicwall-flaws.png",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-18T05:18:19+00:00",
-      "description": "Broadcom releases updates for 13 VMware vulnerabilities, including four critical flaws that could allow attackers to execute code on the host.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1700-nu-rw-lo-l85-e365/vmware-flaws.png",
+      "title": "Microsoft Security Scan Triggered Major Azure Outage",
+      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-18T12:53:57+00:00",
+      "description": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2024/08/Microsoft-Azure.jpeg",
       "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Pointe Fisher WhatsApp Scam Hijacks Accounts Through Fake Ballet Voting Pages",
+      "url": "https://cybersecuritynews.com/pointe-fisher/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-18T12:52:08+00:00",
+      "description": "Pointe Fisher phishing scams use fake ballet contests to hijack WhatsApp accounts, exposing victims\u2019 messages and contacts.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Pointe-Fisher-WhatsApp-Scam-Hijacks-Accounts-Through-Fake-Ballet-Voting-Pages.webp",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-18T12:20:42+00:00",
+      "description": "Clutch Security\u2019s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks\u2019 Prisma AIRS and Idira platforms.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2024/04/Palo-Alto-Networks.jpeg",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-18T12:02:23+00:00",
+      "description": "Critical LiteLLM proxy flaws could let callers with any valid key gain full admin access and expose AI provider keys and other secrets.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1700-nu-rw-lo-l85-e365/litellm.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-18T11:41:57+00:00",
+      "description": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-18T11:37:38+00:00",
+      "description": "Suspected Iranian hackers use fake Atlantic Council and CBS News sites to host macOS and Windows backdoors capable of remote command execution.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1700-nu-rw-lo-l85-e365/iran-cbc.jpg",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-18T11:25:19+00:00",
+      "description": "Picus Attacker AI bypassed a guardrail and model defenses in three rounds, eliciting SQL injection instructions without executing the attack.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1700-nu-rw-lo-l85-e365/picus-main.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-18T11:13:35+00:00",
+      "description": "Apache Traffic Server fixes 39 vulnerabilities, including flaws that enable HTTP request smuggling and access control bypass.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1700-nu-rw-lo-l85-e365/apache-traffic.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-18T11:04:15+00:00",
+      "description": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal\u2019s JSON:API module and is being exploited.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Drupal.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Windows 11 Update Fails at 99%, Microsoft Says Some PCs May Need a Windows Reinstall",
+      "url": "https://cybersecuritynews.com/windows-11-update-fails/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-18T10:29:40+00:00",
+      "description": "Microsoft says some Windows 11 PCs can download the December 2026 security update but fail to install it, sometimes after progress reaches 99%. The failure shows error 0x800f081f.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Windows-11-Auto-Update-Fails.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+      "url": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-18T09:36:40+00:00",
+      "description": "CISA added actively exploited flaws affecting Barracuda Email Security Gateway, Ping Identity PingAM, and Drupal Core to its KEV Catalog.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/CISA-Warns-of-Three-Actively-Exploited-Flaws-Affecting-Barracuda-Ping-Identity-and-Drupal.webp",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
+      "url": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-18T09:28:13+00:00",
+      "description": "ServiceNow patched a critical AI Platform vulnerability that could allow unauthenticated code execution.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Critical-ServiceNow-AI-Platform-Flaw-Could-Let-Unauthenticated-Hackers-Execute-Arbitrary-Code.webp",
+      "topic": "Vulnerability",
       "kind": "News"
     },
     {
@@ -56,61 +155,6 @@
       "image": "",
       "topic": "Vulnerability",
       "kind": "DFIR"
-    },
-    {
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-17T19:48:21+00:00",
-      "description": "Node.js fixes CVE-2026-143945, a critical JSON.parse flaw allowing unauthenticated crashes and remote code execution under specific conditions.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1700-nu-rw-lo-l85-e365/nodejs-rce.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-      "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-17T18:35:51+00:00",
-      "description": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2024/06/PHP.jpeg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Redis Development Systems Hacked, Customer Data Exposed",
-      "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-17T14:41:17+00:00",
-      "description": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Redis.jpeg",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-      "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-17T12:34:51+00:00",
-      "description": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/US-Justice-Department.jpeg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-17T11:53:15+00:00",
-      "description": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/exploit-cyberattack-hacking.webp",
-      "topic": "Vulnerability",
-      "kind": "News"
     },
     {
       "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
@@ -192,9 +236,8 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "error",
-      "stories": 0,
-      "message": "not well-formed (invalid token): line 1, column 119"
+      "status": "ok",
+      "stories": 4
     },
     {
       "name": "Krebs on Security",
