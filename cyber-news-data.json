@@ -1,7 +1,62 @@
 {
-  "generatedAt": "2026-12-17T22:25:26.828552+00:00",
-  "count": 20,
+  "generatedAt": "2026-12-18T05:50:21.188584+00:00",
+  "count": 16,
   "stories": [
+    {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-18T05:21:43+00:00",
+      "description": "ServiceNow patches CVE-2026-138442, a critical sandbox escape flaw enabling unauthenticated code execution, after detecting limited exploitation.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1700-nu-rw-lo-l85-e365/servicenow-ai.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-18T05:21:26+00:00",
+      "description": "SonicWall patches a critical SMA 1000 authentication bypass flaw allowing unauthorized configuration changes amid suspected exploitation attempts.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1700-nu-rw-lo-l85-e365/sonicwall-flaws.png",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-18T05:18:19+00:00",
+      "description": "Broadcom releases updates for 13 VMware vulnerabilities, including four critical flaws that could allow attackers to execute code on the host.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1700-nu-rw-lo-l85-e365/vmware-flaws.png",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33640",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-18T03:05:10+00:00",
+      "description": "Open the original report for full details and source context.",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
+    },
+    {
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33636",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-18T01:04:20+00:00",
+      "description": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse\u2026",
+      "image": "",
+      "topic": "Vulnerability",
+      "kind": "DFIR"
+    },
     {
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
       "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
@@ -14,17 +69,6 @@
       "kind": "News"
     },
     {
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-17T18:55:47+00:00",
-      "description": "Explore more cybersecurity threats, emerging attack techniques, critical vulnerabilities, malware campaigns, AI-driven hacking and research.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1700-nu-rw-lo-l85-e365/recap-2026.jpg",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
       "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
       "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
       "source": "SecurityWeek",
@@ -32,72 +76,6 @@
       "publishedAt": "2026-12-17T18:35:51+00:00",
       "description": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.",
       "image": "https://www.securityweek.com/wp-content/uploads/2024/06/PHP.jpeg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Hide Malware in 16 Coding Extensions to Steal Developer Credentials and Source Code",
-      "url": "https://cybersecuritynews.com/16-coding-extensions/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-17T16:35:16+00:00",
-      "description": "Hackers hid malware in 16 Open VSX Solidity extensions, risking developer credentials and source code through 200,000+ installs.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Hide-Malware-in-16-Coding-Extensions-to-Steal-Developer-Credentials-and-Source-Code.webp",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials",
-      "url": "https://cybersecuritynews.com/hackers-for-hire/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-17T16:33:24+00:00",
-      "description": "Suspected hackers-for-hire targeted Microsoft 365 and Signal accounts in UAE and Saudi Arabia, pursuing govt. and energy sector espionage.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-for-Hire-Target-Microsoft-365-and-Signal-Accounts-to-Spy-on-Government-Officials.webp",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users",
-      "url": "https://cybersecuritynews.com/candiru-android-zero-click-exploit/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-17T16:13:19+00:00",
-      "description": "Citizen Lab researchers have uncovered a zero-click remote code execution exploit linked to spyware company Candiru that targeted WeChat\u2019s Android app through its friend-request system.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Candiru-Android-Zero-Click-Exploit-1.webp",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords",
-      "url": "https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-17T15:51:06+00:00",
-      "description": "A critical SAP NetWeaver flaw in the SAML 2.0 SSO component could allow passwordless administrator access under certain configurations.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Exploit-Critical-SAP-Flaw-That-Could-Give-Them-Admin-Access-Without-Passwords.webp",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-17T14:55:00+00:00",
-      "description": "PHP releases security updates for six vulnerabilities, including four potential remote code execution flaws and a privilege escalation bug.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1700-nu-rw-lo-l85-e365/php-rces.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-17T14:49:19+00:00",
-      "description": "Skill rotsquatting research shows AI agents at Fortune 500 firms downloaded placeholder packages, exposing a potential supply chain attack vector.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1700-nu-rw-lo-l85-e365/skill.jpg",
       "topic": "News",
       "kind": "News"
     },
@@ -151,28 +129,6 @@
       "source": "SANS ISC",
       "sourceUrl": "https://isc.sans.edu/",
       "publishedAt": "2026-12-17T02:55:12+00:00",
-      "description": "Open the original report for full details and source context.",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33632",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-12-16T15:38:20+00:00",
-      "description": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33630",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-12-16T04:25:11+00:00",
       "description": "Open the original report for full details and source context.",
       "image": "",
       "topic": "DFIR",
@@ -236,8 +192,9 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "ok",
-      "stories": 4
+      "status": "error",
+      "stories": 0,
+      "message": "not well-formed (invalid token): line 1, column 119"
     },
     {
       "name": "Krebs on Security",
