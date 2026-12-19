@@ -1,0 +1,39 @@
+.cs-consent:not([hidden]) {
+  position: fixed;
+  z-index: 10000;
+  inset: auto 0 max(12px, env(safe-area-inset-bottom));
+  margin: auto;
+  box-sizing: border-box;
+  width: min(880px, 94vw);
+  max-height: 65vh;
+  overflow: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  padding: 18px;
+  background: #0a1024;
+  border: 1px solid #24738a;
+  border-radius: 16px;
+  box-shadow: 0 8px 36px #0009;
+}
+.cs-consent p {
+  flex: 1 1 340px;
+  margin: 0;
+  color: #e5efff;
+  font: 500 17px/1.35 Rajdhani, sans-serif;
+}
+.cs-consent strong { display: block; color: #48edff; }
+.cs-consent div { display: flex; flex-wrap: wrap; gap: 10px; }
+.cs-consent button, .cs-settings {
+  cursor: pointer;
+  border: 1px solid #3393aa;
+  border-radius: 24px;
+  padding: 10px 14px;
+  min-height: 44px;
+  font: 700 16px Rajdhani, sans-serif;
+  color: #b6f7ff;
+  background: #101c33;
+}
+.cs-settings { position: relative; display: block; margin: 12px auto; }
+.cs-consent button:hover, .cs-settings:hover { background: #164258; }

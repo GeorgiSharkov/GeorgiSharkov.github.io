@@ -1,5 +1,13 @@
 /* Shared boundaries for text and external URLs rendered from public feeds. */
 (() => {
+  // Best effort only: Pages cannot send a frame-ancestors response header.
+  if (typeof window !== "undefined" && window.self !== window.top) {
+    const root = document.documentElement;
+    root.hidden = true;
+    root.inert = true;
+    root.style.setProperty("display", "none", "important");
+  }
+
   const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (character) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
   })[character]);

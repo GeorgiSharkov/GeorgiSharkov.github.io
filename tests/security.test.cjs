@@ -93,6 +93,16 @@ test("all published pages load shared security boundaries before application scr
     const html = fs.readFileSync(path.join(root, file), "utf8");
     assert.match(html, /name="referrer" content="no-referrer"/, file);
     assert.match(html, /http-equiv="Content-Security-Policy"/, file);
+    assert.ok(html.indexOf("Content-Security-Policy") < html.indexOf("<script"), file);
+    assert.doesNotMatch(html, /<script\b(?![^>]*\bsrc=)|'unsafe-(?:inline|eval)'|<script[^>]*src="https?:/i, file);
+    if (file === "senior-soc-hunting.html") {
+      assert.match(html, /default-src 'self';/, file);
+      assert.doesNotMatch(html, /analytics\.js/, file);
+    } else {
+      assert.ok(html.includes("script-src 'self' https://www.googletagmanager.com/gtag/js; script-src-attr 'none';"), file);
+      assert.match(html, /<script src="analytics\.js[^"]*" defer>/, file);
+      assert.match(html, /href="consent\.css/, file);
+    }
     const localScripts = Array.from(html.matchAll(/<script\b[^>]*\bsrc="([^"]+)"[^>]*>/gi), (match) => match[1])
       .filter((src) => !/^(?:[a-z]+:|\/\/)/i.test(src));
     assert.match(localScripts[0] || "", /^site-security\.js(?:\?|$)/, file);
