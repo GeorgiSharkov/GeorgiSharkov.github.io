@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-19T09:35:41.823157+00:00",
+  "generatedAt": "2026-12-19T15:08:57.007199+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-19T12:58:06+00:00",
+      "description": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2024/07/Acronis.jpeg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-19T12:24:27+00:00",
+      "description": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2024/03/hacker-sentenced-prison.jpeg",
+      "topic": "News",
+      "kind": "News"
+    },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
       "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -109,28 +131,6 @@
       "publishedAt": "2026-12-18T14:31:09+00:00",
       "description": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.",
       "image": "https://www.securityweek.com/wp-content/uploads/2026/11/1password.jpeg",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "Microsoft Security Scan Triggered Major Azure Outage",
-      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-18T12:53:57+00:00",
-      "description": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2024/08/Microsoft-Azure.jpeg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-18T12:20:42+00:00",
-      "description": "Clutch Security\u2019s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks\u2019 Prisma AIRS and Idira platforms.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2024/04/Palo-Alto-Networks.jpeg",
       "topic": "Identity",
       "kind": "News"
     },
