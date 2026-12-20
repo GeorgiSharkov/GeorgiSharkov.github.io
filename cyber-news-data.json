@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-20T12:47:20.909430+00:00",
+  "generatedAt": "2026-12-20T19:32:29.703671+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+      "url": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-20T16:42:57+00:00",
+      "description": "Wireshark 5.0.1 fixes 17 security vulnerabilities in the open-source network protocol analyzer, including an issue that could let the application run untrusted code and another that could expose Windows NTLM authentication credentials.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Wireshark-5.0.1-Addresses-17-Vulnerabilities.webp",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers",
+      "url": "https://cybersecuritynews.com/two-acronis-backup-flaws/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-20T16:25:32+00:00",
+      "description": "Acronis reported active exploitation of two high-severity flaws in its Linux cPanel & WHM Backup plugin that allow privilege escalation",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Two-Acronis-Backup-Flaws-Under-Attack-Could-Let-Hackers-Gain-Higher-Access-to-cPanel-Servers.webp",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
     {
       "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
       "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
@@ -20,7 +42,7 @@
       "sourceUrl": "https://cybersecuritynews.com/",
       "publishedAt": "2026-12-20T07:30:11+00:00",
       "description": "Anthropic will block certain types of AI research on its next Claude Opus model, saying its most capable systems could help others build powerful models without safeguards against cyberattacks.",
-      "image": "",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Anthropic-Restricts-Claude-AI-Research.webp",
       "topic": "News",
       "kind": "News"
     },
@@ -63,8 +85,8 @@
       "source": "The Hacker News",
       "sourceUrl": "https://thehackernews.com/",
       "publishedAt": "2026-12-19T07:23:54+00:00",
-      "description": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just\u2026",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
+      "description": "Google Project Zero triggered a critical Linux TCP flaw on a modified kernel without MPTCP, showing that disabling MPTCP is not a complete defense.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1700-nu-rw-lo-l85-e365/linux-tcp%20%281%29.png",
       "topic": "News",
       "kind": "News"
     },
@@ -88,28 +110,6 @@
       "description": "CISA flags two actively exploited Acronis Backup plugin flaws that allow local privilege escalation on Linux systems running cPanel and WHM.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1700-nu-rw-lo-l85-e365/whm.jpg",
       "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Microsoft\u2019s Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
-      "url": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-19T02:49:03+00:00",
-      "description": "An authorized Microsoft security scan triggered an Azure Storage outage that disrupted virtual machines, databases, and other cloud services across multiple public Azure regions on December 13 and 14, 2026.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-Scan-Triggered-Azure-Outage.webp",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days of Essentials",
-      "url": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-19T02:40:45+00:00",
-      "description": "New Zealand\u2019s NEMA issued its first cyber-disruption advisory, urging households to prepare three days of essential supplies.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/New-Zealand-Issues-First-Ever-Cyberattack-Warning-Urging-Households-to-Stockpile-Three-Days-of-Essentials.webp",
-      "topic": "News",
       "kind": "News"
     },
     {
