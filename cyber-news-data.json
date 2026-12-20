@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T23:58:34.345213+00:00",
-  "count": 20,
+  "generatedAt": "2026-12-20T05:34:02.977732+00:00",
+  "count": 16,
   "stories": [
     {
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
@@ -58,28 +58,6 @@
       "kind": "News"
     },
     {
-      "title": "Microsoft\u2019s Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
-      "url": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-19T02:49:03+00:00",
-      "description": "An authorized Microsoft security scan triggered an Azure Storage outage that disrupted virtual machines, databases, and other cloud services across multiple public Azure regions on December 13 and 14, 2026.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-Scan-Triggered-Azure-Outage.webp",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days of Essentials",
-      "url": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-19T02:40:45+00:00",
-      "description": "New Zealand\u2019s NEMA issued its first cyber-disruption advisory, urging households to prepare three days of essential supplies.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/New-Zealand-Issues-First-Ever-Cyberattack-Warning-Urging-Households-to-Stockpile-Three-Days-of-Essentials.webp",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
       "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
       "source": "The Hacker News",
@@ -87,28 +65,6 @@
       "publishedAt": "2026-12-18T17:45:31+00:00",
       "description": "ClickFix attacks deploy SUOMIRAT, a Rust-based backdoor with new persistence mechanisms and operator-driven lateral movement capabilities.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1700-nu-rw-lo-l85-e365/click.jpg",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
-      "url": "https://cybersecuritynews.com/ai-gateways/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-18T14:57:25+00:00",
-      "description": "Hackers launched 267 requests against a LiteLLM AI gateway to steal API keys and cloud credentials, but the honeypot blocked them.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Target-AI-Gateways-to-Steal-OpenAI-API-Keys-and-AWS-Cloud-Credentials.webp",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure",
-      "url": "https://cybersecuritynews.com/self-spreading-xred-malware/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-18T14:57:05+00:00",
-      "description": "XRed Windows backdoor spread through infected files, driving malware detections across East Asian industrial systems and power companies.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Self-Spreading-XRed-Malware-Targets-Industrial-Networks-Raising-Risks-for-Critical-Infrastructure.webp",
       "topic": "Malware",
       "kind": "News"
     },
@@ -236,8 +192,9 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "ok",
-      "stories": 4
+      "status": "error",
+      "stories": 0,
+      "message": "not well-formed (invalid token): line 1, column 119"
     },
     {
       "name": "Krebs on Security",
