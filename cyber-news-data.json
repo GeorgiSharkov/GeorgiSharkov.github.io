@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-20T05:34:02.977732+00:00",
-  "count": 16,
+  "generatedAt": "2026-12-20T12:47:20.909430+00:00",
+  "count": 20,
   "stories": [
+    {
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-20T11:00:00+00:00",
+      "description": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/11/Mitel.jpeg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Anthropic Restricts Claude AI Research Over Fears of Powerful Models Enabling Cyberattacks",
+      "url": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-20T07:30:11+00:00",
+      "description": "Anthropic will block certain types of AI research on its next Claude Opus model, saying its most capable systems could help others build powerful models without safeguards against cyberattacks.",
+      "image": "",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Critical Vite Flaw Exploited to Steal Claude Code, Codex and Cloud Credentials",
+      "url": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-20T06:07:55+00:00",
+      "description": "A critical Vite flaw is exploited to deploy a backdoor targeting Claude Code, OpenAI Codex, and cloud credentials.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Critical-Vite-Flaw-Exploited-to-Steal-Claude-Code-Codex-and-Cloud-Credentials.webp",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
     {
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
       "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
@@ -30,8 +63,8 @@
       "source": "The Hacker News",
       "sourceUrl": "https://thehackernews.com/",
       "publishedAt": "2026-12-19T07:23:54+00:00",
-      "description": "Google Project Zero triggered a critical Linux TCP flaw on a modified kernel without MPTCP, showing that disabling MPTCP is not a complete defense.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1700-nu-rw-lo-l85-e365/linux-tcp%20%281%29.png",
+      "description": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just\u2026",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
       "topic": "News",
       "kind": "News"
     },
@@ -58,6 +91,28 @@
       "kind": "News"
     },
     {
+      "title": "Microsoft\u2019s Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
+      "url": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-19T02:49:03+00:00",
+      "description": "An authorized Microsoft security scan triggered an Azure Storage outage that disrupted virtual machines, databases, and other cloud services across multiple public Azure regions on December 13 and 14, 2026.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-Scan-Triggered-Azure-Outage.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days of Essentials",
+      "url": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-19T02:40:45+00:00",
+      "description": "New Zealand\u2019s NEMA issued its first cyber-disruption advisory, urging households to prepare three days of essential supplies.",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/New-Zealand-Issues-First-Ever-Cyberattack-Warning-Urging-Households-to-Stockpile-Three-Days-of-Essentials.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
       "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
       "source": "The Hacker News",
@@ -77,17 +132,6 @@
       "description": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw.",
       "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
       "topic": "Data breach",
-      "kind": "News"
-    },
-    {
-      "title": "Fake Job Interview Led to 1Password Data Breach",
-      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-18T14:31:09+00:00",
-      "description": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/11/1password.jpeg",
-      "topic": "Identity",
       "kind": "News"
     },
     {
@@ -192,9 +236,8 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "error",
-      "stories": 0,
-      "message": "not well-formed (invalid token): line 1, column 119"
+      "status": "ok",
+      "stories": 4
     },
     {
       "name": "Krebs on Security",
