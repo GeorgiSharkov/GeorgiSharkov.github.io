@@ -1,39 +1,116 @@
 {
-  "generatedAt": "2026-12-21T00:39:48.186065+00:00",
-  "count": 16,
+  "generatedAt": "2026-12-21T11:06:47.535198+00:00",
+  "count": 20,
   "stories": [
     {
-      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "title": "InstallFix Campaign Uses Poisoned Bing Search Results to Spread Password-Stealing Malware",
+      "url": "https://cybersecuritynews.com/installfix-campaign/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-21T11:00:59+00:00",
+      "description": "Hackers poisoned Bing search results with fake AI tool installation guides to spread malware stealing browser passwords.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261221-cd46951cb9-InstallFix-Campaign-Uses-Poisoned-Bing-Search-Results-to-Spread-Password-Stealing-Malware.webp/Featuredimage",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-20T11:00:00+00:00",
-      "description": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/11/Mitel.jpeg",
+      "publishedAt": "2026-12-21T10:40:10+00:00",
+      "description": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2025/06/UK_Cyberwarfare.jpg",
       "topic": "Vulnerability",
       "kind": "News"
     },
     {
-      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-19T12:58:06+00:00",
-      "description": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2024/07/Acronis.jpeg",
-      "topic": "Vulnerability",
+      "title": "Hackers Hide Password-Stealing Malware in Fake AI Coding Skills, Hijack 20 GitHub Repos",
+      "url": "https://cybersecuritynews.com/password-stealing-malware-fake/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-21T10:30:05+00:00",
+      "description": "TrojanPony hackers hijacked 20 GitHub repositories to spread MopsStealer malware through fake AI coding skills, stealing Windows credentials.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261221-b49b6b5aed-Hackers-Hide-Password-Stealing-Malware-in-Fake-AI-Coding-Skills_-Hijack-20-GitHub-Repos.webp/Featuredimage",
+      "topic": "Malware",
       "kind": "News"
     },
     {
-      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-19T12:24:27+00:00",
-      "description": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2024/03/hacker-sentenced-prison.jpeg",
+      "title": "Critical Keycloak Flaw Could Let Hackers Hijack Admin Accounts Without Passwords or MFA",
+      "url": "https://cybersecuritynews.com/critical-keycloak-flaw/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-21T10:28:18+00:00",
+      "description": "Red Hat released a critical Keycloak update for OpenShift, fixing a flaw that allows remote account takeover without a password or MFA.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261221-3b595f1db2-Critical-Keycloak-Flaw.webp/Featuredimage",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "10 Leading Open Source Firewall Solutions for 2027: Power Rankings",
+      "url": "https://cybersecuritynews.com/10-leading-open-source-firewall-solutions-for-2027-power-rankings/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-21T10:04:33+00:00",
+      "description": "1. OPNsense 2. pfSense 3. IPFire 4. VyOS 5. Turris OS 6. Cilium 7. Sparewall 8. Smoothwall Express 9. ClearOS 10. NethSecurity",
+      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Leading-Open-Source-Firewall-Solutions.webp",
       "topic": "News",
       "kind": "News"
+    },
+    {
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-21T09:50:31+00:00",
+      "description": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Guitar-Center.jpeg",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+      "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-21T08:37:18+00:00",
+      "description": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia\u2019s technology making its way to China.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/07/AI-artificial-intelligence-alliance.webp",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Konami Data Breach May Affect 2.2 Million Records",
+      "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-21T08:26:35+00:00",
+      "description": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Konami.jpeg",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-21T07:27:23+00:00",
+      "description": "The FBI warns that North Korea-linked TraderTraitor used fake job interviews and coding tests to infect crypto employees and enable asset theft.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgqsEnUu4JBTOeYHV5xwUq3fJ8anAxhrYwWWJL3EpB3v_uCHLU8REnC6E1TX4kq3xMDdPGfpnl-n_CIIikjxvoc1L_L-aspJqmZBwZ1eUm61iY2SA98kgQsuj873VpZq9W7FN05oQFP1oJ1j2TVoYEn1eOaY66RLpg84dh4Ztz7on2HAK6dPOtXqW1udJA/s1700-nu-rw-lo-l85-e365/northkorea-blockchain.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+      "url": "https://isc.sans.edu/diary/rss/33642",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-21T02:05:17+00:00",
+      "description": "Open the original report for full details and source context.",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
     },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -69,28 +146,6 @@
       "kind": "News"
     },
     {
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-18T17:45:31+00:00",
-      "description": "ClickFix attacks deploy SUOMIRAT, a Rust-based backdoor with new persistence mechanisms and operator-driven lateral movement capabilities.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1700-nu-rw-lo-l85-e365/click.jpg",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
-      "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
-      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-18T14:36:17+00:00",
-      "description": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
-      "topic": "Data breach",
-      "kind": "News"
-    },
-    {
       "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
       "url": "https://isc.sans.edu/diary/rss/33640",
       "source": "SANS ISC",
@@ -119,17 +174,6 @@
       "sourceUrl": "https://isc.sans.edu/",
       "publishedAt": "2026-12-17T11:41:08+00:00",
       "description": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-      "url": "https://isc.sans.edu/diary/rss/33634",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-12-17T02:55:12+00:00",
-      "description": "Open the original report for full details and source context.",
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
@@ -192,9 +236,8 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "error",
-      "stories": 0,
-      "message": "not well-formed (invalid token): line 1, column 119"
+      "status": "ok",
+      "stories": 4
     },
     {
       "name": "Krebs on Security",
