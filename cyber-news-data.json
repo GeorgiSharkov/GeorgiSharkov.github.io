@@ -1,29 +1,7 @@
 {
-  "generatedAt": "2026-12-20T19:32:29.703671+00:00",
-  "count": 20,
+  "generatedAt": "2026-12-21T00:39:48.186065+00:00",
+  "count": 16,
   "stories": [
-    {
-      "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
-      "url": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-20T16:42:57+00:00",
-      "description": "Wireshark 5.0.1 fixes 17 security vulnerabilities in the open-source network protocol analyzer, including an issue that could let the application run untrusted code and another that could expose Windows NTLM authentication credentials.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Wireshark-5.0.1-Addresses-17-Vulnerabilities.webp",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers",
-      "url": "https://cybersecuritynews.com/two-acronis-backup-flaws/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-20T16:25:32+00:00",
-      "description": "Acronis reported active exploitation of two high-severity flaws in its Linux cPanel & WHM Backup plugin that allow privilege escalation",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Two-Acronis-Backup-Flaws-Under-Attack-Could-Let-Hackers-Gain-Higher-Access-to-cPanel-Servers.webp",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
     {
       "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
       "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
@@ -32,28 +10,6 @@
       "publishedAt": "2026-12-20T11:00:00+00:00",
       "description": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.",
       "image": "https://www.securityweek.com/wp-content/uploads/2026/11/Mitel.jpeg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Anthropic Restricts Claude AI Research Over Fears of Powerful Models Enabling Cyberattacks",
-      "url": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-20T07:30:11+00:00",
-      "description": "Anthropic will block certain types of AI research on its next Claude Opus model, saying its most capable systems could help others build powerful models without safeguards against cyberattacks.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Anthropic-Restricts-Claude-AI-Research.webp",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Critical Vite Flaw Exploited to Steal Claude Code, Codex and Cloud Credentials",
-      "url": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-20T06:07:55+00:00",
-      "description": "A critical Vite flaw is exploited to deploy a backdoor targeting Claude Code, OpenAI Codex, and cloud credentials.",
-      "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Critical-Vite-Flaw-Exploited-to-Steal-Claude-Code-Codex-and-Cloud-Credentials.webp",
       "topic": "Vulnerability",
       "kind": "News"
     },
@@ -236,8 +192,9 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "ok",
-      "stories": 4
+      "status": "error",
+      "stories": 0,
+      "message": "not well-formed (invalid token): line 1, column 119"
     },
     {
       "name": "Krebs on Security",
