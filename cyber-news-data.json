@@ -1,93 +1,93 @@
 {
-  "generatedAt": "2026-12-22T10:41:46.164853+00:00",
-  "count": 20,
+  "generatedAt": "2026-12-22T19:35:27.698365+00:00",
+  "count": 16,
   "stories": [
     {
-      "title": "Open-Source Toolkit AIBeat Tackles AI Agent Runtime Risks With Sandbox Command and File Forensics",
-      "url": "https://cybersecuritynews.com/open-source-toolkit-aibeat-tackles-ai-agent-runtime-risks-with-sandbox-command-and-file-forensics/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-22T09:53:15+00:00",
-      "description": "Pre-deployment security testing of enterprise AI systems is exposing a growing blind spot: an AI agent can return a policy-compliant chat reply while quietly leaking secrets or executing unauthorized actions in the background.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-0a0208b3c1-01_Hero_Banner_AIBeat_Agent_Security_Testing.webp/Featuredimage",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-22T17:42:41+00:00",
+      "description": "W3C reset all account passwords after an attacker exploited a critical Nu HTML Checker flaw to steal password hashes and access staff mailboxes.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1700-nu-rw-lo-l85-e365/www.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-22T17:31:20+00:00",
+      "description": "Demon Cookies, a newly disclosed AitM phishing kit, uses fake Adobe Sign requests to hijack Microsoft 365 accounts despite MFA.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1700-nu-rw-lo-l85-e365/ms365-deamon.jpg",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-22T16:33:51+00:00",
+      "description": "Hackers breached the company\u2019s internal systems and accessed names, email addresses, and nutrition and fitness profile information.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/07/data-tracking-report.jpeg",
       "topic": "Data breach",
       "kind": "News"
     },
     {
-      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-22T09:44:41+00:00",
-      "description": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2024/02/Ivanti-Risks-Exploits.jpg",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-22T14:53:38+00:00",
+      "description": "Malicious PyMilvus 3.0.6 targeted cloud and AI developer credentials through PyPI, but a coding error prevented data exfiltration.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1700-nu-rw-lo-l85-e365/python-code.jpg",
       "topic": "Identity",
       "kind": "News"
     },
     {
-      "title": "CyberStrikeAI-Linked Hackers Access ISP Subscriber Records and Plant Web Shells in 13 Minutes",
-      "url": "https://cybersecuritynews.com/cyberstrikeai-linked-hackers/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-22T09:38:47+00:00",
-      "description": "Hackers accessed ISP subscriber records within seven minutes and planted malicious PHP scripts on three servers in 13 minutes.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-b48ea0dd9c-CyberStrikeAI-Linked-Hackers-Access-ISP-Subscriber-Records-and-Plant-Web-Shells-in-13-Minutes.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Yubico Introduces Post-Quantum YubiKey to Prepare for Emerging Encryption Threats",
-      "url": "https://cybersecuritynews.com/yubico-introduces-post-quantum-yubikey/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-22T09:22:29+00:00",
-      "description": "Yubico opened a public beta for its new YubiKey, adding two U.S. post-quantum standards while retaining existing secure login support.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-9fa334ef35-Yubico-Introduces-Post-Quantum-YubiKey-to-Prepare-for-Emerging-Encryption-Threats.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Use Fake LastPass Alerts to Steal Master Passwords and Bypass MFA in Real Time",
-      "url": "https://cybersecuritynews.com/hackers-use-fake-lastpass-alerts/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-22T09:12:02+00:00",
-      "description": "Hackers impersonate LastPass with fake security alerts to steal master passwords and verification codes through phishing emails.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-d1f798389c-Hackers-Use-Fake-LastPass-Alerts-to-Steal-Master-Passwords-and-Bypass-MFA-in-Real-Time.webp/Featuredimage",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-22T08:51:20+00:00",
-      "description": "OpenWrt 25.12.7 fixes a 13-year-old critical web server flaw that could let attackers with access to the web interface execute commands as root.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1700-nu-rw-lo-l85-e365/openwrt-hack.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-22T07:33:08+00:00",
-      "description": "The DOJ unsealed charges against two alleged ShinyHunters members accused of stealing data from more than 60 companies.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1700-nu-rw-lo-l85-e365/shine.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "title": "Game Over: Continue?",
+      "url": "https://www.securityweek.com/game-over-continue/",
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-22T07:06:58+00:00",
-      "description": "OpenAI\u2019s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2023/11/iOS-security-vulnerabilities.jpg",
+      "publishedAt": "2026-12-22T14:30:00+00:00",
+      "description": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/10/cyberattack-vulnerability-exploited.jpeg",
       "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "OpenAI\u2019s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-22T13:47:29+00:00",
+      "description": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/06/OpenAI.jpeg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+      "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-22T13:33:46+00:00",
+      "description": "The wave of cyberattacks most notably wrought havoc at Australia\u2019s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Australia.jpeg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-22T12:01:04+00:00",
+      "description": "OpenAI and Anthropic release advanced AI models as GPT-6.2 Cyber uncovers serious firewall and mobile vulnerabilities.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1700-nu-rw-lo-l85-e365/gpt-6.2.jpg",
+      "topic": "News",
       "kind": "News"
     },
     {
@@ -100,28 +100,6 @@
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
-    },
-    {
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-22T02:39:40+00:00",
-      "description": "Apple patches CVE-2026-145459, an iOS code execution flaw that may have been exploited in sophisticated attacks against targeted individuals.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1700-nu-rw-lo-l85-e365/apple-iphone.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-22T02:28:11+00:00",
-      "description": "Ivanti takes cloud ITSM offline after an AI-assisted attack in which stolen credentials were used to access a limited number of customer environments.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1700-nu-rw-lo-l85-e365/ivanti-hacks.jpg",
-      "topic": "Identity",
-      "kind": "News"
     },
     {
       "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
@@ -144,28 +122,6 @@
       "image": "",
       "topic": "Ransomware",
       "kind": "Investigation"
-    },
-    {
-      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-      "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-21T16:59:49+00:00",
-      "description": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/08/PQC-post-quantum-cryptography.jpeg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "2026: The Year Cybersecurity Changed Speed",
-      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "description": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/2026_Cybersecurity_Review.jpeg",
-      "topic": "Vulnerability",
-      "kind": "News"
     },
     {
       "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
@@ -236,8 +192,9 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "ok",
-      "stories": 4
+      "status": "error",
+      "stories": 0,
+      "message": "not well-formed (invalid token): line 1, column 119"
     },
     {
       "name": "Krebs on Security",
