@@ -1,15 +1,125 @@
 {
-  "generatedAt": "2026-12-22T02:50:20.333941+00:00",
+  "generatedAt": "2026-12-22T10:41:46.164853+00:00",
   "count": 20,
   "stories": [
     {
-      "title": "Ivanti Suspends Cloud ITSM After ARTEX-Powered Hackers Use Stolen Credentials to Access Microsoft 365",
-      "url": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
+      "title": "Open-Source Toolkit AIBeat Tackles AI Agent Runtime Risks With Sandbox Command and File Forensics",
+      "url": "https://cybersecuritynews.com/open-source-toolkit-aibeat-tackles-ai-agent-runtime-risks-with-sandbox-command-and-file-forensics/",
       "source": "Cybersecurity News",
       "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-22T02:34:56+00:00",
-      "description": "vanti suspended Cloud ITSM after an attack involving ARTEX. Microsoft says Storm-3429 used stolen credentials to access Microsoft 365 and search mailboxes.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-1fcac81d35-Ivanti-Suspends-Cloud-ITSM.webp/Featuredimage",
+      "publishedAt": "2026-12-22T09:53:15+00:00",
+      "description": "Pre-deployment security testing of enterprise AI systems is exposing a growing blind spot: an AI agent can return a policy-compliant chat reply while quietly leaking secrets or executing unauthorized actions in the background.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-0a0208b3c1-01_Hero_Banner_AIBeat_Agent_Security_Testing.webp/Featuredimage",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-22T09:44:41+00:00",
+      "description": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2024/02/Ivanti-Risks-Exploits.jpg",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "CyberStrikeAI-Linked Hackers Access ISP Subscriber Records and Plant Web Shells in 13 Minutes",
+      "url": "https://cybersecuritynews.com/cyberstrikeai-linked-hackers/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-22T09:38:47+00:00",
+      "description": "Hackers accessed ISP subscriber records within seven minutes and planted malicious PHP scripts on three servers in 13 minutes.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-b48ea0dd9c-CyberStrikeAI-Linked-Hackers-Access-ISP-Subscriber-Records-and-Plant-Web-Shells-in-13-Minutes.webp/Featuredimage",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Yubico Introduces Post-Quantum YubiKey to Prepare for Emerging Encryption Threats",
+      "url": "https://cybersecuritynews.com/yubico-introduces-post-quantum-yubikey/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-22T09:22:29+00:00",
+      "description": "Yubico opened a public beta for its new YubiKey, adding two U.S. post-quantum standards while retaining existing secure login support.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-9fa334ef35-Yubico-Introduces-Post-Quantum-YubiKey-to-Prepare-for-Emerging-Encryption-Threats.webp/Featuredimage",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Use Fake LastPass Alerts to Steal Master Passwords and Bypass MFA in Real Time",
+      "url": "https://cybersecuritynews.com/hackers-use-fake-lastpass-alerts/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-22T09:12:02+00:00",
+      "description": "Hackers impersonate LastPass with fake security alerts to steal master passwords and verification codes through phishing emails.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-d1f798389c-Hackers-Use-Fake-LastPass-Alerts-to-Steal-Master-Passwords-and-Bypass-MFA-in-Real-Time.webp/Featuredimage",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-22T08:51:20+00:00",
+      "description": "OpenWrt 25.12.7 fixes a 13-year-old critical web server flaw that could let attackers with access to the web interface execute commands as root.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1700-nu-rw-lo-l85-e365/openwrt-hack.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-22T07:33:08+00:00",
+      "description": "The DOJ unsealed charges against two alleged ShinyHunters members accused of stealing data from more than 60 companies.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1700-nu-rw-lo-l85-e365/shine.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-22T07:06:58+00:00",
+      "description": "OpenAI\u2019s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2023/11/iOS-security-vulnerabilities.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33648",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-22T06:48:16+00:00",
+      "description": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[1]. The\u2026",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
+    },
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-22T02:39:40+00:00",
+      "description": "Apple patches CVE-2026-145459, an iOS code execution flaw that may have been exploited in sophisticated attacks against targeted individuals.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1700-nu-rw-lo-l85-e365/apple-iphone.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-22T02:28:11+00:00",
+      "description": "Ivanti takes cloud ITSM offline after an AI-assisted attack in which stolen credentials were used to access a limited number of customer environments.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1700-nu-rw-lo-l85-e365/ivanti-hacks.jpg",
       "topic": "Identity",
       "kind": "News"
     },
@@ -25,17 +135,6 @@
       "kind": "DFIR"
     },
     {
-      "title": "Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages",
-      "url": "https://cybersecuritynews.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-22T01:31:25+00:00",
-      "description": "Reflectiz, the Agentic Offensive Security Platform for Websites, today disclosed an active supply chain attack on ArrowPOS, an online ordering vendor for restaurant brands.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261221-d211e0068d-payment-security-1600x900.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "source": "Krebs on Security",
@@ -45,61 +144,6 @@
       "image": "",
       "topic": "Ransomware",
       "kind": "Investigation"
-    },
-    {
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-21T18:53:31+00:00",
-      "description": "Ivanti suspends cloud ITSM after attackers access customer integration credentials, some of which were used in unauthorized Microsoft 365 sign-ins.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPD4tmTaKxjqo0k9Bs1qsvnZ3KwNogv_NjET0N-ArjmlHTxExFoPkqa8SuZMdD1foI0TMaaZMBPxdlrRHRKB8p7Dl0SJNmVR-TLz3ZM4evfg7eSM2_-Kdu-GmtN1MXoDP8Hua4c1TBFsv6EjRz5F1Xw1UfYNf1T1tvdLzpxnG99nxqPYyc-iNCiGg_rII/s1700-nu-rw-lo-l85-e365/ivanti-down.jpg",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-21T18:33:29+00:00",
-      "description": "Dutch prosecutors allege a suspected ShinyHunters hacker ordered the killings of a former Google researcher and a former member of the group.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCMXVPKY25uI2p5ASZTF2LrYI758sOKRWycLs3Y5ziHfkmINKDhCRk4eKkX2kg2GGr-p7odZMPXNYIuS4M4tUJa6OMTvGHDjY9q2OZDQOrUygJgPPcZBfJQOic22VP2VCnsovn16C_-gM2taUvup_hqvsFECWGpzZb7O7uAerMza5qGVAYcDeLAthsAXI/s1700-nu-rw-lo-l85-e365/hackersss.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-21T18:09:44+00:00",
-      "description": "Google fixes an RCS exploit chain demonstrated by a researcher that enabled zero-click native code execution in Google Messages on Android.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNp3sEwmBKpzBsJSUoqhg7r7hK_1eISliKrrgHmd0AiduocahpVZgMy-rjRiYpQ0LtRqUjEa6yAUAj0GtJ7zjr3YmPAx5KysB9iZly7tu8B7BGQMLTpRjp-adkHcsMB1O99WQFH1vYLmz83mvHDTpfyyQECxl3hIUkaBeFVSbC9CiP3Vb6RV2R_aByyOg/s1700-nu-rw-lo-l85-e365/rcs.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-21T17:56:57+00:00",
-      "description": "A suspected Silver Fox campaign targets Belarus via Telegram phishing to deploy ValleyRAT, which can steal data, execute commands, and take screenshot",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1bqJZ-7-FIb9gACgdCcFe3bmr7vyI1WWu9IJzrTQ19PsDBJX_jQLuh0nSm9xbLbh7hrwjLkwUFh4mWckQAudlhpq8jvwttj9AsJDQ-DFerNvVVhP0WJkreMGszlPmun92GKRZhiyu4CYY1yIjEDwzerJurVP7wrsrjyvZqdYfw35wu_F_94WfsEXjBHgB/s1700-nu-rw-lo-l85-e365/trle.jpg",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "Ivanti Suspends Cloud IT Service Management After Security Incident",
-      "url": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-21T17:06:00+00:00",
-      "description": "Ivanti suspended its cloud IT Service Management (ITSM) service on December 21, 2026, to contain a security incident. The company disclosed the shutdown at 03:22 UTC on its cloud status page and repeated the containment notice throughout the day.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261221-5a1c1e8fb0-Ivanti-Suspends-Cloud-IT-Service.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
     },
     {
       "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
@@ -113,17 +157,6 @@
       "kind": "News"
     },
     {
-      "title": "IKEA Data Breach Exposes Customers\u2019 Names and Emails in Hack of Review Partner",
-      "url": "https://cybersecuritynews.com/ikea-customer-data-breach/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-21T16:41:48+00:00",
-      "description": "IKEA customers in several countries had their names, nicknames and email addresses exposed after a cyberattack on Yotpo, the company that manages product reviews and ratings for the retailer.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261221-8db66109bd-IKEA-Data-Breach.webp/Featuredimage",
-      "topic": "Data breach",
-      "kind": "News"
-    },
-    {
       "title": "2026: The Year Cybersecurity Changed Speed",
       "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
       "source": "SecurityWeek",
@@ -131,28 +164,6 @@
       "publishedAt": "2026-12-21T14:00:00+00:00",
       "description": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies.",
       "image": "https://www.securityweek.com/wp-content/uploads/2026/12/2026_Cybersecurity_Review.jpeg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-21T13:45:35+00:00",
-      "description": "Hackers accessed personal information and health insurance details from the clinical laboratory\u2019s Quanum Lab Services Manager system.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2025/10/bank-finance-lender-credit-union-hack.jpeg",
-      "topic": "Data breach",
-      "kind": "News"
-    },
-    {
-      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-      "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-21T13:10:55+00:00",
-      "description": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2023/12/Apache-exploit-scaled-e1724835583910.jpeg",
       "topic": "Vulnerability",
       "kind": "News"
     },
@@ -173,17 +184,6 @@
       "source": "SANS ISC",
       "sourceUrl": "https://isc.sans.edu/",
       "publishedAt": "2026-12-21T02:05:17+00:00",
-      "description": "Open the original report for full details and source context.",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
-      "url": "https://isc.sans.edu/diary/rss/33640",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-12-18T03:05:10+00:00",
       "description": "Open the original report for full details and source context.",
       "image": "",
       "topic": "DFIR",
