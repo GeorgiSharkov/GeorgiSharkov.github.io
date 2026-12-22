@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self' https://www.googletagmanager.com/gtag/js; script-src-attr 'none'; base-uri 'none'; object-src 'none'; form-action 'self'; upgrade-insecure-requests">
+  <script src="site-security.js?v=20261219-1"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acronis on cPanel: who changed the backup plan? | CyberShark SOC Case Study</title>
+  <meta name="description" content="Investigate exploited Acronis Backup plugin flaws on Linux cPanel hosts using audit records, protection plan history and restore checks.">
+  <meta name="theme-color" content="#0a0f24">
+  <link rel="canonical" href="https://georgisharkov.github.io/weekly-threat-2026-12-22-acronis-cpanel.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&amp;family=Rajdhani:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="consent.css?v=1">
+  <script src="analytics.js?v=1" defer></script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+  <link rel="stylesheet" href="styles.css?v=layout-1">
+  <script src="site-effects.js?v=1" defer></script>
+</head>
+<body class="weekly-body"><div class="page-shell">
+  <div class="grid-noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html"><img class="brand-mark" src="brand-mark.svg" alt=""><span class="brand-copy"><strong>CYBERSHARK</strong><span>SOC Case Study / Hosting</span></span></a>
+    <nav class="topnav" aria-label="Primary"><a href="index.html">Home</a><a href="threat-briefs.html">Threat Briefs</a><a href="#hunt">Hunt</a><a href="#recovery">Recovery</a><a href="#sources">Sources</a></nav>
+  </header>
+  <main><article>
+    <header class="panel weekly-hero">
+      <p class="eyebrow">HOSTING / LINUX / PRIVILEGE ESCALATION</p>
+      <h1>Acronis on cPanel: who changed the backup plan?</h1>
+      <p class="weekly-deck">A successful backup tells you the job ran. It does not tell you who authorised the commands that ran with it. Start with the last trusted copy of the plan, then trace the next job back to a person or service account.</p>
+      <p>CyberShark SOC brief / <time datetime="2026-12-22">22 December 2026</time> / <a href="#hunt">Jump to hunts</a></p>
+    </header>
+    <section class="panel weekly-section">
+      <p class="eyebrow">01 / CONFIRMED EXPOSURE</p>
+      <h2>Two local escalation routes, not a proven chain</h2>
+      <p>Acronis reports limited, targeted exploitation of two flaws in its Linux Backup plugin for cPanel &amp; WHM. Inventory the plugin on hosting servers, not just the backup agent. A public login page alone does not demonstrate the local access required for escalation. <a href="#s1">[1]</a></p>
+      <ul>
+        <li><strong>CVE-2026-152070:</strong> the system log collector makes an incorrect authorisation decision. A low-privilege local user can cross a privilege boundary without another user interacting. A log collection request is a useful pivot, not a verdict. <a href="#s2">[2]</a></li>
+        <li><strong>CVE-2026-152079:</strong> command injection can cause data to be interpreted as operating system instructions with greater privileges. Investigate process ancestry and execution identity. Do not assume the log collector is the entry point for this second flaw. <a href="#s3">[3]</a></li>
+      </ul>
+      <p><strong>Evidence timeline, December 2026:</strong> Acronis published HF5 on 15 December and updated its notice on 17 December, the advisory publication date. CISA added both CVEs to KEV on 18 December. These are disclosure and catalogue dates, not the first intrusion. Start the review at the earliest retained vulnerable build. <a href="#s1">[1]</a> <a href="#s4">[4]</a></p>
+    </section>
+    <section class="panel weekly-section">
+      <p class="eyebrow">02 / ANALYST MODEL</p>
+      <h2>Follow the identity across the privilege boundary</h2>
+      <ol class="weekly-chain" aria-label="Evidence map from local access to backup job validation">
+        <li><span>01 / Local</span>Panel session or local user<br>Collect session ID, UID and host.</li>
+        <li><span>02 / Plugin</span>Log collection OR command handling<br>Identify the build and request time.</li>
+        <li><span>03 / OS</span>Privileged process<br>Compare login UID, effective UID and parent.</li>
+        <li><span>04 / Plan</span>Possible change<br>Diff plan revisions and check the next run.</li>
+      </ol>
+      <p>This is an investigation path, not a reconstruction of a victim. Acronis recommends inspecting backup commands; that does not establish that an attacker changed a plan. Map the local escalation to <a href="#s5">T1068</a>. Add <a href="#s6">T1059.004</a> only with evidence of Unix shell use. Command injection alone does not identify the interpreter.</p>
+      <h3>Build one UTC timeline per server</h3>
+      <ol>
+        <li>Preserve package history, cPanel access and login records, SSH authentication, Linux audit events and EDR process trees. Record clock offsets and audit coverage. Keep raw command lines in restricted evidence storage; they can contain credentials.</li>
+        <li>Export the current protection plan, previous approved revision, administrator activity and job logs before editing. Record plan ID, scope, editor, revision time and the first job that consumed it. Check every host assigned to a shared plan.</li>
+        <li>Compare pre- and post-job commands, destinations and retention with the approved revision. For each change, find the corresponding support case or deployment record. Match process IDs within the same host and boot, not across reboots.</li>
+        <li>Escalate an unapproved privileged command or unexplained client replacement. If only the vulnerable build is present, prioritise patching and report any gaps in historical telemetry separately.</li>
+      </ol>
+    </section>
+    <section class="panel weekly-section" id="hunt">
+      <p class="eyebrow">03 / HUNT STARTERS</p>
+      <h2>Which process ran, and under whose authority?</h2>
+      <h3>Linux / read-only inventory</h3>
+      <pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code>rpm -q acronis-backup-cpanel</code></pre>
+      <p>For RPM-managed hosts, capture the entire release string. A missing package result is not a clean bill of health: reconcile it with the panel inventory and installation history. <a href="#s1">[1]</a></p>
+      <h3>Splunk SPL / illustrative Linux audit hunt</h3>
+      <pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code>index=linux sourcetype=linux:audit earliest=-7d type=SYSCALL success=yes
+| where euid="0" AND tonumber(auid)&gt;=1000 AND tonumber(auid)&lt;4294967295
+| where match(exe,"(?i)(acronis|cpanel|/(ba|da|z)?sh$)")
+| table _time host auid uid euid pid ppid exe syscall
+| sort 0 _time</code></pre>
+      <p>Assumes numeric audit IDs, extracted fields and local user IDs starting at 1000. Adjust to your environment. This finds candidate system calls, not necessarily process starts. Correlate the audit serial with EXECVE records. Services with unset login IDs are excluded; review them separately using EDR.</p>
+      <h3>Splunk SPL / illustrative backup control-plane hunt</h3>
+      <pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code>index=backup earliest=-7d action=plan_update
+| stats count values(actor) AS editors values(plan_revision) AS revisions
+  by plan_id
+| sort 0 -count</code></pre>
+      <p>The second example assumes a locally normalised plan audit export, not native vendor field names. Neither query is validated against your data. Check coverage with a known approved change. Expand beyond seven days for older installations.</p>
+      <p><strong>Common false positives:</strong> a support engineer collecting logs via sudo, a scheduled upgrade or a database freeze script. Verify the actor, maintenance window and script hash against an independent change record. A familiar filename alone is weak evidence.</p>
+    </section>
+    <section class="panel weekly-section" id="recovery">
+      <p class="eyebrow">04 / CONTAINMENT AND RECOVERY</p>
+      <h2>Protect the recovery copy before resuming jobs</h2>
+      <p>For suspected compromise, restrict management access, preserve evidence and isolate affected hosts with the hosting team. Suspend suspect jobs without deleting restore points. Establish alternative protected backups before a prolonged pause.</p>
+      <p><strong>Build decision:</strong> for 1.9.3, verify HF5 build <code>1.9.3.1039</code>. The vendor's 17 December notice directed 1.9.4 users to the fixed 1.9.3 branch pending a fix. Recheck current support guidance before changing branches; a higher version number alone is not evidence of remediation. If compromise is suspected, replace the hosting-panel API client credentials from a trusted system following <a href="#s1">Acronis guidance [1]</a>.</p>
+      <p>Rebuild from known-good media if privileged execution undermined host trust. Restore approved plans, confirm the old client no longer has access and observe the first complete job. Restore a sample into an isolated environment and compare its contents with a trusted baseline.</p>
+      <h3>Shift handover checklist</h3>
+      <ul>
+        <li>Record each host, affected period, verified build and evidence gaps.</li>
+        <li>Attach the plan diff, actor attribution and privilege evidence, or state what remains unknown.</li>
+        <li>Document credential replacement where required, clean job ID, restore result and next review owner.</li>
+      </ul>
+    </section>
+    <section class="panel weekly-section" id="sources">
+      <h2>Primary sources and mappings</h2>
+      <ol>
+        <li id="s1"><a href="https://security-advisory.acronis.com/UPD-2612-a721-d5bc">Acronis HF5 release, exploitation notice and recovery guidance</a></li>
+        <li id="s2"><a href="https://security-advisory.acronis.com/advisories/SEC-12765">Acronis SEC-12765 / system log collection</a></li>
+        <li id="s3"><a href="https://security-advisory.acronis.com/advisories/SEC-12778">Acronis SEC-12778 / OS command injection</a></li>
+        <li id="s4"><a href="https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json">CISA KEV catalogue / search both CVE IDs</a></li>
+        <li id="s5"><a href="https://attack.mitre.org/techniques/T1068/">MITRE ATT&amp;CK / Exploitation for Privilege Escalation</a></li>
+        <li id="s6"><a href="https://attack.mitre.org/techniques/T1059/004/">MITRE ATT&amp;CK / Unix Shell</a></li>
+      </ol>
+    </section>
+  </article></main>
+  <footer class="footer"><p>CyberShark / Georgi Sharkov</p><a href="threat-briefs.html">All threat briefs &#8594;</a></footer>
+</div>
+</body>
+</html>

@@ -1,5 +1,14 @@
 [
   {
+    "title": "Acronis on cPanel: who changed the backup plan?",
+    "url": "weekly-threat-2026-12-22-acronis-cpanel.html",
+    "published": "2026-12-22",
+    "researchWeek": "2026-W52",
+    "category": "Linux / Hosting security",
+    "summary": "Investigate two exploited Acronis Backup plugin flaws, trace privileged processes to plan changes and verify a clean restore on cPanel hosts.",
+    "tags": ["CVE-2026-152070", "CVE-2026-152079", "Splunk"]
+  },
+  {
     "title": "Woolworths: the attack behind the empty shelves",
     "url": "woolworths-cyberattack-2026.html",
     "published": "2026-12-17",
