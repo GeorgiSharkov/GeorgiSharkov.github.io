@@ -1,7 +1,51 @@
 {
-  "generatedAt": "2026-12-21T21:15:58.071031+00:00",
-  "count": 16,
+  "generatedAt": "2026-12-22T02:50:20.333941+00:00",
+  "count": 20,
   "stories": [
+    {
+      "title": "Ivanti Suspends Cloud ITSM After ARTEX-Powered Hackers Use Stolen Credentials to Access Microsoft 365",
+      "url": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-22T02:34:56+00:00",
+      "description": "vanti suspended Cloud ITSM after an attack involving ARTEX. Microsoft says Storm-3429 used stolen credentials to access Microsoft 365 and search mailboxes.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-1fcac81d35-Ivanti-Suspends-Cloud-ITSM.webp/Featuredimage",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33646",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-22T02:00:02+00:00",
+      "description": "Open the original report for full details and source context.",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
+    },
+    {
+      "title": "Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages",
+      "url": "https://cybersecuritynews.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-22T01:31:25+00:00",
+      "description": "Reflectiz, the Agentic Offensive Security Platform for Websites, today disclosed an active supply chain attack on ArrowPOS, an online ordering vendor for restaurant brands.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261221-d211e0068d-payment-security-1600x900.webp/Featuredimage",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "Krebs on Security",
+      "sourceUrl": "https://krebsonsecurity.com/",
+      "publishedAt": "2026-12-21T23:05:56+00:00",
+      "description": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced\u2026",
+      "image": "",
+      "topic": "Ransomware",
+      "kind": "Investigation"
+    },
     {
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
       "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
@@ -47,6 +91,17 @@
       "kind": "News"
     },
     {
+      "title": "Ivanti Suspends Cloud IT Service Management After Security Incident",
+      "url": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-21T17:06:00+00:00",
+      "description": "Ivanti suspended its cloud IT Service Management (ITSM) service on December 21, 2026, to contain a security incident. The company disclosed the shutdown at 03:22 UTC on its cloud status page and repeated the containment notice throughout the day.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261221-5a1c1e8fb0-Ivanti-Suspends-Cloud-IT-Service.webp/Featuredimage",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
       "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
       "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
       "source": "SecurityWeek",
@@ -55,6 +110,17 @@
       "description": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline.",
       "image": "https://www.securityweek.com/wp-content/uploads/2026/08/PQC-post-quantum-cryptography.jpeg",
       "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "IKEA Data Breach Exposes Customers\u2019 Names and Emails in Hack of Review Partner",
+      "url": "https://cybersecuritynews.com/ikea-customer-data-breach/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-21T16:41:48+00:00",
+      "description": "IKEA customers in several countries had their names, nicknames and email addresses exposed after a cyberattack on Yotpo, the company that manages product reviews and ratings for the retailer.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261221-8db66109bd-IKEA-Data-Breach.webp/Featuredimage",
+      "topic": "Data breach",
       "kind": "News"
     },
     {
@@ -124,17 +190,6 @@
       "kind": "DFIR"
     },
     {
-      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-      "url": "https://isc.sans.edu/diary/rss/33636",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-12-18T01:04:20+00:00",
-      "description": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse\u2026",
-      "image": "",
-      "topic": "Vulnerability",
-      "kind": "DFIR"
-    },
-    {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Krebs on Security",
@@ -166,17 +221,6 @@
       "image": "",
       "topic": "Vulnerability",
       "kind": "Investigation"
-    },
-    {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "source": "Krebs on Security",
-      "sourceUrl": "https://krebsonsecurity.com/",
-      "publishedAt": "2026-12-02T15:17:48+00:00",
-      "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people\u2026",
-      "image": "",
-      "topic": "Data breach",
-      "kind": "Investigation"
     }
   ],
   "sources": [
@@ -192,9 +236,8 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "error",
-      "stories": 0,
-      "message": "not well-formed (invalid token): line 1, column 119"
+      "status": "ok",
+      "stories": 4
     },
     {
       "name": "Krebs on Security",
