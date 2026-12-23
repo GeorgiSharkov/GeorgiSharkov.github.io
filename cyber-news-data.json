@@ -1,17 +1,127 @@
 {
-  "generatedAt": "2026-12-23T01:41:12.788567+00:00",
+  "generatedAt": "2026-12-23T10:47:15.839802+00:00",
   "count": 20,
   "stories": [
     {
-      "title": "Annual Threat Reports: Finding the Insights That Matter to Your SOC",
-      "url": "https://cybersecuritynews.com/annual-threat-reports-insights-soc/",
+      "title": "Hackers Breach Cr\u00e9dit Mutuel Ark\u00e9a Through IT Provider in \u20ac220 Million Cyber Heist",
+      "url": "https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/",
       "source": "Cybersecurity News",
       "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-22T18:26:55+00:00",
-      "description": "Learn how to look beyond headline numbers in annual threat reports. Spot emerging risks, track industry trends, and keep your SOC aligned year-round.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-81c63f3284-Annual-Threat-Report_-SOC-Insights.webp/Featuredimage",
+      "publishedAt": "2026-12-23T09:25:08+00:00",
+      "description": "Cr\u00e9dit Mutuel Ark\u00e9a was reportedly breached through an IT provider, with French prosecutors estimating the \u20ac220 million cyber heist as a preliminary figure.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-6fee4c6285-Hackers-Breach-French-Bank-Through-IT-Provider-in-___220-Million-Cyber-Heist.webp/Featuredimage",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-23T09:22:29+00:00",
+      "description": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/06/ServiceNow.webp",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-23T09:15:10+00:00",
+      "description": "Hackers accessed two Voya portals in October and stole financial advisors\u2019 personal data, including Social Security numbers.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2024/07/bank-cyber-heist-theft.jpeg",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Turn AI-Powered ARTEX Into a Credential Theft Assembly Line",
+      "url": "https://cybersecuritynews.com/artex-credential-theft/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-23T08:49:57+00:00",
+      "description": "An operator used AI-powered ARTEX to automate credential theft, uncovering 310 potential secrets, none of which were tested.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-e3283c7386-Hackers-Turn-AI-Powered-ARTEX-Into-a-Credential-Theft-Assembly-Line.webp/Featuredimage",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "url": "https://isc.sans.edu/diary/rss/33650",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-23T08:24:03+00:00",
+      "description": "Wireshark has a new feature: process metadata capture.",
+      "image": "",
+      "topic": "Threat intelligence",
+      "kind": "DFIR"
+    },
+    {
+      "title": "Cloudflare Warns AI-Powered Attacks Are Targeting Staging, Development and Test Sites",
+      "url": "https://cybersecuritynews.com/cloudflare-warns-ai-powered-attacks/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-23T08:23:36+00:00",
+      "description": "Cloudflare warns AI-powered hackers are targeting unprotected staging and development sites, exposing credentials, code, and user sessions.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-dcdb39d941-Cloudflare-Warns-AI-Powered-Attacks-Are-Targeting-Staging_-Development-and-Test-Sites.webp/Featuredimage",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-23T08:21:46+00:00",
+      "description": "WhatsApp is rolling out hybrid post-quantum encryption to protect one-on-one chats on mobile and web from future quantum attacks.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1700-nu-rw-lo-l85-e365/whatsapp-post-quantum.jpg",
       "topic": "News",
       "kind": "News"
+    },
+    {
+      "title": "Meta\u2019s Muse AI on WhatsApp Can Access Other People\u2019s Private Emails",
+      "url": "https://cybersecuritynews.com/meta-muse-ai-on-whatsapp-privacy/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-23T08:10:58+00:00",
+      "description": "Meta\u2019s Muse AI can read private emails that friends, relatives, and colleagues send to someone who connects their inbox to the assistant. The senders do not need to use Muse themselves.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-8a7713a6d4-Meta-Muse-AI-on-WhatsApp-Privacy.webp/Featuredimage",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-23T08:06:55+00:00",
+      "description": "Microsoft says Ivanti attackers signed in with app secrets they created, so rotating stolen credentials alone may not cut off access.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1700-nu-rw-lo-l85-e365/ivanti-ms.jpg",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-23T06:47:22+00:00",
+      "description": "The cybersecurity firm has patched three HX appliance flaws, but it\u2019s unclear how many of them were exploited before fixes arrived.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Trellix.jpeg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+      "url": "https://isc.sans.edu/diary/rss/33652",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-23T02:00:02+00:00",
+      "description": "Open the original report for full details and source context.",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
     },
     {
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
@@ -22,17 +132,6 @@
       "description": "W3C reset all account passwords after an attacker exploited a critical Nu HTML Checker flaw to steal password hashes and access staff mailboxes.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1700-nu-rw-lo-l85-e365/www.jpg",
       "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Vercel Warns of 10,000 Malicious AI Coding Skills Targeting Windows Passwords and Crypto Wallets",
-      "url": "https://cybersecuritynews.com/malicious-ai-coding-skills/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-22T17:31:22+00:00",
-      "description": "Vercel warns developers after about 10,000 malicious AI coding skills on skills.sh targeted Windows passwords, browser cookies, and crypto wallets.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-62b2cb6ce3-malicious-AI-coding-skills.webp/Featuredimage",
-      "topic": "News",
       "kind": "News"
     },
     {
@@ -47,17 +146,6 @@
       "kind": "News"
     },
     {
-      "title": "AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers\u2019 Information",
-      "url": "https://cybersecuritynews.com/att-59-million-settlement/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-22T16:44:27+00:00",
-      "description": "AT&T will pay $59 million to 43 state attorneys general after two data breaches exposed Social Security numbers and call logs. See what happened and what must change.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-efbad7d99b-AT_T-_59-million-settlement.webp/Featuredimage",
-      "topic": "Data breach",
-      "kind": "News"
-    },
-    {
       "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
       "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
       "source": "SecurityWeek",
@@ -66,72 +154,6 @@
       "description": "Hackers breached the company\u2019s internal systems and accessed names, email addresses, and nutrition and fitness profile information.",
       "image": "https://www.securityweek.com/wp-content/uploads/2026/07/data-tracking-report.jpeg",
       "topic": "Data breach",
-      "kind": "News"
-    },
-    {
-      "title": "Calorie-Counting App Yazio Hacked, 26.5 Million Users Data Exposed",
-      "url": "https://cybersecuritynews.com/yazio-hacked-users-data-exposed/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-22T16:00:29+00:00",
-      "description": "A data breach at calorie-counting app Yazio exposed personal information linked to about 26.5 million users.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-90db5ddfba-Calorie-counting-app-Yazio-hacked_-26.5-million-users-Data-Exposed.webp/Featuredimage",
-      "topic": "Data breach",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-22T14:53:38+00:00",
-      "description": "Malicious PyMilvus 3.0.6 targeted cloud and AI developer credentials through PyPI, but a coding error prevented data exfiltration.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1700-nu-rw-lo-l85-e365/python-code.jpg",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "Game Over: Continue?",
-      "url": "https://www.securityweek.com/game-over-continue/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-22T14:30:00+00:00",
-      "description": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/10/cyberattack-vulnerability-exploited.jpeg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "OpenAI\u2019s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-      "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-22T13:47:29+00:00",
-      "description": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/06/OpenAI.jpeg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-      "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-22T13:33:46+00:00",
-      "description": "The wave of cyberattacks most notably wrought havoc at Australia\u2019s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Australia.jpeg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-22T12:01:04+00:00",
-      "description": "OpenAI and Anthropic release advanced AI models as GPT-6.2 Cyber uncovers serious firewall and mobile vulnerabilities.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1700-nu-rw-lo-l85-e365/gpt-6.2.jpg",
-      "topic": "News",
       "kind": "News"
     },
     {
@@ -166,28 +188,6 @@
       "image": "",
       "topic": "Ransomware",
       "kind": "Investigation"
-    },
-    {
-      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
-      "url": "https://isc.sans.edu/diary/rss/33644",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-12-21T12:07:47+00:00",
-      "description": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-      "url": "https://isc.sans.edu/diary/rss/33642",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-12-21T02:05:17+00:00",
-      "description": "Open the original report for full details and source context.",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
     },
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
