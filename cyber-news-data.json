@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-22T19:35:27.698365+00:00",
-  "count": 16,
+  "generatedAt": "2026-12-23T01:41:12.788567+00:00",
+  "count": 20,
   "stories": [
+    {
+      "title": "Annual Threat Reports: Finding the Insights That Matter to Your SOC",
+      "url": "https://cybersecuritynews.com/annual-threat-reports-insights-soc/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-22T18:26:55+00:00",
+      "description": "Learn how to look beyond headline numbers in annual threat reports. Spot emerging risks, track industry trends, and keep your SOC aligned year-round.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-81c63f3284-Annual-Threat-Report_-SOC-Insights.webp/Featuredimage",
+      "topic": "News",
+      "kind": "News"
+    },
     {
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
       "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
@@ -11,6 +22,17 @@
       "description": "W3C reset all account passwords after an attacker exploited a critical Nu HTML Checker flaw to steal password hashes and access staff mailboxes.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1700-nu-rw-lo-l85-e365/www.jpg",
       "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Vercel Warns of 10,000 Malicious AI Coding Skills Targeting Windows Passwords and Crypto Wallets",
+      "url": "https://cybersecuritynews.com/malicious-ai-coding-skills/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-22T17:31:22+00:00",
+      "description": "Vercel warns developers after about 10,000 malicious AI coding skills on skills.sh targeted Windows passwords, browser cookies, and crypto wallets.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-62b2cb6ce3-malicious-AI-coding-skills.webp/Featuredimage",
+      "topic": "News",
       "kind": "News"
     },
     {
@@ -25,6 +47,17 @@
       "kind": "News"
     },
     {
+      "title": "AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers\u2019 Information",
+      "url": "https://cybersecuritynews.com/att-59-million-settlement/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-22T16:44:27+00:00",
+      "description": "AT&T will pay $59 million to 43 state attorneys general after two data breaches exposed Social Security numbers and call logs. See what happened and what must change.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-efbad7d99b-AT_T-_59-million-settlement.webp/Featuredimage",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
       "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
       "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
       "source": "SecurityWeek",
@@ -32,6 +65,17 @@
       "publishedAt": "2026-12-22T16:33:51+00:00",
       "description": "Hackers breached the company\u2019s internal systems and accessed names, email addresses, and nutrition and fitness profile information.",
       "image": "https://www.securityweek.com/wp-content/uploads/2026/07/data-tracking-report.jpeg",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "Calorie-Counting App Yazio Hacked, 26.5 Million Users Data Exposed",
+      "url": "https://cybersecuritynews.com/yazio-hacked-users-data-exposed/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-22T16:00:29+00:00",
+      "description": "A data breach at calorie-counting app Yazio exposed personal information linked to about 26.5 million users.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261222-90db5ddfba-Calorie-counting-app-Yazio-hacked_-26.5-million-users-Data-Exposed.webp/Featuredimage",
       "topic": "Data breach",
       "kind": "News"
     },
@@ -192,9 +236,8 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "error",
-      "stories": 0,
-      "message": "not well-formed (invalid token): line 1, column 119"
+      "status": "ok",
+      "stories": 4
     },
     {
       "name": "Krebs on Security",
