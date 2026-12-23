@@ -1,15 +1,114 @@
 {
-  "generatedAt": "2026-12-23T10:47:15.839802+00:00",
+  "generatedAt": "2026-12-23T19:15:29.249146+00:00",
   "count": 20,
   "stories": [
     {
-      "title": "Hackers Breach Cr\u00e9dit Mutuel Ark\u00e9a Through IT Provider in \u20ac220 Million Cyber Heist",
-      "url": "https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/",
+      "title": "Where Cyber Risks Are Rising Across 6 Industries and How SOCs Can Reduce Them",
+      "url": "https://cybersecuritynews.com/cyber-risks-across-6-industries/",
       "source": "Cybersecurity News",
       "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-23T09:25:08+00:00",
-      "description": "Cr\u00e9dit Mutuel Ark\u00e9a was reportedly breached through an IT provider, with French prosecutors estimating the \u20ac220 million cyber heist as a preliminary figure.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-6fee4c6285-Hackers-Breach-French-Bank-Through-IT-Provider-in-___220-Million-Cyber-Heist.webp/Featuredimage",
+      "publishedAt": "2026-12-23T18:10:44+00:00",
+      "description": "Financial fraud detections more than tripled in banking and finance in 2026. Surveillance became the leading attack objective in government in the fourth quarter. In technology, ransom-related detections jumped nearly 79% in a single month.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-49ea0236c8-Where-Cyber-Risks-Are-Rising-Across-6-Industries-and-How-SOCs-Can-Reduce-Them.webp/Featuredimage",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More",
+      "url": "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-23T17:22:49+00:00",
+      "description": "Linux kernel CVE notices totaled 552 on December 22\u201323, 2026. See which subsystems were covered and how to verify that your kernel is patched.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-ddfcd97074-552-Linux-Kernel-Vulnerabilities.webp/Featuredimage",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-23T16:50:51+00:00",
+      "description": "Attackers steal WhatsApp Web sessions to hijack business accounts and send fake invoices to customers.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1700-nu-rw-lo-l85-e365/whatup.jpg",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-23T16:09:00+00:00",
+      "description": "A MongoDB Ops Manager flaw lets unauthenticated attackers reset the Global Owner's password when self-registration is enabled.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1700-nu-rw-lo-l85-e365/mongodb.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-23T15:43:25+00:00",
+      "description": "Grafana Labs patched a critical SQL Expressions flaw that could let users with the Viewer role crash the server or execute arbitrary code.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1700-nu-rw-lo-l85-e365/grafana.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-23T15:29:06+00:00",
+      "description": "An attacker used the AI tool PentestCode to compromise five gaming and software sites and redirect downloads to Windows malware",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1700-nu-rw-lo-l85-e365/zips.jpg",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Turn Popular News Websites Into Traps That Can Steal Data From iPhones",
+      "url": "https://cybersecuritynews.com/steal-data-from-iphones/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-23T14:27:23+00:00",
+      "description": "Hackers hijack legitimate websites to silently deliver iPhone exploits, stealing data from vulnerable devices without user interaction.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-50a14e9a3e-Hackers-Turn-Popular-News-Websites-Into-Traps-That-Can-Steal-Data-From-iPhones.webp/Featuredimage",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Sony Issues PlayStation Account Security Alert After Reported PS5 Account Takeovers",
+      "url": "https://cybersecuritynews.com/playstation-account-security-alert/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-23T14:12:55+00:00",
+      "description": "Sony urges PS5 players to enable passkeys after reported PlayStation account takeovers. Learn what passkeys protect and how to report unauthorized changes.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-9e402bb441-PlayStation-account-security-alert.webp/Featuredimage",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+      "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-23T13:49:52+00:00",
+      "description": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2023/11/AI_Risks.jpg",
+      "topic": "Threat intelligence",
+      "kind": "News"
+    },
+    {
+      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-23T11:49:58+00:00",
+      "description": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Sompo.jpeg",
       "topic": "Data breach",
       "kind": "News"
     },
@@ -36,17 +135,6 @@
       "kind": "News"
     },
     {
-      "title": "Hackers Turn AI-Powered ARTEX Into a Credential Theft Assembly Line",
-      "url": "https://cybersecuritynews.com/artex-credential-theft/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-23T08:49:57+00:00",
-      "description": "An operator used AI-powered ARTEX to automate credential theft, uncovering 310 potential secrets, none of which were tested.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-e3283c7386-Hackers-Turn-AI-Powered-ARTEX-Into-a-Credential-Theft-Assembly-Line.webp/Featuredimage",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
       "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
       "url": "https://isc.sans.edu/diary/rss/33650",
       "source": "SANS ISC",
@@ -58,61 +146,6 @@
       "kind": "DFIR"
     },
     {
-      "title": "Cloudflare Warns AI-Powered Attacks Are Targeting Staging, Development and Test Sites",
-      "url": "https://cybersecuritynews.com/cloudflare-warns-ai-powered-attacks/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-23T08:23:36+00:00",
-      "description": "Cloudflare warns AI-powered hackers are targeting unprotected staging and development sites, exposing credentials, code, and user sessions.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-dcdb39d941-Cloudflare-Warns-AI-Powered-Attacks-Are-Targeting-Staging_-Development-and-Test-Sites.webp/Featuredimage",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-23T08:21:46+00:00",
-      "description": "WhatsApp is rolling out hybrid post-quantum encryption to protect one-on-one chats on mobile and web from future quantum attacks.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1700-nu-rw-lo-l85-e365/whatsapp-post-quantum.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Meta\u2019s Muse AI on WhatsApp Can Access Other People\u2019s Private Emails",
-      "url": "https://cybersecuritynews.com/meta-muse-ai-on-whatsapp-privacy/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-23T08:10:58+00:00",
-      "description": "Meta\u2019s Muse AI can read private emails that friends, relatives, and colleagues send to someone who connects their inbox to the assistant. The senders do not need to use Muse themselves.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261223-8a7713a6d4-Meta-Muse-AI-on-WhatsApp-Privacy.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-23T08:06:55+00:00",
-      "description": "Microsoft says Ivanti attackers signed in with app secrets they created, so rotating stolen credentials alone may not cut off access.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1700-nu-rw-lo-l85-e365/ivanti-ms.jpg",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-23T06:47:22+00:00",
-      "description": "The cybersecurity firm has patched three HX appliance flaws, but it\u2019s unclear how many of them were exploited before fixes arrived.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Trellix.jpeg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
       "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
       "url": "https://isc.sans.edu/diary/rss/33652",
       "source": "SANS ISC",
@@ -122,39 +155,6 @@
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
-    },
-    {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-22T17:42:41+00:00",
-      "description": "W3C reset all account passwords after an attacker exploited a critical Nu HTML Checker flaw to steal password hashes and access staff mailboxes.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1700-nu-rw-lo-l85-e365/www.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-22T17:31:20+00:00",
-      "description": "Demon Cookies, a newly disclosed AitM phishing kit, uses fake Adobe Sign requests to hijack Microsoft 365 accounts despite MFA.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1700-nu-rw-lo-l85-e365/ms365-deamon.jpg",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-22T16:33:51+00:00",
-      "description": "Hackers breached the company\u2019s internal systems and accessed names, email addresses, and nutrition and fitness profile information.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/07/data-tracking-report.jpeg",
-      "topic": "Data breach",
-      "kind": "News"
     },
     {
       "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
