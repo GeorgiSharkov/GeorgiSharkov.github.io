@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-23T19:15:29.249146+00:00",
+  "generatedAt": "2026-12-24T01:47:26.603714+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-23T19:36:16+00:00",
+      "description": "Anthropic says open-source maintainers patched 21,337 flaws reported by OSS Scanner, including 4,378 rated high or critical.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1700-nu-rw-lo-l85-e365/oss-scanner.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
     {
       "title": "Where Cyber Risks Are Rising Across 6 Industries and How SOCs Can Reduce Them",
       "url": "https://cybersecuritynews.com/cyber-risks-across-6-industries/",
@@ -55,17 +66,6 @@
       "description": "Grafana Labs patched a critical SQL Expressions flaw that could let users with the Viewer role crash the server or execute arbitrary code.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1700-nu-rw-lo-l85-e365/grafana.jpg",
       "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-23T15:29:06+00:00",
-      "description": "An attacker used the AI tool PentestCode to compromise five gaming and software sites and redirect downloads to Windows malware",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1700-nu-rw-lo-l85-e365/zips.jpg",
-      "topic": "Malware",
       "kind": "News"
     },
     {
