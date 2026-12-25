@@ -1,7 +1,84 @@
 {
-  "generatedAt": "2026-12-25T11:00:22.429415+00:00",
+  "generatedAt": "2026-12-25T18:56:47.657336+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-25T18:28:52+00:00",
+      "description": "Censys linked an Indonesian university's OPNsense firewall to a WordPress campaign that scanned over 351,000 sites and installed web shells on six.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1700-nu-rw-lo-l85-e365/wordpress-exploit.jpg",
+      "topic": "Threat intelligence",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-25T17:19:21+00:00",
+      "description": "Coinbase says attackers exploited a deposit processing bug to steal corporate cash, leaving customer funds and accounts unaffected.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1700-nu-rw-lo-l85-e365/COINBASE.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "How Selective Reel-to-Reel Electroplating Reduces Precious Metal Costs in Connector Manufacturing",
+      "url": "https://cybersecuritynews.com/how-selective-reel-to-reel-electroplating-reduces-precious-metal-costs-in-connector-manufacturing/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-25T17:15:52+00:00",
+      "description": "Gold, palladium, and silver are the reason connector contacts stay reliable after thousands of mating cycles. They are also some of the most expensive line items on a connector bill of materials. When precious metal prices climb, every extra micron of\u2026",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-ef38dfbffd-Selective-Reel-to-Reel-Electroplating-Cuts-Metal-Costs.webp/Featuredimage",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-25T15:53:47+00:00",
+      "description": "Adminer 6.3.4 fixes a critical pre-auth RCE flaw, but the official Docker image tagged \u201clatest\u201d still ships vulnerable version 6.3.2.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1700-nu-rw-lo-l85-e365/adminer.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Japan\u2019s My Number Portal Breach May Expose 300,000 People\u2019s Data and Bank Account Numbers",
+      "url": "https://cybersecuritynews.com/japan-my-number-portal-breach/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-25T15:23:10+00:00",
+      "description": "Japan\u2019s Mynaportal breach may have exposed data on 300,000 people, including 11,000 bank account numbers. See what was affected and what users should do.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-9330f2e64c-Mynaportal-Breach-Exposed.webp/Featuredimage",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs",
+      "url": "https://cybersecuritynews.com/kfc-japan-data-breach/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-25T12:45:18+00:00",
+      "description": "KFC Japan is investigating a cloud data breach that may have exposed customer details and prepaid card PINs. Up to 17.45 million app members are under review.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-828e02d59f-KFC-Japan-Data-Breach.webp/Featuredimage",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-25T12:33:46+00:00",
+      "description": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
     {
       "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
       "url": "https://isc.sans.edu/diary/rss/33654",
@@ -25,39 +102,6 @@
       "kind": "News"
     },
     {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-25T09:15:38+00:00",
-      "description": "A researcher demonstrated three wolfSSL mTLS bypasses in nginx, including one that let a rejected client through on its next request.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1700-nu-rw-lo-l85-e365/wolfssl.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-25T06:53:34+00:00",
-      "description": "Calif used a now-patched iOS certificate flaw to make an iPhone set to Contacts Only open a PDF via AirDrop without a tap.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1700-nu-rw-lo-l85-e365/iphone-drop.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-25T06:09:38+00:00",
-      "description": "Adoptium took its download API offline after a marketplace signing key leaked and a bot changed the Temurin 17 Linux download link.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1700-nu-rw-lo-l85-e365/temurin17.jpg",
-      "topic": "Data breach",
-      "kind": "News"
-    },
-    {
       "title": "Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled",
       "url": "https://cybersecuritynews.com/zero-click-airdrop-attack/",
       "source": "Cybersecurity News",
@@ -65,39 +109,6 @@
       "publishedAt": "2026-12-25T03:56:08+00:00",
       "description": "Calif demonstrated a zero-click AirDrop attack that bypassed Contacts Only. Learn what iOS 27.3.1 fixes and how to reduce your iPhone\u2019s risk.",
       "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-a9d587365e-zero-click-AirDrop-attack.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Google Uncovers Year-Old Backdoor in Debian\u2019s Anacron That Executes Hidden Payloads as Root",
-      "url": "https://cybersecuritynews.com/debian-anacron-backdoor/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-25T02:41:25+00:00",
-      "description": "Google Security has uncovered a backdoor in Anacron, a Linux utility that runs scheduled tasks missed while a computer was switched off.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-1c537d30ee-Debian-Anacron-backdoor.webp/Featuredimage",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
-      "title": "CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident",
-      "url": "https://cybersecuritynews.com/csb-bank-cyber-incident/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-24T17:33:56+00:00",
-      "description": "CSB Bank detected unauthorized transactions in some customer accounts after a suspected cyber incident and restored the digital banking services it suspended.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-49ac4e9444-CSB-Bank-cyber-incident.webp/Featuredimage",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes",
-      "url": "https://cybersecuritynews.com/hackers-target-trucking-firms/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-24T16:03:50+00:00",
-      "description": "Hackers target European logistics firms with Android spyware that redirects security calls and steals verification codes.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-97ef32f6b8-Hackers-Target-Trucking-Firms-With-Android-Spyware-That-Hijacks-Calls-and-Security-Codes.webp/Featuredimage",
       "topic": "News",
       "kind": "News"
     },
@@ -132,17 +143,6 @@
       "description": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB\u2019s development, CI/CD, and production environments.",
       "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
       "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-      "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-24T08:59:53+00:00",
-      "description": "The acquisition will bring Terra\u2019s AI-powered penetration testing and red teaming capabilities to the Cortex platform.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2024/04/Palo-Alto-Networks.jpeg",
-      "topic": "News",
       "kind": "News"
     },
     {
