@@ -1,4 +1,18 @@
-const revealItems = document.querySelectorAll(".panel, .info-card, .section-heading");
+const operatorArt = document.querySelector(".operator-art");
+if (operatorArt) {
+  const trackLight = matchMedia("(hover: hover) and (prefers-reduced-motion: no-preference)");
+  operatorArt.addEventListener("pointermove", (event) => {
+    if (!trackLight.matches) return;
+    operatorArt.style.setProperty("--shine-x", event.offsetX + "px");
+    operatorArt.style.setProperty("--shine-y", event.offsetY + "px");
+  });
+  operatorArt.addEventListener("pointerleave", () => {
+    operatorArt.style.removeProperty("--shine-x");
+    operatorArt.style.removeProperty("--shine-y");
+  });
+}
+
+const revealItems = document.querySelectorAll(".panel:not(.operator), .info-card, .section-heading");
 
 revealItems.forEach((item) => {
   item.setAttribute("data-reveal", "");

@@ -1,29 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" role="img" aria-label="CyberShark brand mark">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 456">
   <defs>
-    <linearGradient id="cyanFill" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#7cf5ff"/>
-      <stop offset="55%" stop-color="#15c3ff"/>
-      <stop offset="100%" stop-color="#0664cb"/>
-    </linearGradient>
-    <linearGradient id="strokeBlue" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1be1ff"/>
-      <stop offset="100%" stop-color="#0b7dff"/>
+    <linearGradient id="steel" x2=".35" y2="1">
+      <stop stop-color="#19eaff"/><stop offset=".32" stop-color="white"/>
+      <stop offset=".5" stop-color="#768ca2"/><stop offset=".7" stop-color="#ecf7ff"/>
+      <stop offset="1" stop-color="#00daff"/>
     </linearGradient>
   </defs>
-  <path d="M20 108C56 41 126 15 221 18C257 19 288 31 313 56C278 56 246 63 215 81C183 99 144 114 87 122L20 108Z" fill="#040912" stroke="url(#strokeBlue)" stroke-width="12" stroke-linejoin="round"/>
-  <path d="M33 104C67 47 132 26 220 28C250 29 275 38 295 54C263 56 234 63 206 80C177 96 142 108 92 115L33 104Z" fill="url(#cyanFill)"/>
-  <path d="M149 16L199 52L244 56L222 71L163 66L127 43Z" fill="#020911" stroke="url(#strokeBlue)" stroke-width="10" stroke-linejoin="round"/>
-  <path d="M159 25L197 52L224 55L205 63L168 60L142 44Z" fill="#09111a"/>
-  <path d="M177 112L223 115L207 147L247 184L195 164L170 198L170 162L133 136Z" fill="#020911" stroke="url(#strokeBlue)" stroke-width="10" stroke-linejoin="round"/>
-  <path d="M183 119L216 120L203 145L227 167L191 154L172 178L172 152L146 135Z" fill="#09121d"/>
-  <path d="M83 63L133 44L117 70L150 82L100 81Z" fill="#020911"/>
-  <path d="M63 107L134 115L98 148L43 138Z" fill="#040912"/>
-  <path d="M67 108L120 114L92 137L52 130Z" fill="#ffffff"/>
-  <path d="M79 108L92 121L79 134L67 120Z" fill="#050b12"/>
-  <path d="M91 109L105 122L91 136L79 122Z" fill="#050b12"/>
-  <path d="M103 110L117 123L103 138L91 123Z" fill="#050b12"/>
-  <path d="M93 89L122 87L140 94L122 102L97 101Z" fill="#020911"/>
-  <circle cx="157" cy="71" r="10" fill="#ff3654"/>
-  <path d="M146 54L182 52L209 54L193 62L163 64Z" fill="#04101a"/>
-  <path d="M58 132L83 129L66 148L48 144Z" fill="#ffffff"/>
+  <path fill="#02121f" stroke="#00dfff" stroke-width="6" d="M18 246Q240 60 459 29l-70 77q147 8 232 52l-31 10-38 48h-88l-25 28h116L352 429l23-90-213 26-63-60z"/>
+  <path fill="url(#steel)" stroke="#e5faff" stroke-width="3" d="M18 246Q240 60 459 29l-70 77q147 8 232 52-150-23-310-13l25-43Q230 132 18 246ZM34 261q116-39 283-28L153 372l-7-49 14 13 66-69q-56-18-135 4l7 31zM590 168l-37 38h-97l-35 42h131L352 429l126-150H331l88-98q12-13 34-13z"/>
+  <path fill="#00eeff" d="M159 368q118-85 238-38l-46 102 24-90q-90-30-216 26M295 223l37-60-20 45zm25 0 38-60-22 47zm25 0 38-60-22 47z"/>
+  <path fill="#ff2039" d="M156 194l72-30-30 31z"/>
 </svg>
