@@ -1,7 +1,84 @@
 {
-  "generatedAt": "2026-12-25T01:42:05.659981+00:00",
+  "generatedAt": "2026-12-25T11:00:22.429415+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "url": "https://isc.sans.edu/diary/rss/33654",
+      "source": "SANS ISC",
+      "sourceUrl": "https://isc.sans.edu/",
+      "publishedAt": "2026-12-25T10:15:10+00:00",
+      "description": "Wireshark has a new, nifty feature: distribution statistics.",
+      "image": "",
+      "topic": "DFIR",
+      "kind": "DFIR"
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-25T10:01:01+00:00",
+      "description": "Lazarus Group used a rewritten BLINDINGCAN backdoor in Japan to deploy tools that can decrypt Chrome and Edge cookies and saved passwords.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1700-nu-rw-lo-l85-e365/chrome-passwords.jpg",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-25T09:15:38+00:00",
+      "description": "A researcher demonstrated three wolfSSL mTLS bypasses in nginx, including one that let a rejected client through on its next request.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1700-nu-rw-lo-l85-e365/wolfssl.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-25T06:53:34+00:00",
+      "description": "Calif used a now-patched iOS certificate flaw to make an iPhone set to Contacts Only open a PDF via AirDrop without a tap.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1700-nu-rw-lo-l85-e365/iphone-drop.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-25T06:09:38+00:00",
+      "description": "Adoptium took its download API offline after a marketplace signing key leaked and a bot changed the Temurin 17 Linux download link.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1700-nu-rw-lo-l85-e365/temurin17.jpg",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled",
+      "url": "https://cybersecuritynews.com/zero-click-airdrop-attack/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-25T03:56:08+00:00",
+      "description": "Calif demonstrated a zero-click AirDrop attack that bypassed Contacts Only. Learn what iOS 27.3.1 fixes and how to reduce your iPhone\u2019s risk.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-a9d587365e-zero-click-AirDrop-attack.webp/Featuredimage",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Google Uncovers Year-Old Backdoor in Debian\u2019s Anacron That Executes Hidden Payloads as Root",
+      "url": "https://cybersecuritynews.com/debian-anacron-backdoor/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-25T02:41:25+00:00",
+      "description": "Google Security has uncovered a backdoor in Anacron, a Linux utility that runs scheduled tasks missed while a computer was switched off.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-1c537d30ee-Debian-Anacron-backdoor.webp/Featuredimage",
+      "topic": "Malware",
+      "kind": "News"
+    },
     {
       "title": "CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident",
       "url": "https://cybersecuritynews.com/csb-bank-cyber-incident/",
@@ -22,61 +99,6 @@
       "description": "Hackers target European logistics firms with Android spyware that redirects security calls and steals verification codes.",
       "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-97ef32f6b8-Hackers-Target-Trucking-Firms-With-Android-Spyware-That-Hijacks-Calls-and-Security-Codes.webp/Featuredimage",
       "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-24T16:02:30+00:00",
-      "description": "PaperCut warns of AI-generated attacks on internet-facing NG/MF servers, with fixes expected December 28.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1700-nu-rw-lo-l85-e365/papercut-hacks.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents",
-      "url": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-24T15:30:57+00:00",
-      "description": "ARTEX AI hackers stole financial and identity data, exposing millions of the records and sensitive documents.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-4f670e266c-Microsoft-Finds-ARTEX-Hackers-Exfiltrated-19.25-Million-Financial-Records-Using-AI-Agents.webp/Featuredimage",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "New SOURCEKIT Browser-in-the-Middle Phishing Kit Targets Gmail and Outlook Accounts",
-      "url": "https://cybersecuritynews.com/new-sourcekit/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-24T14:54:38+00:00",
-      "description": "SOURCEKIT phishing kit targets Gmail, Outlook, Yahoo, and AOL to steal passwords and authenticated browser sessions.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-16e2750490-Fake-Cloudflare-Check-Tricks-Windows-Users-Into-Running-Malware-on-Site-Hosting-Coruna-iPhone-Exploits.webp/Featuredimage",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-24T14:09:37+00:00",
-      "description": "Guardio found PartyLine\u2019s loader on over 300 payment pages in eight countries and captured card-stealing code on U.S. newspaper checkouts.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1700-nu-rw-lo-l85-e365/payment-skimmer.jpg",
-      "topic": "Threat intelligence",
-      "kind": "News"
-    },
-    {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-24T14:06:20+00:00",
-      "description": "This week\u2019s ThreatsDay Bulletin covers AI-powered attacks, supply chain breaches, malware campaigns, critical vulnerabilities, data leaks, and cybercr",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1700-nu-rw-lo-l85-e365/thday.png",
-      "topic": "Malware",
       "kind": "News"
     },
     {
@@ -110,17 +132,6 @@
       "description": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB\u2019s development, CI/CD, and production environments.",
       "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
       "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-24T09:24:19+00:00",
-      "description": "JFrog found over 40 Hugging Face repositories with probes designed to reach internal services and collect sensitive environment data.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1700-nu-rw-lo-l85-e365/hug-ai.jpg",
-      "topic": "News",
       "kind": "News"
     },
     {
@@ -163,17 +174,6 @@
       "sourceUrl": "https://isc.sans.edu/",
       "publishedAt": "2026-12-22T06:48:16+00:00",
       "description": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[1]. The\u2026",
-      "image": "",
-      "topic": "DFIR",
-      "kind": "DFIR"
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-      "url": "https://isc.sans.edu/diary/rss/33646",
-      "source": "SANS ISC",
-      "sourceUrl": "https://isc.sans.edu/",
-      "publishedAt": "2026-12-22T02:00:02+00:00",
-      "description": "Open the original report for full details and source context.",
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
