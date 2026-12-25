@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:10:57.028992+00:00",
+  "generatedAt": "2026-12-25T01:42:05.659981+00:00",
   "count": 20,
   "stories": [
     {
@@ -25,14 +25,14 @@
       "kind": "News"
     },
     {
-      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "source": "The Hacker News",
       "sourceUrl": "https://thehackernews.com/",
       "publishedAt": "2026-12-24T16:02:30+00:00",
       "description": "PaperCut warns of AI-generated attacks on internet-facing NG/MF servers, with fixes expected December 28.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1700-nu-rw-lo-l85-e365/papercut-hacks.jpg",
-      "topic": "News",
+      "topic": "Vulnerability",
       "kind": "News"
     },
     {
