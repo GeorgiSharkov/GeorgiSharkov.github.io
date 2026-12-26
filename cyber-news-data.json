@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-25T18:56:47.657336+00:00",
+  "generatedAt": "2026-12-26T01:38:45.711193+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-25T22:10:54+00:00",
+      "description": "Police identified 5,760 suspects and seized about $142 million in assets in an INTERPOL-led cyber fraud operation across 48 jurisdictions.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1700-nu-rw-lo-l85-e365/1000132574.png",
+      "topic": "News",
+      "kind": "News"
+    },
     {
       "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
       "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
@@ -89,17 +100,6 @@
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
-    },
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-25T10:01:01+00:00",
-      "description": "Lazarus Group used a rewritten BLINDINGCAN backdoor in Japan to deploy tools that can decrypt Chrome and Edge cookies and saved passwords.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1700-nu-rw-lo-l85-e365/chrome-passwords.jpg",
-      "topic": "Malware",
-      "kind": "News"
     },
     {
       "title": "Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled",
