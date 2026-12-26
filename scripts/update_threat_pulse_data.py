@@ -3,6 +3,7 @@ import json
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 try:
     from .feed_http import fetch_public_bytes
 except ImportError:
@@ -10,7 +11,7 @@ except ImportError:
 
 
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-RADWARE_BASE_URL = "https://livethreatmap.radware.com/api/top/attacked?interval="
+RADWARE_BASE_URL = "https://ltm-prod-api.radware.com/top/attacked?interval="
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_PATH = ROOT / "threat-pulse-data.json"
 RADWARE_OUTPUT_PATH = ROOT / "radware-threat-map.json"
@@ -28,7 +29,7 @@ def fetch_json(url, source_name):
     for attempt in range(1, FETCH_ATTEMPTS + 1):
         try:
             body, _ = fetch_public_bytes(
-                url, {"www.cisa.gov", "cisa.gov", "livethreatmap.radware.com"},
+                url, {"www.cisa.gov", "cisa.gov"} if url == KEV_URL else {urlsplit(RADWARE_BASE_URL).hostname},
                 headers=REQUEST_HEADERS, timeout=30, limit=8_000_000,
             )
 
@@ -87,9 +88,18 @@ def build_snapshot(kev):
 
 def fetch_radware(interval):
     payload = fetch_json(f"{RADWARE_BASE_URL}{interval}", f"Radware {interval} feed")
-    if not isinstance(payload, list) or not payload:
-        raise ValueError(f"Radware {interval} feed returned no regional entries")
-    return payload
+    if not isinstance(payload, list) or not 1 <= len(payload) <= 250:
+        raise ValueError(f"Radware {interval} feed returned an invalid region list")
+    regions = {}
+    for row in payload:
+        name = row.get("name") if isinstance(row, dict) else None
+        value = row.get("value") if isinstance(row, dict) else None
+        if (not isinstance(name, str) or not name.isascii() or not name.isalpha()
+                or len(name) not in (2, 3) or name.upper() in regions
+                or type(value) not in (float, int) or not 0 <= value < 1e12):
+            raise ValueError(f"Radware {interval} feed returned invalid region data")
+        regions[name.upper()] = value
+    return [{"name": code, "value": value} for code, value in regions.items()]
 
 
 def load_previous_radware_snapshot():

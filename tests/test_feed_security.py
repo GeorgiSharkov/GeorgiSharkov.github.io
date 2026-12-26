@@ -52,6 +52,22 @@ class FeedSecurityTests(unittest.TestCase):
             self.assertEqual(news.parse_source(news.SOURCES[0]), [])
             metadata.assert_not_called()
 
+    def test_radware_windows_use_dedicated_api_host(self):
+        with patch.object(pulse, "fetch_public_bytes", return_value=(
+                b'[{"name":"GB","value":3}]', "utf-8")) as fetch:
+            snapshot = pulse.build_radware_snapshot()
+        for window, request in zip(("hour", "day"), fetch.call_args_list, strict=True):
+            self.assertEqual(request.args, (
+                "https://ltm-prod-api.radware.com/top/attacked?interval=" + window,
+                {"ltm-prod-api.radware.com"}))
+            self.assertEqual(snapshot["intervals"][window], [{"name": "GB", "value": 3}])
+
+    def test_bad_day_preserves_both_previous_windows(self):
+        previous = {"generatedAt": "2026-11-22"}
+        with patch.object(pulse, "fetch_json", side_effect=[
+                [{"name": "GB", "value": 3}], [{"name": "US", "value": -1}]]):
+            self.assertIs(pulse.build_radware_snapshot(previous), previous)
+
     def test_optional_map_failure_retains_last_good_snapshot(self):
         previous = {"generatedAt": "2026-11-22", "intervals": {"hour": [], "day": []}}
         with patch.object(pulse, "fetch_radware", side_effect=RuntimeError("unavailable")):
