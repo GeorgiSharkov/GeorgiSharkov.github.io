@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-26T10:32:22.197558+00:00",
+  "generatedAt": "2026-12-26T17:49:14.578679+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
+      "url": "https://cybersecuritynews.com/nexi-data-breach/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-26T13:22:23+00:00",
+      "description": "Nexi says hackers stole card data tied to 42,000 transactions, including some CVV codes. Here\u2019s what was exposed and what customers should do.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261226-5784174389-Nexi-data-breach.webp/Featuredimage",
+      "topic": "Data breach",
+      "kind": "News"
+    },
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -80,17 +91,6 @@
       "kind": "News"
     },
     {
-      "title": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs",
-      "url": "https://cybersecuritynews.com/kfc-japan-data-breach/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-25T12:45:18+00:00",
-      "description": "KFC Japan is investigating a cloud data breach that may have exposed customer details and prepaid card PINs. Up to 17.45 million app members are under review.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-828e02d59f-KFC-Japan-Data-Breach.webp/Featuredimage",
-      "topic": "Data breach",
-      "kind": "News"
-    },
-    {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
       "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
       "source": "SecurityWeek",
@@ -140,8 +140,8 @@
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/",
       "publishedAt": "2026-12-24T12:19:04+00:00",
-      "description": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB\u2019s development, CI/CD, and production environments.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
+      "description": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB\u2019s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+      "image": "",
       "topic": "Vulnerability",
       "kind": "News"
     },
