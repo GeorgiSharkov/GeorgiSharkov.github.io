@@ -1,6 +1,12 @@
 # Security
 
-Report a suspected vulnerability privately to gnssngmail@gmail.com. Include the affected page, reproducible steps and expected impact. Do not post credentials or personal information in public issues.
+Report a suspected vulnerability privately to gnssngmail@gmail.com. Include the affected page, reproducible steps and expected impact. Do not post credentials or personal information in public issues. See the [disclosure policy](https://georgisharkov.github.io/security.html).
+
+## Publication controls
+
+The scheduled collectors have read access. Only separate publisher jobs can write, after validating a bounded, fixed set of JSON snapshots. Invalid primary snapshots stop publication; stale regional data raises a warning rather than blocking KEV. Daily monitoring also checks the published pages, feed age and security.txt renewal window. Renew the contact file before expiry.
+
+Keep the browser policy ahead of scripts in new pages. Inline style attributes support existing charts and layouts, not script execution. Publisher images are restricted to the news page and the FIRST API to Threat Pulse. Do not put confidential alert data into URLs.
 
 ## Review: 22 November 2026
 

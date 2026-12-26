@@ -13,7 +13,7 @@ on:
       - "scripts/feed_http.py"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: cyber-news-main-writer
@@ -21,6 +21,9 @@ concurrency:
 
 jobs:
   refresh-news-snapshot:
+    if: github.ref == 'refs/heads/main'
+    outputs:
+      snapshot: ${{ steps.pack.outputs.snapshot }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
 
@@ -38,6 +41,33 @@ jobs:
 
       - name: Refresh publisher snapshot
         run: python scripts/update_cyber_news_data.py
+
+      - name: Validate and package JSON
+        id: pack
+        run: python scripts/feed_transfer.py pack news
+
+  publish:
+    needs: refresh-news-snapshot
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Validate only the expected snapshot files
+        env:
+          SNAPSHOT: ${{ needs.refresh-news-snapshot.outputs.snapshot }}
+        run: python scripts/feed_transfer.py unpack news
 
       - name: Commit snapshot if changed
         env:

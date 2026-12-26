@@ -94,7 +94,15 @@ test("all published pages load shared security boundaries before application scr
     assert.match(html, /name="referrer" content="no-referrer"/, file);
     assert.match(html, /http-equiv="Content-Security-Policy"/, file);
     assert.ok(html.indexOf("Content-Security-Policy") < html.indexOf("<script"), file);
-    assert.doesNotMatch(html, /<script\b(?![^>]*\bsrc=)|'unsafe-(?:inline|eval)'|<script[^>]*src="https?:/i, file);
+    assert.doesNotMatch(html.replace("style-src-attr 'unsafe-inline';", ""),
+      /<script\b(?![^>]*\bsrc=)|'unsafe-(?:inline|eval)'|<script[^>]*src="https?:/i, file);
+    for (const directive of ["default-src 'self';", "frame-src 'none';", "worker-src 'none';", "media-src 'none';"]) {
+      assert.ok(html.includes(directive), file);
+    }
+    if (file !== "senior-soc-hunting.html") {
+      assert.match(html, /connect-src 'self' /, file);
+      assert.match(html, /img-src 'self' /, file);
+    }
     if (file === "senior-soc-hunting.html") {
       assert.match(html, /default-src 'self';/, file);
       assert.doesNotMatch(html, /analytics\.js/, file);

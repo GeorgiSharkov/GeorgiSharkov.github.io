@@ -45,6 +45,8 @@
     });
     window.gtag("js", new Date());
     window.gtag("config", id, {
+      page_location: location.origin + location.pathname,
+      page_referrer: document.referrer ? new URL(document.referrer).origin : "",
       allow_google_signals: false, allow_ad_personalization_signals: false, cookie_domain: "none",
     });
     const tag = document.createElement("script");

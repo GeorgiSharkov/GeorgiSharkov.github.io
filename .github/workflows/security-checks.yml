@@ -3,12 +3,8 @@ name: Site Security Checks
 on:
   push:
     branches: [main]
-    paths:
-      - "**.js"
-      - "**.html"
-      - "scripts/**"
-      - "tests/**"
-      - ".github/workflows/**"
+  schedule:
+    - cron: "42 7 * * *"
   pull_request:
   workflow_dispatch:
 
@@ -33,3 +29,8 @@ jobs:
       - name: JavaScript syntax
         run: |
           for file in *.js; do node --check "$file"; done
+      - name: Validate internal links and disclosure
+        run: python scripts/check_site.py
+      - name: Check live Pages and snapshot freshness
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python scripts/check_site.py --live

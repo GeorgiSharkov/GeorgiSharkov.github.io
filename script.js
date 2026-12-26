@@ -1925,9 +1925,11 @@ if (threatPulseRoot) {
         throw new Error("No snapshot entries available for the selected interval");
       }
 
-      radwareBadge.textContent = radwareSnapshot === radwareFallbackSnapshot ? "Fallback snapshot" : "Snapshot ready";
-      radwareBadge.classList.remove("is-warning");
-      radwareBadge.classList.add("is-ok");
+      const age = Date.now() - Date.parse(radwareSnapshot.generatedAt);
+      const historical = !Number.isFinite(age) || age < 0 || age > 6 * 3600000;
+      radwareBadge.textContent = historical ? "Historical data / not live" : "Snapshot ready";
+      radwareBadge.classList.toggle("is-warning", historical);
+      radwareBadge.classList.toggle("is-ok", !historical);
       radwareUpdated.textContent = `Updated ${formatTime(radwareSnapshot.generatedAt)} / source: Radware`;
       renderRadwareEntries(Array.isArray(data) ? data : []);
     } catch (error) {
