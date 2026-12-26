@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:49:14.578679+00:00",
+  "generatedAt": "2026-12-26T22:20:16.594236+00:00",
   "count": 20,
   "stories": [
     {
@@ -140,8 +140,8 @@
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/",
       "publishedAt": "2026-12-24T12:19:04+00:00",
-      "description": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB\u2019s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
-      "image": "",
+      "description": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB\u2019s development, CI/CD, and production environments.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
       "topic": "Vulnerability",
       "kind": "News"
     },
