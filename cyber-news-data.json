@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-26T01:38:45.711193+00:00",
+  "generatedAt": "2026-12-26T10:32:22.197558+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-26T08:47:44+00:00",
+      "description": "Nexi says attackers stole card data linked to about 42,000 transactions and accessed CVV numbers in a small number of cases.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1700-nu-rw-lo-l85-e365/nexi.jpg",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-26T06:46:11+00:00",
+      "description": "Supr\u00e9 says a WebRTC checkout skimmer may have stolen credit card details from more than 32,000 customers.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1700-nu-rw-lo-l85-e365/1000132634.png",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
+      "url": "https://cybersecuritynews.com/apple-tls-vulnerability/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-26T03:31:32+00:00",
+      "description": "Apple patched CVE-2026-114015, a TLS vulnerability that could expose iPhone and Mac traffic on public Wi-Fi. Find the right update for your device.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261226-36f04ca680-Apple-TLS-vulnerability.png/Featuredimage",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
     {
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
       "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
@@ -25,17 +58,6 @@
       "kind": "News"
     },
     {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-25T17:19:21+00:00",
-      "description": "Coinbase says attackers exploited a deposit processing bug to steal corporate cash, leaving customer funds and accounts unaffected.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1700-nu-rw-lo-l85-e365/COINBASE.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
       "title": "How Selective Reel-to-Reel Electroplating Reduces Precious Metal Costs in Connector Manufacturing",
       "url": "https://cybersecuritynews.com/how-selective-reel-to-reel-electroplating-reduces-precious-metal-costs-in-connector-manufacturing/",
       "source": "Cybersecurity News",
@@ -43,17 +65,6 @@
       "publishedAt": "2026-12-25T17:15:52+00:00",
       "description": "Gold, palladium, and silver are the reason connector contacts stay reliable after thousands of mating cycles. They are also some of the most expensive line items on a connector bill of materials. When precious metal prices climb, every extra micron of\u2026",
       "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-ef38dfbffd-Selective-Reel-to-Reel-Electroplating-Cuts-Metal-Costs.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-25T15:53:47+00:00",
-      "description": "Adminer 6.3.4 fixes a critical pre-auth RCE flaw, but the official Docker image tagged \u201clatest\u201d still ships vulnerable version 6.3.2.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1700-nu-rw-lo-l85-e365/adminer.jpg",
       "topic": "News",
       "kind": "News"
     },
@@ -100,17 +111,6 @@
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
-    },
-    {
-      "title": "Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled",
-      "url": "https://cybersecuritynews.com/zero-click-airdrop-attack/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-25T03:56:08+00:00",
-      "description": "Calif demonstrated a zero-click AirDrop attack that bypassed Contacts Only. Learn what iOS 27.3.1 fixes and how to reduce your iPhone\u2019s risk.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-a9d587365e-zero-click-AirDrop-attack.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
     },
     {
       "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
