@@ -1,7 +1,7 @@
 {
   "title": "Radware Live Threat Map Top Attacked Regions",
   "source": "https://livethreatmap.radware.com/",
-  "generatedAt": "2026-12-26T23:34:58+00:00",
+  "generatedAt": "2026-12-27T01:36:43+00:00",
   "intervals": {
     "hour": [
       {
@@ -9,15 +9,15 @@
         "value": 7
       },
       {
-        "name": "CA",
-        "value": 5
-      },
-      {
         "name": "IN",
         "value": 4
       },
       {
         "name": "AU",
+        "value": 4
+      },
+      {
+        "name": "CA",
         "value": 4
       },
       {
