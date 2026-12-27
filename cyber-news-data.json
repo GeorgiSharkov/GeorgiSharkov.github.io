@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-27T13:53:01.914273+00:00",
+  "generatedAt": "2026-12-27T19:57:53.840226+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV",
+      "url": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-27T17:06:17+00:00",
+      "description": "CISA Adds Four Actively Exploited Movable Type and Quantum CatDV Flaws to KEV Catalog, Urges Patching and Compromise Checks.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-47300f8021-CISA-Warns-of-Four-Actively-Exploited-Flaws-in-Movable-Type-and-Quantum-CatDV-.webp/Featuredimage",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
     {
       "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
       "url": "https://isc.sans.edu/diary/rss/33656",
@@ -44,17 +55,6 @@
       "description": "Kali Linux 2026.4 adds five new tools, 148 package updates, GNOME 51, and new kernels for desktop and Raspberry Pi, plus NetHunter smartwatch updates.",
       "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261227-a98db2b45c-Kali-Linux-2026.4-Released.webp/Featuredimage",
       "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
-      "url": "https://cybersecuritynews.com/nexi-data-breach/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-26T13:22:23+00:00",
-      "description": "Nexi says hackers stole card data tied to 42,000 transactions, including some CVV codes. Here\u2019s what was exposed and what customers should do.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261226-5784174389-Nexi-data-breach.webp/Featuredimage",
-      "topic": "Data breach",
       "kind": "News"
     },
     {
