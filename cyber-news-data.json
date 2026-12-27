@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-26T23:21:00.247451+00:00",
+  "generatedAt": "2026-12-27T06:24:41.600712+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
+      "url": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-27T05:50:22+00:00",
+      "description": "More than 40 Hugging Face repositories used to test attacks on cloud servers and target sensitive credentials. No breach or data theft was confirmed.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-f2521c5bf9-Attackers-Use-Hugging-Face-AI-Models-to-Target-Cloud-Servers-and-Sensitive-Credentials.webp/Featuredimage",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates",
+      "url": "https://cybersecuritynews.com/kali-linux-2026-4-release/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-27T02:25:06+00:00",
+      "description": "Kali Linux 2026.4 adds five new tools, 148 package updates, GNOME 51, and new kernels for desktop and Raspberry Pi, plus NetHunter smartwatch updates.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261227-a98db2b45c-Kali-Linux-2026.4-Released.webp/Featuredimage",
+      "topic": "News",
+      "kind": "News"
+    },
     {
       "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
       "url": "https://cybersecuritynews.com/nexi-data-breach/",
@@ -66,28 +88,6 @@
       "description": "Censys linked an Indonesian university's OPNsense firewall to a WordPress campaign that scanned over 351,000 sites and installed web shells on six.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1700-nu-rw-lo-l85-e365/wordpress-exploit.jpg",
       "topic": "Threat intelligence",
-      "kind": "News"
-    },
-    {
-      "title": "How Selective Reel-to-Reel Electroplating Reduces Precious Metal Costs in Connector Manufacturing",
-      "url": "https://cybersecuritynews.com/how-selective-reel-to-reel-electroplating-reduces-precious-metal-costs-in-connector-manufacturing/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-25T17:15:52+00:00",
-      "description": "Gold, palladium, and silver are the reason connector contacts stay reliable after thousands of mating cycles. They are also some of the most expensive line items on a connector bill of materials. When precious metal prices climb, every extra micron of\u2026",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-ef38dfbffd-Selective-Reel-to-Reel-Electroplating-Cuts-Metal-Costs.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Japan\u2019s My Number Portal Breach May Expose 300,000 People\u2019s Data and Bank Account Numbers",
-      "url": "https://cybersecuritynews.com/japan-my-number-portal-breach/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-25T15:23:10+00:00",
-      "description": "Japan\u2019s Mynaportal breach may have exposed data on 300,000 people, including 11,000 bank account numbers. See what was affected and what users should do.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-9330f2e64c-Mynaportal-Breach-Exposed.webp/Featuredimage",
-      "topic": "Identity",
       "kind": "News"
     },
     {
