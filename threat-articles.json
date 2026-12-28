@@ -1,5 +1,14 @@
 [
   {
+    "title": "CatDV: who created the new administrator?",
+    "url": "weekly-threat-2026-12-28-catdv.html",
+    "published": "2026-12-28",
+    "researchWeek": "2026-W53",
+    "category": "Media security / Identity investigation",
+    "summary": "Trace a new CatDV administrator to its first login, check for exports and distinguish account misuse from confirmed data loss.",
+    "tags": ["CVE-2026-156441", "CVE-2026-156442", "Splunk"]
+  },
+  {
     "title": "Acronis on cPanel: who changed the backup plan?",
     "url": "weekly-threat-2026-12-22-acronis-cpanel.html",
     "published": "2026-12-22",
