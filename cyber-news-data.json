@@ -1,7 +1,139 @@
 {
-  "generatedAt": "2026-12-28T01:36:01.693729+00:00",
-  "count": 16,
+  "generatedAt": "2026-12-28T12:18:43.410666+00:00",
+  "count": 20,
   "stories": [
+    {
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-28T12:15:22+00:00",
+      "description": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Mistral.webp",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected",
+      "url": "https://cybersecuritynews.com/hackers-target-wordpress-websites/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-28T12:07:57+00:00",
+      "description": "Wordfence blocked or logged 15 billion WordPress attack requests in Q3 2026, up 44.3%, while malware infections rose 5.7%.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-72f92f9414-Hackers-Target-WordPress-Websites-With-15-Billion-Attack-Requests_-606_000-Sites-Found-Infected.webp/Featuredimage",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts",
+      "url": "https://cybersecuritynews.com/new-windows-malware/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-28T10:51:32+00:00",
+      "description": "AmcaStealer disguises itself as a Microsoft service to bypass Chrome protections and steal passwords, cookies, payment data, etc.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-bc342b3ae5-New-Windows-Malware-Bypasses-Chrome-Security-to-Steal-Passwords-and-Hijack-Accounts.webp/Featuredimage",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "Anthropic\u2019s Claude Desktop Quietly Scanned Users\u2019 PCs for Hardware and Security Details",
+      "url": "https://cybersecuritynews.com/claude-desktop-device-check/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-28T10:16:23+00:00",
+      "description": "Anthropic disabled a Claude Desktop device check that could inspect hardware IDs, Windows security settings, network details, and input activity.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-f53d7ce4b4-Claude-Desktop-device-check.webp/Featuredimage",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-28T09:57:23+00:00",
+      "description": "The company said \u201climited information\u201d about some customers was accessed and that affected users were told by email.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/AdobeStock_401881089_Editorial_Use_Only.jpeg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "HYFLOCK Ransomware Targets Mexico\u2019s Energy Sector With Tools for Network Takeover",
+      "url": "https://cybersecuritynews.com/hyflock-ransomware-targets/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-28T09:46:39+00:00",
+      "description": "HYFLOCK ransomware claimed Mexico's SENER as a victim, while exposed files revealed Windows network mapping and credential testing scripts.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-32bd848a06-HYFLOCK-Ransomware-Targets-Mexico_s-Energy-Sector-With-Tools-for-Network-Takeover.webp/Featuredimage",
+      "topic": "Ransomware",
+      "kind": "News"
+    },
+    {
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-28T09:04:53+00:00",
+      "description": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company\u2019s US government cloud.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2025/12/university.jpg",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-28T07:50:08+00:00",
+      "description": "The court said the use of the smart glasses with built-in cameras can lead to \u201clarge-scale and structural\u201d privacy breaches.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Meta-glasses.webp",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-28T05:46:55+00:00",
+      "description": "On some nginx setups, an unpatched Cacti flaw lets attackers bypass login and create a permanent admin account",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1700-nu-rw-lo-l85-e365/1000133272.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-28T04:34:56+00:00",
+      "description": "Mistral AI says an intruder accessed some Vibe sandboxes that may have held customer source code, uploaded files and session histories.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1700-nu-rw-lo-l85-e365/mistral.jpg",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-28T04:16:20+00:00",
+      "description": "Apache patched a critical ActiveMQ Classic flaw that could let unauthenticated attackers run code through reachable WebSocket connectors.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1700-nu-rw-lo-l85-e365/activemq.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-28T03:49:24+00:00",
+      "description": "Halo took all hosted HaloPSA instances offline after a researcher published an exploit that allows remote code execution without a login.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1700-nu-rw-lo-l85-e365/halo.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
     {
       "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
       "url": "https://isc.sans.edu/diary/rss/33656",
@@ -14,61 +146,6 @@
       "kind": "DFIR"
     },
     {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-26T08:47:44+00:00",
-      "description": "Nexi says attackers stole card data linked to about 42,000 transactions and accessed CVV numbers in a small number of cases.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1700-nu-rw-lo-l85-e365/nexi.jpg",
-      "topic": "Data breach",
-      "kind": "News"
-    },
-    {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-26T06:46:11+00:00",
-      "description": "Supr\u00e9 says a WebRTC checkout skimmer may have stolen credit card details from more than 32,000 customers.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1700-nu-rw-lo-l85-e365/1000132634.png",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-25T22:10:54+00:00",
-      "description": "Police identified 5,760 suspects and seized about $142 million in assets in an INTERPOL-led cyber fraud operation across 48 jurisdictions.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1700-nu-rw-lo-l85-e365/1000132574.png",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-25T18:28:52+00:00",
-      "description": "Censys linked an Indonesian university's OPNsense firewall to a WordPress campaign that scanned over 351,000 sites and installed web shells on six.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1700-nu-rw-lo-l85-e365/wordpress-exploit.jpg",
-      "topic": "Threat intelligence",
-      "kind": "News"
-    },
-    {
-      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-25T12:33:46+00:00",
-      "description": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
       "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
       "url": "https://isc.sans.edu/diary/rss/33654",
       "source": "SANS ISC",
@@ -78,39 +155,6 @@
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
-    },
-    {
-      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-24T12:34:14+00:00",
-      "description": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-24T12:25:47+00:00",
-      "description": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2024/09/update-patch-exploited.jpeg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-24T12:19:04+00:00",
-      "description": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB\u2019s development, CI/CD, and production environments.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
-      "topic": "Vulnerability",
-      "kind": "News"
     },
     {
       "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
@@ -192,9 +236,8 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "error",
-      "stories": 0,
-      "message": "not well-formed (invalid token): line 1, column 119"
+      "status": "ok",
+      "stories": 4
     },
     {
       "name": "Krebs on Security",
