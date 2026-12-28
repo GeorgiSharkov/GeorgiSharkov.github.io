@@ -1,18 +1,7 @@
 {
-  "generatedAt": "2026-12-27T19:57:53.840226+00:00",
-  "count": 20,
+  "generatedAt": "2026-12-28T01:36:01.693729+00:00",
+  "count": 16,
   "stories": [
-    {
-      "title": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV",
-      "url": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-27T17:06:17+00:00",
-      "description": "CISA Adds Four Actively Exploited Movable Type and Quantum CatDV Flaws to KEV Catalog, Urges Patching and Compromise Checks.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-47300f8021-CISA-Warns-of-Four-Actively-Exploited-Flaws-in-Movable-Type-and-Quantum-CatDV-.webp/Featuredimage",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
     {
       "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
       "url": "https://isc.sans.edu/diary/rss/33656",
@@ -23,39 +12,6 @@
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
-    },
-    {
-      "title": "Hackers Steal Data From New Zealand Police System in Christmas Eve Cyberattack",
-      "url": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-27T07:24:54+00:00",
-      "description": "New Zealand Police believe hackers took data from a vendor-supplied system on Christmas Eve. Core systems were unaffected, and the investigation continues.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261227-94c2f57eef-New-Zealand-Police-Cyberattack.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
-      "url": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-27T05:50:22+00:00",
-      "description": "More than 40 Hugging Face repositories used to test attacks on cloud servers and target sensitive credentials. No breach or data theft was confirmed.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-f2521c5bf9-Attackers-Use-Hugging-Face-AI-Models-to-Target-Cloud-Servers-and-Sensitive-Credentials.webp/Featuredimage",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates",
-      "url": "https://cybersecuritynews.com/kali-linux-2026-4-release/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-27T02:25:06+00:00",
-      "description": "Kali Linux 2026.4 adds five new tools, 148 package updates, GNOME 51, and new kernels for desktop and Raspberry Pi, plus NetHunter smartwatch updates.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261227-a98db2b45c-Kali-Linux-2026.4-Released.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
     },
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -236,8 +192,9 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "ok",
-      "stories": 4
+      "status": "error",
+      "stories": 0,
+      "message": "not well-formed (invalid token): line 1, column 119"
     },
     {
       "name": "Krebs on Security",
