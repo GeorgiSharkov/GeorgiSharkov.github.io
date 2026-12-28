@@ -1,7 +1,95 @@
 {
-  "generatedAt": "2026-12-28T12:18:43.410666+00:00",
+  "generatedAt": "2026-12-28T22:54:52.602999+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-28T17:00:39+00:00",
+      "description": "This week\u2019s cybersecurity roundup covers iPhone zero-days, crypto theft, malicious AI tools, browser-based attacks, cloud breaches, and newly exposed",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SrsNjP4rCrZnMpkiEKSU89zcOqaGUKUCj6zd1vZxVHmqiUkyKnfyMrLgdOh-s6CQusq6TXvpfwmIvAU4naHRLzmyrDIbxeUVDmEPp0SE6AbDJVASDLT5qhF9mMi7bwEg5ocEX0UAcHw27YwtRGAR2J6b43hesCeEO9PYQn1MvIyfavHgLXvtXPiWjIJO/s1700-nu-rw-lo-l85-e365/c-recap.png",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-28T16:27:40+00:00",
+      "description": "An attacker used React2Shell to breach a Turkish company, steal its LiteLLM master key and mint a virtual key with a $1 million budget.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1700-nu-rw-lo-l85-e365/llm-keys.jpg",
+      "topic": "Data breach",
+      "kind": "News"
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-28T16:09:24+00:00",
+      "description": "Importing any of nine backdoored AdalFlow versions from PyPI runs malware that targets AI API keys, cloud credentials, and SSH keys.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1700-nu-rw-lo-l85-e365/adalflow.jpg",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-28T16:04:50+00:00",
+      "description": "CryRaster hides a 64 MB Windows installer in an SVG logo on npm, and running the decoded installer can deploy the CryBound RAT.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC95KY9wI6LrWqfzAPLD3F5NRr5a7u2vLJEAkKc6Dv8oFwypHHzSHjNgSXZ7R8tUY-HkQL-pRk5pyNlKBdGPfOZdSRUlAxQUP115Ppe_zAWclyhZuvsTUGtELkL3loW2WzDoFn60ZZgNS-laNDtBNI81iWmdLp03e6oHS8mKSco3TuGmm_eBoVYboun7Pl/s1700-nu-rw-lo-l85-e365/npm-svg.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims",
+      "url": "https://cybersecuritynews.com/fake-teams-meetings/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-28T13:57:12+00:00",
+      "description": "North Korean hackers used fake Teams and Zoom meetings to spread malware, compromising 1,900 victims and stealing nearly 2TB of data.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-b71123e550-North-Korean-Hackers-Use-Fake-Teams-Meetings-to-Steal-Crypto-Wallets-From-1_900-Victims.webp/Featuredimage",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours",
+      "url": "https://cybersecuritynews.com/ai-hacking-agents/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-28T13:54:41+00:00",
+      "description": "AI hacking agents scanned Uzbekistan's internet infrastructure in 16 hours, identifying 9,378 hosts and accessing 37 systems.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-7352e6153e-AI-Hacking-Agents-Break-Into-Dozens-of-Government-and-Business-Systems-in-Just-16-Hours.webp/Featuredimage",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Silver Fox Hackers Spread ValleyRAT Malware Through Telegram Phishing Attacks in Belarus",
+      "url": "https://cybersecuritynews.com/silver-fox-hackers-2/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-28T13:07:48+00:00",
+      "description": "Hackers used a fake Telegram purchase order to infect a Belarusian org with ValleyRAT, enabling remote access and malware deployment.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-6ac5127934-Silver-Fox-Hackers-Spread-ValleyRAT-Malware-Through-Telegram-Phishing-Attacks-in-Belarus.webp/Featuredimage",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
+      "url": "https://cybersecuritynews.com/post-quantum-cryptography-migration-guide/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-28T12:54:49+00:00",
+      "description": "Cryptography Consulting LLC today released the Post-Quantum Transition Guide, a free resource to help organizations plan their migration to post-quantum cryptography.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-ac2b96e0d4-Post-Quantum-Cryptography.webp/Featuredimage",
+      "topic": "News",
+      "kind": "News"
+    },
     {
       "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
       "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
@@ -14,39 +102,6 @@
       "kind": "News"
     },
     {
-      "title": "Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected",
-      "url": "https://cybersecuritynews.com/hackers-target-wordpress-websites/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-28T12:07:57+00:00",
-      "description": "Wordfence blocked or logged 15 billion WordPress attack requests in Q3 2026, up 44.3%, while malware infections rose 5.7%.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-72f92f9414-Hackers-Target-WordPress-Websites-With-15-Billion-Attack-Requests_-606_000-Sites-Found-Infected.webp/Featuredimage",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
-      "title": "New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts",
-      "url": "https://cybersecuritynews.com/new-windows-malware/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-28T10:51:32+00:00",
-      "description": "AmcaStealer disguises itself as a Microsoft service to bypass Chrome protections and steal passwords, cookies, payment data, etc.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-bc342b3ae5-New-Windows-Malware-Bypasses-Chrome-Security-to-Steal-Passwords-and-Hijack-Accounts.webp/Featuredimage",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
-      "title": "Anthropic\u2019s Claude Desktop Quietly Scanned Users\u2019 PCs for Hardware and Security Details",
-      "url": "https://cybersecuritynews.com/claude-desktop-device-check/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-28T10:16:23+00:00",
-      "description": "Anthropic disabled a Claude Desktop device check that could inspect hardware IDs, Windows security settings, network details, and input activity.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-f53d7ce4b4-Claude-Desktop-device-check.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
       "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
       "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
       "source": "SecurityWeek",
@@ -55,17 +110,6 @@
       "description": "The company said \u201climited information\u201d about some customers was accessed and that affected users were told by email.",
       "image": "https://www.securityweek.com/wp-content/uploads/2026/12/AdobeStock_401881089_Editorial_Use_Only.jpeg",
       "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "HYFLOCK Ransomware Targets Mexico\u2019s Energy Sector With Tools for Network Takeover",
-      "url": "https://cybersecuritynews.com/hyflock-ransomware-targets/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-28T09:46:39+00:00",
-      "description": "HYFLOCK ransomware claimed Mexico's SENER as a victim, while exposed files revealed Windows network mapping and credential testing scripts.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-32bd848a06-HYFLOCK-Ransomware-Targets-Mexico_s-Energy-Sector-With-Tools-for-Network-Takeover.webp/Featuredimage",
-      "topic": "Ransomware",
       "kind": "News"
     },
     {
@@ -88,50 +132,6 @@
       "description": "The court said the use of the smart glasses with built-in cameras can lead to \u201clarge-scale and structural\u201d privacy breaches.",
       "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Meta-glasses.webp",
       "topic": "Data breach",
-      "kind": "News"
-    },
-    {
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-28T05:46:55+00:00",
-      "description": "On some nginx setups, an unpatched Cacti flaw lets attackers bypass login and create a permanent admin account",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1700-nu-rw-lo-l85-e365/1000133272.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-28T04:34:56+00:00",
-      "description": "Mistral AI says an intruder accessed some Vibe sandboxes that may have held customer source code, uploaded files and session histories.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1700-nu-rw-lo-l85-e365/mistral.jpg",
-      "topic": "Data breach",
-      "kind": "News"
-    },
-    {
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-28T04:16:20+00:00",
-      "description": "Apache patched a critical ActiveMQ Classic flaw that could let unauthenticated attackers run code through reachable WebSocket connectors.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1700-nu-rw-lo-l85-e365/activemq.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-28T03:49:24+00:00",
-      "description": "Halo took all hosted HaloPSA instances offline after a researcher published an exploit that allows remote code execution without a login.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1700-nu-rw-lo-l85-e365/halo.jpg",
-      "topic": "Vulnerability",
       "kind": "News"
     },
     {
