@@ -1,15 +1,26 @@
 {
-  "generatedAt": "2026-12-29T17:29:48.058711+00:00",
-  "count": 20,
+  "generatedAt": "2026-12-29T23:53:39.824021+00:00",
+  "count": 16,
   "stories": [
     {
-      "title": "Google Gemini Hacked \u2013 Attackers Steal Data from Two Gemini 4 AI Models",
-      "url": "https://cybersecuritynews.com/google-gemini-hacked/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-29T16:36:27+00:00",
-      "description": "Google has confirmed that an intruder broke into a cloud testing environment over Christmas and copied code belonging to two of its Gemini 4 AI models.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-077994304a-gemini-hacked.webp/Featuredimage",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Krebs on Security",
+      "sourceUrl": "https://krebsonsecurity.com/",
+      "publishedAt": "2026-12-29T23:17:21+00:00",
+      "description": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow\u2026",
+      "image": "",
+      "topic": "Investigation",
+      "kind": "Investigation"
+    },
+    {
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-29T17:58:28+00:00",
+      "description": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2026/04/Gemini.jpeg",
       "topic": "News",
       "kind": "News"
     },
@@ -102,17 +113,6 @@
       "kind": "DFIR"
     },
     {
-      "title": "Critical Apache ActiveMQ Flaw Lets Hackers Execute Malicious Code Without Login",
-      "url": "https://cybersecuritynews.com/apache-activemq-flaw/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-29T11:14:58+00:00",
-      "description": "A RCE flaw on Apache ActiveMQ brokers with exposed WebSocket connectors without requiring authentication. Upgrade to version 5.19.13 or 6.4.1 to fix the issue.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-b07e78186b-Critical-Apache-ActiveMQ-Flaw-Lets-Hackers-Execute-Malicious-Code-Without-Login-.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
       "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
       "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
       "source": "SecurityWeek",
@@ -121,39 +121,6 @@
       "description": "An attacker exploited an Apache Axis flaw in Citrix\u2019s Endpoint Management cloud service, stealing customer data.",
       "image": "https://www.securityweek.com/wp-content/uploads/2026/08/Citrix-vulnerability.jpeg",
       "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Halo Confirms Hackers Actively Exploiting Halo2Shell 0-Day Vulnerability",
-      "url": "https://cybersecuritynews.com/halo2shell-0-day-exploit/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-29T10:31:12+00:00",
-      "description": "Halo confirms hackers are exploiting the Halo2Shell zero-day in unpatched self-hosted HaloPSA servers. See fixed versions and how to check for compromise.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-1e6c1d2e20-Halo-Confirms-hackers-Actively-Exploiting-Halo2Shell-0-Day-Vulnerability-.webp/Featuredimage",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-29T10:25:43+00:00",
-      "description": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2026/06/vulnerability-software-bug.webp",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Top 10 Best Data Privacy Management Software in 2027 [Ranked & Scored]",
-      "url": "https://cybersecuritynews.com/best-data-privacy-management/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-29T10:19:24+00:00",
-      "description": "DSARs piling up and new state laws landing? We ranked 2026\u2019s 10 best privacy management platforms \u2014 OneTrust leads, Securiti and BigID push the podium.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-a4fd1ea395-Best-Data-Privacy-Management-Software-_1_.webp/Featuredimage",
-      "topic": "News",
       "kind": "News"
     },
     {
@@ -210,17 +177,6 @@
       "image": "",
       "topic": "Malware",
       "kind": "Investigation"
-    },
-    {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "source": "Krebs on Security",
-      "sourceUrl": "https://krebsonsecurity.com/",
-      "publishedAt": "2026-12-09T00:42:14+00:00",
-      "description": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in\u2026",
-      "image": "",
-      "topic": "Vulnerability",
-      "kind": "Investigation"
     }
   ],
   "sources": [
@@ -236,8 +192,9 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "ok",
-      "stories": 4
+      "status": "error",
+      "stories": 0,
+      "message": "not well-formed (invalid token): line 1, column 119"
     },
     {
       "name": "Krebs on Security",
