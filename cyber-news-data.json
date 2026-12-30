@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-30T17:15:10.339564+00:00",
+  "generatedAt": "2026-12-30T23:57:13.845356+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/",
+      "publishedAt": "2026-12-30T17:34:33+00:00",
+      "description": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.",
+      "image": "https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
     {
       "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
       "url": "https://isc.sans.edu/diary/rss/33662",
@@ -132,17 +143,6 @@
       "description": "P7 has infected thousands of iPhones and hides its command-and-control server list in the pixels of Nike, Facebook, and Telegram logos.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1700-nu-rw-lo-l85-e365/1000134067.png",
       "topic": "Malware",
-      "kind": "News"
-    },
-    {
-      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/",
-      "publishedAt": "2026-12-30T07:23:20+00:00",
-      "description": "ezTaxReturn provides online services for preparing and filing federal and state tax returns.",
-      "image": "https://www.securityweek.com/wp-content/uploads/2025/10/bank-finance-lender-credit-union-hack.jpeg",
-      "topic": "Data breach",
       "kind": "News"
     },
     {
