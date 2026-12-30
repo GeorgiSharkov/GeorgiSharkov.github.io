@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-12-29T23:53:39.824021+00:00",
-  "count": 16,
+  "generatedAt": "2026-12-30T07:08:02.899320+00:00",
+  "count": 20,
   "stories": [
+    {
+      "title": "10 Leading AI Pull Request and Code-Fix Tools for 2027",
+      "url": "https://cybersecuritynews.com/ai-pull-request-and-code-fix-tools/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-30T06:59:08+00:00",
+      "description": "Power rankings of the 10 leading AI pull request and code-fix tools for 2027, ranked on fix quality, validation, safety controls, and coverage.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-6c033b8728-AI-Pull-Request-and-Code-Fix-Tools.webp/Featuredimage",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "OpenSSH 10.7 Released With Remote Client Vulnerability Fix and Post-Quantum Cryptography",
+      "url": "https://cybersecuritynews.com/openssh-10-7-released/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-30T06:18:10+00:00",
+      "description": "OpenSSH 10.7 fixes a remotely exploitable SSH client flaw in a non-default proxy mode and adds support for hybrid post-quantum signatures.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-8694ef1787-OpenSSH-10.7-Released-With-Remote-Client-Vulnerability-Fix-and-Post-Quantum-Cryptography.webp/Featuredimage",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "CISA Warns of SonicWall Authentication Bypass Flaw Exploited in Attacks",
+      "url": "https://cybersecuritynews.com/sonicwall-authentication-bypass-flaw/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-30T05:33:33+00:00",
+      "description": "CISA warns that attackers are exploiting CVE-2026-152654, a SonicWall SMA 1000 authentication bypass flaw. See affected firmware and how to patch it.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-8e26b8c6bb-CISA-Warns-of-SonicWall-Authentication-Bypass-Vulnerability-Exploited-in-Attacks.webp/Featuredimage",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-30T05:18:45+00:00",
+      "description": "CISA added four actively exploited flaws to its KEV catalog, including the Nu HTML Checker flaw used to breach W3C.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1700-nu-rw-lo-l85-e365/cisa-www.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-30T02:38:42+00:00",
+      "description": "Apache says an intruder accessed internal systems, backups and credentials through a public Syncope demo that gave visitors admin access.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1700-nu-rw-lo-l85-e365/apache-hacked.jpg",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
+      "url": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-30T02:33:22+00:00",
+      "description": "CVE-2026-136270 lets local users gain root without a password on affected Linux systems. Learn which glibc versions are affected and how to patch.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261230-4253ed306a-26-Year-Old-Linux-glibc-Flaw.webp/Featuredimage",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
     {
       "title": "Happy 17th Birthday to KrebsOnSecurity.com",
       "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
@@ -47,17 +113,6 @@
       "kind": "News"
     },
     {
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-29T16:07:53+00:00",
-      "description": "netcup requires VM power cycles to apply a fix for a QEMU flaw that lets guest administrators execute code in the host QEMU process.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8SlUaWVYy1PjYvrQMuTLc7Czj9mgLuKrAMqcO8uTcQxlD7NHprK8DlL_bW0r8XPwG287Rn89zqmoDvviqM4iy9-VLfvhDeuc9Mi1vPtD90y9rnTxO3oHdJIfnlvJVQHbwa_rlbAMKQAbxsTz62M0ZL5Mn9LPs7yhc4lLSJdlNWm36nMsISZ2zgKrF3uo/s1700-nu-rw-lo-l85-e365/servers.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
       "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
       "url": "https://isc.sans.edu/diary/rss/33660",
       "source": "SANS ISC",
@@ -88,17 +143,6 @@
       "description": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs.",
       "image": "https://www.securityweek.com/wp-content/uploads/2025/10/Red-Hat.jpeg",
       "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-29T12:46:39+00:00",
-      "description": "Researchers used fragmented IPv6 traffic to bypass a Linux firewall rule and reach a blocked SSH service that still required authentication.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1700-nu-rw-lo-l85-e365/linux-firew.jpg",
-      "topic": "News",
       "kind": "News"
     },
     {
@@ -192,9 +236,8 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "error",
-      "stories": 0,
-      "message": "not well-formed (invalid token): line 1, column 119"
+      "status": "ok",
+      "stories": 4
     },
     {
       "name": "Krebs on Security",
