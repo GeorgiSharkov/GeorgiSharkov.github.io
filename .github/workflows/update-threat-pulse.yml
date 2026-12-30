@@ -56,6 +56,7 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: main
           fetch-depth: 0
           persist-credentials: false
 
@@ -64,24 +65,21 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Validate only the expected snapshot files
+      - name: Validate and publish snapshot
         env:
           SNAPSHOT: ${{ needs.refresh-kev-snapshot.outputs.snapshot }}
-        run: python scripts/feed_transfer.py unpack pulse
-
-      - name: Commit snapshot if changed
-        env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add threat-pulse-data.json radware-threat-map.json
-          git diff --cached --quiet && exit 0
-          git commit -m "Update Threat Pulse data"
 
           for attempt in 1 2 3; do
             git fetch origin main
-            git rebase origin/main
+            git reset --hard origin/main
+            python scripts/feed_transfer.py unpack pulse
+            git add threat-pulse-data.json radware-threat-map.json
+            git diff --cached --quiet && exit 0
+            git commit -m "Update Threat Pulse data"
 
             if git -c credential.helper='!gh auth git-credential' push origin HEAD:main; then
               exit 0

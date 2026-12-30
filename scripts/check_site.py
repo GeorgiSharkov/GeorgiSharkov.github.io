@@ -23,7 +23,16 @@ def age(timestamp):
     return datetime.now(timezone.utc) - datetime.fromisoformat(timestamp.replace("Z", "+00:00"))
 
 
-def validate(name, data):
+def check_feed_age(name, elapsed, news, live_snapshot):
+    # Scheduled Actions runs may be delayed for hours. Keep the publication
+    # gate strict and report missed refresh targets separately on the live site.
+    max_age_hours = 12 if news or live_snapshot else 6
+    require(elapsed < timedelta(hours=max_age_hours), "Stale feed: " + name)
+    if live_snapshot and not news and elapsed >= timedelta(hours=6):
+        print(f"::warning::Threat Pulse snapshot is {elapsed.total_seconds() / 3600:.1f}h old; missed 6h refresh target")
+
+
+def validate(name, data, *, live_snapshot=False):
     require(0 < len(data) <= 2_000_000, "Invalid snapshot size")
     obj = json.loads(data)
     elapsed = age(obj["generatedAt"])
@@ -41,7 +50,7 @@ def validate(name, data):
     news = name == "cyber-news-data.json"
     rows = obj["stories" if news else "vulnerabilities"]
     require(isinstance(rows, list) and 0 < len(rows) <= obj["count"], "Invalid feed count")
-    require(elapsed < timedelta(hours=12 if news else 6), "Stale feed: " + name)
+    check_feed_age(name, elapsed, news, live_snapshot)
     if news:
         require(len(rows) == obj["count"], "Incomplete news snapshot")
         for row in rows:
@@ -92,7 +101,7 @@ def live():
             require(response.status == 200 and response.url.startswith(BASE), "Unexpected response")
             data = response.read(2_000_001)
         if name.endswith(".json"):
-            validate(name, data)
+            validate(name, data, live_snapshot=True)
         elif name.endswith(".txt"):
             require(b"Contact: mailto:" in data and age(re.search(
                 rb"Expires: (\S+)", data).group(1).decode()) < -timedelta(days=30),

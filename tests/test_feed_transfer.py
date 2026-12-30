@@ -5,6 +5,8 @@ import os
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 import sys
+import io
+from contextlib import redirect_stdout
 import unittest
 from unittest.mock import patch
 
@@ -34,6 +36,25 @@ class PublicationTests(unittest.TestCase):
                "vulnerabilities": [{"cveID": "CVE-2020-0001"}] * 2}
         with self.assertRaisesRegex(ValueError, "duplicate"):
             validate(FEEDS["pulse"][0], json.dumps(kev))
+
+    def test_live_kev_delay_warns_but_does_not_relax_publication(self):
+        kev = {"generatedAt": (self.now - timedelta(hours=8)).isoformat(),
+               "dateReleased": self.now.isoformat(), "count": 1,
+               "vulnerabilities": [{"cveID": "CVE-2020-0001"}]}
+        data = json.dumps(kev)
+        with self.assertRaisesRegex(ValueError, "Stale"):
+            validate(FEEDS["pulse"][0], data)
+        output = io.StringIO()
+        with redirect_stdout(output):
+            validate(FEEDS["pulse"][0], data, live_snapshot=True)
+        self.assertIn("missed 6h refresh target", output.getvalue())
+
+    def test_live_kev_hard_limit(self):
+        kev = {"generatedAt": (self.now - timedelta(hours=12, minutes=1)).isoformat(),
+               "dateReleased": self.now.isoformat(), "count": 1,
+               "vulnerabilities": [{"cveID": "CVE-2020-0001"}]}
+        with self.assertRaisesRegex(ValueError, "Stale"):
+            validate(FEEDS["pulse"][0], json.dumps(kev), live_snapshot=True)
 
     def test_path_allowlist(self):
         snapshot = base64.b64encode(gzip.compress(b'{"index.html":"unexpected"}')).decode()
