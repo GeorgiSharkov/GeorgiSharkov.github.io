@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-12-30T23:57:13.845356+00:00",
+  "generatedAt": "2026-12-31T07:11:23.769309+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "ClearFake Amatera Stealer Deploys Hidden Chrome Browser After Stealing Data",
+      "url": "https://cybersecuritynews.com/clearfake-amatera-stealer/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-31T06:41:45+00:00",
+      "description": "ClearFake Amatera Stealer exfiltrated 2.45 MB of Windows data in 57 seconds, then deployed four payloads and launched hidden Chrome.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-b20b137016-ClearFake-Amatera-Stealer-Deploys-Hidden-Chrome-Browser-After-Stealing-Data.webp/Featuredimage",
+      "topic": "Malware",
+      "kind": "News"
+    },
+    {
+      "title": "Linux BunkerBuster Flaw Lets Hackers Access SSH Ports Blocked by Firewalls",
+      "url": "https://cybersecuritynews.com/linux-bunkerbuster-flaw/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-31T04:32:34+00:00",
+      "description": "Linux BunkerBuster (CVE-2026-157642) lets attackers reach SSH ports blocked by host firewalls over IPv6. Learn which Linux servers to patch first.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261230-0a84906656-Linux-BunkerBuster-Flaw-Lets-Hackers-Access-SSH-Ports-Blocked-by-Firewalls.webp/Featuredimage",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "Zoho Confirms Data Breach After Hackers Compromise Two Employee Accounts",
+      "url": "https://cybersecuritynews.com/zoho-data-breach/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-31T02:44:39+00:00",
+      "description": "Zoho confirmed a data breach after two employee accounts were compromised. See which customer records may be exposed and how to spot fake payment requests.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-cffda5b4d9-Zoho-Data-Breach.webp/Featuredimage",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-31T02:17:50+00:00",
+      "description": "NIST will disallow new P-256 and Ed25519 signatures and P-256 key establishment after 2027, eight years earlier than planned.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQbqt77OhwCGxuGimqJlbPN53vt-v2XsTxhqGXnD-Q8VLt0t56h8IKxSKkxucGI9prjoeYzuQR_8t_Hq4JPpihiyiHw9EYHum6yFeMTxHwKAAT44DcgY_CmY9vz-vlBxgzX1PInzRSIKEivj0yyTtczOT_kR3KenR1cFrxGuj6aC0bjGF8vSXSJ9UO2LE/s1700-nu-rw-lo-l85-e365/nsa-2.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
+    {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-31T01:18:44+00:00",
+      "description": "Zoho says attackers hijacked two employee accounts and used one to copy data from its customer records system.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4zWAON7zNgrhrq5x8BCtWyn1F4KkS7M5O-VPOW7tG1J5JR1VcTWCAILOic8K3LUNi5wvJL5LBtsPqd9W-T3UOGZvitEV2M803rKrLLeu2WDLEfEF-ziDWsSTeiMEyesVb3R2mpiPF2gU35D0l-Xcuw5PZYPAhGnqDkEW96SpAI2eAsZQlr0LGgCFyqI/s1700-nu-rw-lo-l85-e365/zoho-breach.png",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2026-12-31T01:14:13+00:00",
+      "description": "Numa created HaloPSA tickets without logging in weeks before Halo2Shell went public, but Lupovis found no evidence the operator knew of the flaw.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuD3MVJO-cMq-uV8_djw_oiQ4tDCUYyXvPVYKi4ovuF9o2pd9rEcrk3qE8bhkb3qOoHKo1YUQTlkZ4MvlXenyMecfi2H-gJopGk6kX489lYLy3AhXKjHRi0J0HT2rNk3fQEPV2aM-zpAC2y356VeKaRjciFBtqastqs6qpe-XZ6QydO2sHfu7vxwVxxXGu/s1700-nu-rw-lo-l85-e365/halo-tickets.jpg",
+      "topic": "News",
+      "kind": "News"
+    },
     {
       "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
       "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
@@ -36,17 +102,6 @@
       "kind": "News"
     },
     {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-30T15:07:26+00:00",
-      "description": "UniFi OS updates fix 10 flaws, including three critical bugs that could expose sensitive data or allow authentication bypass.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1700-nu-rw-lo-l85-e365/unifi.jpg",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
       "title": "Hackers Hide Malware Servers in Nike and Facebook Logos to Steal iPhone Passwords",
       "url": "https://cybersecuritynews.com/hackers-hide-malware-servers-2/",
       "source": "Cybersecurity News",
@@ -55,50 +110,6 @@
       "description": "P7 iPhone stealer hides command servers in fake Nike, Facebook, and Telegram logos, targeting infected devices across 90+ countries.",
       "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261230-4dcc82d683-Hackers-Hide-Malware-Servers-in-Nike-and-Facebook-Logos-to-Steal-iPhone-Passwords.webp/Featuredimage",
       "topic": "Malware",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Use Stolen AWS Credentials to Hunt Cloud Secrets as AI Attack Infrastructure Emerges",
-      "url": "https://cybersecuritynews.com/hackers-use-stolen-aws-credentials/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-30T12:50:12+00:00",
-      "description": "Hackers abused stolen AWS credentials across four accounts, rapidly accessing cloud secrets and EC2 startup data through automated requests.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261230-1ade9f2844-Hackers-Use-Stolen-AWS-Credentials-to-Hunt-Cloud-Secrets-as-AI-Attack-Infrastructure-Emerges.webp/Featuredimage",
-      "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-30T11:42:48+00:00",
-      "description": "RPG Stealer can reuse stolen cookies to let attackers control logged-in Chrome and Firefox sessions on Macs without visible browser windows.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1700-nu-rw-lo-l85-e365/chrome-macos.jpg",
-      "topic": "Malware",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
-      "url": "https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-30T11:35:20+00:00",
-      "description": "Hackers are exploiting CVE-2026-81735, a CVSS 10 flaw in ByteDance UI-TARS that allows remote code execution. The GitHub fix hasn\u2019t reached npm.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-3dfa10361f-Hackers-Exploit-CVSS-10-ByteDance-UI-TARS-Vulnerability-CVE-2026-81735-for-Remote-Code-Execution-.webp/Featuredimage",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Breach Cybercrime Forum, Leak 14,435 Accounts and Thousands of Private Messages",
-      "url": "https://cybersecuritynews.com/hackers-breach-cybercrime-forum/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-30T11:18:47+00:00",
-      "description": "Voided forum data breach exposed 14,435 accounts and thousands of private messages, revealing sensitive cybercrime community communications.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261230-2ea665d807-Hackers-Breach-Cybercrime-Forum_-Leak-14_435-Accounts-and-Thousands-of-Private-Messages.webp/Featuredimage",
-      "topic": "Identity",
       "kind": "News"
     },
     {
@@ -132,17 +143,6 @@
       "description": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM.",
       "image": "https://www.securityweek.com/wp-content/uploads/2026/10/php-exploit-code.webp",
       "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-30T07:57:59+00:00",
-      "description": "P7 has infected thousands of iPhones and hides its command-and-control server list in the pixels of Nike, Facebook, and Telegram logos.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1700-nu-rw-lo-l85-e365/1000134067.png",
-      "topic": "Malware",
       "kind": "News"
     },
     {
