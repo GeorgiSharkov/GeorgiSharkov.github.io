@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-31T17:28:09.954574+00:00",
+  "generatedAt": "2026-12-31T23:51:07.520914+00:00",
   "count": 20,
   "stories": [
+    {
+      "title": "France Shuts Down Passport, ID and Tax Websites Amid Cyberattacks and Data Breach",
+      "url": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/",
+      "source": "Cybersecurity News",
+      "sourceUrl": "https://cybersecuritynews.com/",
+      "publishedAt": "2026-12-31T17:33:02+00:00",
+      "description": "France shut down passport, ID and driver\u2019s license services after a France Titres data breach and closed its tax portal as a precaution.",
+      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-8b556430f9-France-passport-and-tax-website-shutdown.webp/Featuredimage",
+      "topic": "Data breach",
+      "kind": "News"
+    },
     {
       "title": "GitHub Warns Security Flaw Could Let Hackers Hijack Actions Workflows",
       "url": "https://cybersecuritynews.com/github-actions-security-flaw/",
@@ -54,17 +65,6 @@
       "publishedAt": "2026-12-31T12:20:15+00:00",
       "description": "Hackers impersonated IT support to steal 43.8 GB of company data in 80 minutes using Microsoft's legitimate AzCopy tool.",
       "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-c3583d63b1-Hackers-Pose-as-IT-Support-to-Steal-43.8GB-of-Company-Data-in-Just-80-Minutes.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Crypto.com Warns Customer Transaction Data May Be Exposed After ScyllaDB Hack",
-      "url": "https://cybersecuritynews.com/crypto-com-scylladb-hack/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-31T12:11:54+00:00",
-      "description": "Crypto.com warns that the ScyllaDB hack may have exposed Exchange customer transaction data. The company says customer funds were never at risk.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-27262ae790-Crypto.com-Warns-Customer-Transaction-Data-May-Be-Exposed-After-ScyllaDB-Hack.webp/Featuredimage",
       "topic": "News",
       "kind": "News"
     },
