@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-31T23:51:07.520914+00:00",
-  "count": 20,
+  "generatedAt": "2027-01-01T07:32:17.518324+00:00",
+  "count": 16,
   "stories": [
     {
-      "title": "France Shuts Down Passport, ID and Tax Websites Amid Cyberattacks and Data Breach",
-      "url": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-31T17:33:02+00:00",
-      "description": "France shut down passport, ID and driver\u2019s license services after a France Titres data breach and closed its tax portal as a precaution.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-8b556430f9-France-passport-and-tax-website-shutdown.webp/Featuredimage",
-      "topic": "Data breach",
-      "kind": "News"
-    },
-    {
-      "title": "GitHub Warns Security Flaw Could Let Hackers Hijack Actions Workflows",
-      "url": "https://cybersecuritynews.com/github-actions-security-flaw/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-31T17:20:01+00:00",
-      "description": "GitHub patched a security flaw that could let hackers hijack some Actions workflows. The service is back to normal, and no customer action is required.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-a86caf91fd-GitHub-Warns-Security-Flaw-Could-Let-Hackers-Hijack-Actions-Workflows.webp/Featuredimage",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "source": "The Hacker News",
       "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-31T15:17:26+00:00",
-      "description": "ZeroTier says attackers exploited a suspected Legacy Central zero-day and may have accessed hosted controller keys.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1700-nu-rw-lo-l85-e365/zero.jpg",
+      "publishedAt": "2027-01-01T07:02:29+00:00",
+      "description": "Foxit says attackers exploited an Admin Console flaw to access customer integration credentials, and its hotfix does not revoke them.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1700-nu-rw-lo-l85-e365/1000136494.png",
       "topic": "Vulnerability",
       "kind": "News"
     },
     {
-      "title": "Google to Secure Android 12+ App Connections Against Future Quantum Computing Attacks",
-      "url": "https://cybersecuritynews.com/android-post-quantum-secure/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-31T12:54:07+00:00",
-      "description": "Google plans to bring quantum-resistant TLS to supported Android 12+ devices in January 2027, helping protect app traffic from future quantum attacks.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-ecfe9fc86a-Google-to-Secure-Android-12_-App-Connections-Against-Future-Quantum-Computing-Attacks-_1_.webp/Featuredimage",
-      "topic": "News",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2027-01-01T06:54:38+00:00",
+      "description": "Zapier says an attacker queried Zap configurations in Looker, potentially exposing credentials entered directly into Zap steps.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1700-nu-rw-lo-l85-e365/1000136492.jpg",
+      "topic": "Identity",
+      "kind": "News"
+    },
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2027-01-01T05:47:13+00:00",
+      "description": "CISA confirmed active exploitation of a HaloPSA flaw that lets unauthenticated attackers reset administrator passwords and delete tickets.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1700-nu-rw-lo-l85-e365/1000136446.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2027-01-01T02:03:26+00:00",
+      "description": "This week\u2019s ThreatsDay covers the FBI data breach, record OpenSSH bug fixes, AI-linked ransomware, a $36M crypto heist, and emerging threats.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPnbazKB4VuY65Vp3PzRDbZ_N-Cb41YjnQHlH71q8Ppv53zFqj6GV_R__oApE0bqlxXKVsCsK1eYpu5U9Y_EfMOvlbYzHZ2Gu4WWjZXlcNeGmXkb93VtdZQx_dMCsaZycT2pAsLoCWo2QdVD-4wDG4D4HqscmHisS4CXYQog7-4uSEkfnpOj-B6Y0SaLsR/s1700-nu-rw-lo-l85-e365/tt-day.jpg",
+      "topic": "Ransomware",
       "kind": "News"
     },
     {
@@ -56,28 +56,6 @@
       "image": "",
       "topic": "DFIR",
       "kind": "DFIR"
-    },
-    {
-      "title": "Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes",
-      "url": "https://cybersecuritynews.com/hackers-pose-as-it-support/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2026-12-31T12:20:15+00:00",
-      "description": "Hackers impersonated IT support to steal 43.8 GB of company data in 80 minutes using Microsoft's legitimate AzCopy tool.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-c3583d63b1-Hackers-Pose-as-IT-Support-to-Steal-43.8GB-of-Company-Data-in-Just-80-Minutes.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-31T11:54:01+00:00",
-      "description": "GitHub fixed a control plane issue that could have let attackers compromise some Actions workflows.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR84uk7_7F9BI0Fzr16wLLGmmOUPgYYXLMRaYYb6ECnOxQtLhmvx37-61pcXj-ZsWiEgD4OrvNCDgKtVOeiyGujk1ixvq0645vU-CyRGaYb0i3La3EHpPh-VNp2FhEH6S21utGDlcxI0-Ct3rmwC7xOpFj25A_TphjTvvmD1zMi1aZwRkkhQ4E6cpsn9dG/s1700-nu-rw-lo-l85-e365/github-actions-flaw.jpg",
-      "topic": "News",
-      "kind": "News"
     },
     {
       "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
@@ -110,28 +88,6 @@
       "description": "Hackers compromised two employee accounts and used them to copy customer information from Zoho\u2019s systems.",
       "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
       "topic": "Identity",
-      "kind": "News"
-    },
-    {
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
-      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-31T08:51:31+00:00",
-      "description": "Anthropic says it blocked a cyberattack similar to the one that led to the theft of code from two Google Gemini 4 models.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1700-nu-rw-lo-l85-e365/claude-ai-attack.jpg",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2026-12-31T08:48:35+00:00",
-      "description": "CISA added eight actively exploited flaws in Trellix HX Console, VMware vCenter, and PaperCut to its KEV catalog, urging federal agencies to patch.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTq-onfBza4MAOVAg05MLtcZU5PkIxwRYlaIul8_TW487RJ5UqR_8aj8bQKoJ-qKRAtMYtcxJBEohflLpI9a3UcUcFZDxbNms5H-a-oalcsQzxZWEm30SRhlDS7h3VND1Lp7EjmxY1WPWmanbwkMc9nHOgPNuEmHByFfewqjx6tBEXD-f5pd85IpHgq7e4/s1700-nu-rw-lo-l85-e365/vm-tre-paper.jpg",
-      "topic": "Vulnerability",
       "kind": "News"
     },
     {
@@ -236,8 +192,9 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "ok",
-      "stories": 4
+      "status": "error",
+      "stories": 0,
+      "message": "not well-formed (invalid token): line 1, column 119"
     },
     {
       "name": "Krebs on Security",
