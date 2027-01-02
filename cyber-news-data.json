@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2027-01-02T00:01:43.276378+00:00",
-  "count": 20,
+  "generatedAt": "2027-01-02T06:59:24.068881+00:00",
+  "count": 16,
   "stories": [
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/",
+      "publishedAt": "2027-01-02T01:52:58+00:00",
+      "description": "Two exploit kits target iOS 27 via Safari on compromised sites, but researchers have yet to confirm data theft.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEienoTZqoDvHNMTJBl2YUTBByM-WUgs8Bz8XG4m_kJRg1_u2TWpQeOj3HNiwV9WBiV9cgBBoOYnfbUdTE7vHE2usj31TlLhnphMYfNO1zgPmtsdzVCnOJ4poXbPYiJLV-n09hy1IelhtgEnKe9dYc7i67gkYApIyWauriqGKRrkFaY6FOaox62X2UFMFpgm/s1700-nu-rw-lo-l85-e365/1000136613.jpg",
+      "topic": "Vulnerability",
+      "kind": "News"
+    },
     {
       "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
       "url": "https://isc.sans.edu/diary/rss/33666",
@@ -12,17 +23,6 @@
       "image": "",
       "topic": "Malware",
       "kind": "DFIR"
-    },
-    {
-      "title": "Anthropic Admits Claude Shared Private Chat Titles With Outside Company for Over Two Years",
-      "url": "https://cybersecuritynews.com/claude-shared-private-chat-titles/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2027-01-01T11:44:55+00:00",
-      "description": "Anthropic says Claude shared private chat titles with fraud vendor Sift for over two years. See which versions were affected, what was sent and what to do.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20270101-8ac96805de-Claude-shared-private-chat-titles.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
     },
     {
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -55,50 +55,6 @@
       "description": "Anthropic says it sent Claude chat titles to fraud prevention vendor Sift for over two years, potentially exposing exact prompt text.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1700-nu-rw-lo-l85-e365/1000136519.jpg",
       "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "ProjectDiscovery Red Team Test Exposes CI/CD Secrets and Ships Signed Nuclei Probes",
-      "url": "https://cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2027-01-01T09:49:19+00:00",
-      "description": "An internal ProjectDiscovery test exposed GitHub Actions secrets and shipped signed Nuclei probes. Check affected versions, run times and cleanup steps.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20270101-184bacd1d5-ProjectDiscovery-Nuclei-supply-chain-breach.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-      "source": "The Hacker News",
-      "sourceUrl": "https://thehackernews.com/",
-      "publishedAt": "2027-01-01T07:02:29+00:00",
-      "description": "Foxit says attackers exploited an Admin Console flaw to access customer integration credentials, and its hotfix does not revoke them.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1700-nu-rw-lo-l85-e365/1000136494.png",
-      "topic": "Vulnerability",
-      "kind": "News"
-    },
-    {
-      "title": "Google\u2019s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock",
-      "url": "https://cybersecuritynews.com/gemini-4-neon-2/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2027-01-01T05:51:13+00:00",
-      "description": "Google\u2019s unreleased Gemini 4 Neon 2 AI identified a deadlock in an Intel audio driver during a blind review of 14 Linux kernel commits on December 28. The issue surfaced in a commit selected as a control because it had no known follow-up fix.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-243d01fe69-Gemini-4-Neon-2-Linux-kernel-deadlock.webp/Featuredimage",
-      "topic": "News",
-      "kind": "News"
-    },
-    {
-      "title": "Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps",
-      "url": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
-      "source": "Cybersecurity News",
-      "sourceUrl": "https://cybersecuritynews.com/",
-      "publishedAt": "2027-01-01T05:26:30+00:00",
-      "description": "Foxit confirmed a breach that exposed Microsoft Entra ID app secrets. See what Huntress detected, which logs to check and which secrets to revoke.",
-      "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20270101-6da9ed8741-Foxit-Microsoft-Entra-ID-Breach.webp/Featuredimage",
-      "topic": "Identity",
       "kind": "News"
     },
     {
@@ -236,8 +192,9 @@
     },
     {
       "name": "Cybersecurity News",
-      "status": "ok",
-      "stories": 4
+      "status": "error",
+      "stories": 0,
+      "message": "not well-formed (invalid token): line 1, column 119"
     },
     {
       "name": "Krebs on Security",
